@@ -156,7 +156,7 @@ def monthly_rows(fetch, symbols, months=12):
         for j in range(len(k)):
             if j < len(k) - months:
                 continue
-            m = datetime.fromtimestamp(k[j][0] / 1000, timezone.utc).strftime("%Y-%m")
+            m = datetime.fromtimestamp(k[j][0] / 1000, timezone.utc).strftime("%Y-%m-01")  # first day: Sheets reads it as a date
             chg = round((closes[j] / closes[j - 1] - 1) * 100, 2) if j > 0 else ""
             avg6 = sum(closes[j - 5:j + 1]) / 6 if j >= 5 else None
             trend = ("Up" if closes[j] > avg6 else "Down") if avg6 else ""
