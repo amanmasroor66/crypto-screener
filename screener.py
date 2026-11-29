@@ -275,6 +275,7 @@ def run(fetch=get, enrich_with_research=True):
     out["overview"]["fng"] = fng
     out["overview"]["near_support"] = market_near_support(allc)
     out["overview"]["near_support_note"] = __import__("market").SUPPORT_TESTED
+    out["scanned_symbols"] = sorted(allc)
     out["universe"] = {"top100_on_binance": len([b for b in top100 if b in allc]), "total": len(allc),
                        "rule": f"Top {TOP_MCAP} coins by market cap with at least ${MIN_TOP_VOL // 1_000_000}M daily volume on Binance, plus any pair over ${MIN_QUOTE_VOL // 1_000_000}M"}
     out["overview"]["sectors"] = sectors or []
@@ -380,9 +381,30 @@ def brief(out):
     return "\n".join(lines)
 
 
+def keep_records(out, fetch=get):
+    """Track record and monthly coin trends, published as CSV for the Google Sheet. Never blocks the scan."""
+    try:
+        import track
+        trades = track.load()
+        track.add_signals(trades, out.get("signals"), out["generated_utc"])
+        track.update(trades, fetch)
+        track.save(trades)
+        track.write_log(trades)
+    except Exception as e:
+        print("track record skipped:", e, file=sys.stderr)
+    try:
+        import track
+        rows = track.monthly_rows(fetch, out.get("scanned_symbols", []))
+        if rows:
+            track.write_monthly(rows)
+    except Exception as e:
+        print("monthly trends skipped:", e, file=sys.stderr)
+
+
 if __name__ == "__main__":
     out = run()
     with open("signals.json", "w") as f:
         json.dump(out, f, indent=2)
+    keep_records(out)
     print(brief(out))
     telegram(brief(out))

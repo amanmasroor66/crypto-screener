@@ -187,4 +187,30 @@ research._read = lambda url: json.dumps({"data": [{"value": v, "value_classifica
 fg = research.fetch_fng()
 assert fg["value"] == 20 and fg["chg1d"] == 2 and fg["trend"] == "down" and fg["week_ago"] == 30
 research._read = _r
+# track record: replay of the stated plan on daily candles
+import track
+D = 86_400_000
+day0 = track._ms("2026-01-01")
+def cdl(i, o, h, l, c):
+    return [day0 + i * D, o, h, l, c]
+base = [cdl(i, 10, 10.1, 9.9, 10) for i in range(25)]           # flat history so the 20 day average is 10
+tr = {"id": "X", "symbol": "X", "pair": "XUSDT", "type": "Breakout", "signal_date": "2026-01-25", "entry": 10.5, "stop": 9.5,
+      "targets": [11, 12, 13]}
+sig = cdl(24, 10, 10.6, 10, 10.5)
+# day after: hits TP1 and TP2, then a later day stops out at entry (stop moved up after TP1)
+r1 = track.replay(dict(tr), base[:24] + [sig, cdl(25, 10.6, 12.2, 10.6, 11.9), cdl(26, 11.5, 11.6, 10.4, 10.9)], day0 + 30 * D)
+assert r1["status"] == "closed" and r1["targets_hit"] == 2 and r1["exit_reason"] == "stop at entry after TP1"
+exp = ((11 / 10.5 - 1) + (12 / 10.5 - 1)) / 3 + (1 / 3) * 0 - track.FEE
+assert abs(r1["result_pct"] - round(exp * 100, 2)) < 1e-9 and r1["r"] > 0
+# straight stop out: one loss of about 1R
+r2 = track.replay(dict(tr), base[:24] + [sig, cdl(25, 10.4, 10.45, 9.4, 9.6)], day0 + 30 * D)
+assert r2["exit_reason"] == "stop" and abs(r2["r"] + 1) < 0.03
+# still open: unrealized result on the last close
+r3 = track.replay(dict(tr), base[:24] + [sig, cdl(25, 10.5, 10.9, 10.4, 10.8)], day0 + 30 * D)
+assert r3["status"] == "open" and r3["result_pct"] > 0
+# ledger: one entry per coin per signal day, scan day minus one
+led = []
+track.add_signals(led, [{"symbol": "X", "price": 1, "stop": 0.9}], "2026-02-10 04:00")
+track.add_signals(led, [{"symbol": "X", "price": 1, "stop": 0.9}], "2026-02-10 08:00")
+assert len(led) == 1 and led[0]["signal_date"] == "2026-02-09"
 print("OK")

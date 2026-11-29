@@ -1,0 +1,194 @@
+[
+ {
+  "id": "ACT-2026-11-07",
+  "symbol": "ACT",
+  "pair": "ACTUSDT",
+  "type": "Breakout",
+  "signal_date": "2026-11-07",
+  "entry": 0.01245,
+  "stop": 0.011007,
+  "targets": [
+   0.01366,
+   0.014614499999999999,
+   0.0160575
+  ],
+  "result": {
+   "status": "closed",
+   "exit_date": "2026-11-08",
+   "exit_reason": "stop",
+   "result_pct": -11.79,
+   "r": -1.02,
+   "days": 1,
+   "targets_hit": 0,
+   "last_price": 0.0092
+  }
+ },
+ {
+  "id": "INIT-2026-11-10",
+  "symbol": "INIT",
+  "pair": "INITUSDT",
+  "type": "Breakout",
+  "signal_date": "2026-11-10",
+  "entry": 0.27484,
+  "stop": 0.232137,
+  "targets": [
+   0.33889449999999993,
+   0.38159749999999987,
+   0.4456519999999998
+  ],
+  "result": {
+   "status": "closed",
+   "exit_date": "2026-11-11",
+   "exit_reason": "stop",
+   "result_pct": -15.74,
+   "r": -1.01,
+   "days": 1,
+   "targets_hit": 0,
+   "last_price": 0.08858
+  }
+ },
+ {
+  "id": "DODO-2026-11-14",
+  "symbol": "DODO",
+  "pair": "DODOUSDT",
+  "type": "Breakout",
+  "signal_date": "2026-11-14",
+  "entry": 0.0322,
+  "stop": 0.027162,
+  "targets": [
+   0.039757,
+   0.044795,
+   0.052352
+  ],
+  "result": {
+   "status": "open",
+   "exit_date": "",
+   "exit_reason": "",
+   "result_pct": 30.51,
+   "r": 1.95,
+   "days": 15,
+   "targets_hit": 2,
+   "last_price": 0.04171
+  }
+ },
+ {
+  "id": "MEGA-2026-11-19",
+  "symbol": "MEGA",
+  "pair": "MEGAUSDT",
+  "type": "Breakout",
+  "signal_date": "2026-11-19",
+  "entry": 0.05827,
+  "stop": 0.050805,
+  "targets": [
+   0.07142,
+   0.0769325,
+   0.08813
+  ],
+  "result": {
+   "status": "closed",
+   "exit_date": "2026-11-20",
+   "exit_reason": "stop",
+   "result_pct": -13.01,
+   "r": -1.02,
+   "days": 1,
+   "targets_hit": 0,
+   "last_price": 0.03719
+  }
+ },
+ {
+  "id": "LISTA-2026-11-23",
+  "symbol": "LISTA",
+  "pair": "LISTAUSDT",
+  "type": "Breakout",
+  "signal_date": "2026-11-23",
+  "entry": 0.0943,
+  "stop": 0.07506,
+  "targets": [
+   0.12315999999999999,
+   0.14239999999999997,
+   0.17125999999999997
+  ],
+  "result": {
+   "status": "closed",
+   "exit_date": "2026-11-26",
+   "exit_reason": "stop at entry after TP1",
+   "result_pct": 10.0,
+   "r": 0.49,
+   "days": 3,
+   "targets_hit": 1,
+   "last_price": 0.1019
+  }
+ },
+ {
+  "id": "OPG-2026-11-24",
+  "symbol": "OPG",
+  "pair": "OPGUSDT",
+  "type": "Breakout",
+  "signal_date": "2026-11-24",
+  "entry": 0.1697,
+  "stop": 0.14769,
+  "targets": [
+   0.1828,
+   0.1923,
+   0.2075
+  ],
+  "result": {
+   "status": "closed",
+   "exit_date": "2026-11-26",
+   "exit_reason": "stop at entry after TP1",
+   "result_pct": -3.32,
+   "r": -0.26,
+   "days": 2,
+   "targets_hit": 1,
+   "last_price": 0.1776
+  }
+ },
+ {
+  "id": "MMT-2026-11-25",
+  "symbol": "MMT",
+  "pair": "MMTUSDT",
+  "type": "Breakout",
+  "signal_date": "2026-11-25",
+  "entry": 0.3215,
+  "stop": 0.28593,
+  "targets": [
+   0.374855,
+   0.410425,
+   0.4667
+  ],
+  "result": {
+   "status": "closed",
+   "exit_date": "2026-11-26",
+   "exit_reason": "stop",
+   "result_pct": -11.26,
+   "r": -1.02,
+   "days": 1,
+   "targets_hit": 0,
+   "last_price": 0.1264
+  }
+ },
+ {
+  "id": "SSV-2026-11-26",
+  "symbol": "SSV",
+  "pair": "SSVUSDT",
+  "type": "Breakout",
+  "signal_date": "2026-11-26",
+  "entry": 2.72,
+  "stop": 2.4129,
+  "targets": [
+   3.02,
+   3.203,
+   3.469
+  ],
+  "result": {
+   "status": "closed",
+   "exit_date": "2026-11-28",
+   "exit_reason": "stop at entry after TP1",
+   "result_pct": 9.32,
+   "r": 0.83,
+   "days": 2,
+   "targets_hit": 2,
+   "last_price": 2.606
+  }
+ }
+]

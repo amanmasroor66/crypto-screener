@@ -26,7 +26,7 @@ jobs:
         run: |
           git config user.name "screener-bot"
           git config user.email "bot@users.noreply.github.com"
-          git add signals.json
+          git add signals.json track.json signals_log.csv coin_monthly.csv
           git commit -m "Update signals" || echo "no change"
           git pull --rebase -X theirs origin main
           git push
