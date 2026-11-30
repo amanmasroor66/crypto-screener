@@ -401,10 +401,28 @@ def keep_records(out, fetch=get):
         print("monthly trends skipped:", e, file=sys.stderr)
 
 
+BRIEF_HOUR_UTC = 4  # 08:00 Dubai
+
+
+def brief_due(prev_date, generated_utc, force=False):
+    """Send the daily brief once per day, on the first scan at or after 08:00 Dubai.
+    A skipped GitHub run only delays it to the next run instead of losing it."""
+    if force:
+        return True
+    return int(generated_utc[11:13]) >= BRIEF_HOUR_UTC and prev_date != generated_utc[:10]
+
+
 if __name__ == "__main__":
+    try:
+        prev = json.load(open("signals.json"))
+    except Exception:
+        prev = {}
     out = run()
+    send = brief_due(prev.get("last_brief_date"), out["generated_utc"], os.environ.get("FORCE_BRIEF") == "1")
+    out["last_brief_date"] = out["generated_utc"][:10] if send else prev.get("last_brief_date")
     with open("signals.json", "w") as f:
         json.dump(out, f, indent=2)
     keep_records(out)
     print(brief(out))
-    telegram(brief(out))
+    if send:
+        telegram(brief(out))

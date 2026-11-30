@@ -1,8 +1,7 @@
 name: Daily screener
 on:
   schedule:
-    - cron: "0 4 * * *"   # 08:00 Dubai time, sends the Telegram brief
-    - cron: "30 0,8,12,16,20 * * *"   # refresh signals and research, no Telegram
+    - cron: "17 * * * *"   # every hour at :17 (GitHub drops many on-the-hour runs); the first run after 08:00 Dubai sends the brief
   workflow_dispatch: {}
 concurrency:
   group: screener
@@ -20,7 +19,8 @@ jobs:
       - run: python3 test_screener.py
       - run: python3 screener.py
         env:
-          TELEGRAM_TOKEN: ${{ (github.event_name == 'workflow_dispatch' || github.event.schedule == '0 4 * * *') && secrets.TELEGRAM_TOKEN || '' }}
+          TELEGRAM_TOKEN: ${{ secrets.TELEGRAM_TOKEN }}
+          FORCE_BRIEF: ${{ github.event_name == 'workflow_dispatch' && '1' || '' }}
           TELEGRAM_CHAT_ID: ${{ secrets.TELEGRAM_CHAT_ID }}
       - name: Save signals
         run: |

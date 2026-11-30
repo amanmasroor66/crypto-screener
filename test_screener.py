@@ -213,4 +213,10 @@ led = []
 track.add_signals(led, [{"symbol": "X", "price": 1, "stop": 0.9}], "2026-02-10 04:00")
 track.add_signals(led, [{"symbol": "X", "price": 1, "stop": 0.9}], "2026-02-10 08:00")
 assert len(led) == 1 and led[0]["signal_date"] == "2026-02-09"
+# daily brief: once a day, first scan at or after 04:00 UTC, survives skipped runs
+assert not screener.brief_due("2026-11-29", "2026-11-30 02:08")      # too early
+assert screener.brief_due("2026-11-29", "2026-11-30 05:17")          # the 04:17 run was skipped, 05:17 sends it
+assert not screener.brief_due("2026-11-30", "2026-11-30 06:17")      # already sent today
+assert screener.brief_due("2026-11-30", "2026-11-30 06:17", force=True)  # manual run always sends
+assert screener.brief_due(None, "2026-11-30 04:17")
 print("OK")
