@@ -450,7 +450,7 @@ function renderTick(P,C){
 function staleCheck(){
   const d=DATA,el=document.getElementById("stale");if(!d||!d.generated_utc)return;
   const t=Date.parse(d.generated_utc.replace(" ","T")+":00Z"),h=(Date.now()-t)/3600000;
-  if(h>6){el.style.display="";el.textContent=`Data is stale: the last scan was ${h<48?Math.round(h)+" hours":Math.round(h/24)+" days"} ago. Live prices still update, but signals, plans and the market mood may be out of date. Check the GitHub Actions tab.`}
+  if(h>3){el.style.display="";el.textContent=`Data is stale: the last scan was ${h<48?Math.round(h)+" hours":Math.round(h/24)+" days"} ago. Live prices still update, but signals, plans and the market mood may be out of date. Check the GitHub Actions tab.`}
   else el.style.display="none"}
 function renderSignals(){
   const d=DATA,rows=(d.signals||[]).filter(s=>EXP||s.type!=="Reversal"),hidden=(d.signals||[]).length-rows.length;

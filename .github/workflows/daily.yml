@@ -1,8 +1,15 @@
 name: Daily screener
 on:
   schedule:
-    - cron: "17 * * * *"   # every hour at :17 (GitHub drops many on-the-hour runs); the first run after 08:00 Dubai sends the brief
-  workflow_dispatch: {}
+    - cron: "17 * * * *"   # backup only: GitHub runs this a few times a day at best
+  # Main trigger: cron-job.org calls the workflow_dispatch API every hour with {"ref":"main"}.
+  # The first run at or after 08:00 Dubai each day sends the Telegram brief.
+  workflow_dispatch:
+    inputs:
+      brief:
+        description: "Send the Telegram brief now (yes or no)"
+        required: false
+        default: "no"
 concurrency:
   group: screener
   cancel-in-progress: false
@@ -20,7 +27,7 @@ jobs:
       - run: python3 screener.py
         env:
           TELEGRAM_TOKEN: ${{ secrets.TELEGRAM_TOKEN }}
-          FORCE_BRIEF: ${{ github.event_name == 'workflow_dispatch' && '1' || '' }}
+          FORCE_BRIEF: ${{ github.event.inputs.brief == 'yes' && '1' || '' }}
           TELEGRAM_CHAT_ID: ${{ secrets.TELEGRAM_CHAT_ID }}
       - name: Save signals
         run: |
