@@ -1,7 +1,7 @@
 name: Daily screener
 on:
   schedule:
-    - cron: "17 * * * *"   # backup only: GitHub runs this a few times a day at best
+    - cron: "23 0,4,8,12,16,20 * * *"   # backup only: GitHub ran a 6-a-day schedule about 3 times a day, an hourly one only once a day
   # Main trigger: cron-job.org calls the workflow_dispatch API every hour with {"ref":"main"}.
   # The first run at or after 08:00 Dubai each day sends the Telegram brief.
   workflow_dispatch:
