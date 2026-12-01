@@ -20,7 +20,8 @@ STABLES = {"USDC", "FDUSD", "TUSD", "USDP", "DAI", "USDE", "EUR", "AEUR", "XUSD"
 BAD_SUFFIX = ("UP", "DOWN", "BULL", "BEAR")
 # Gold and tokenized stock pairs follow other markets and trade thinly at weekends. Not crypto setups.
 NON_CRYPTO = {"PAXG", "XAUT", "RWUSD", "SNDKB", "SOXLB", "SPCXB", "CRCLB", "MUB", "GOOGLB", "MSTRB", "SKHYB",
-              "KORUB", "INTCB", "NVDAB", "QQQB", "TSLAB", "SNXXB", "TQQQB", "BEB"}
+              "KORUB", "INTCB", "NVDAB", "QQQB", "TSLAB", "SNXXB", "TQQQB", "BEB",
+              "DRAMB", "SPYB", "SOXSB", "NBISB", "SQQQB"}
 COOLDOWN_DAYS = 10      # no repeat signal on a coin that already signalled in the last 10 days
 MAX_EXTENSION = 0.15    # skip breakouts that closed more than 15% above the old high (chasing)
 STOP_BELOW_LEVEL = 0.10 # breakout stop sits 10% under the broken level, not at the far base low
