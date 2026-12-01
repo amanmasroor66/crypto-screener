@@ -20,7 +20,7 @@
    "r": -1.02,
    "days": 1,
    "targets_hit": 0,
-   "last_price": 0.00953
+   "last_price": 0.007
   }
  },
  {
@@ -44,7 +44,7 @@
    "r": -1.01,
    "days": 1,
    "targets_hit": 0,
-   "last_price": 0.09156
+   "last_price": 0.09709
   }
  },
  {
@@ -64,11 +64,11 @@
    "status": "open",
    "exit_date": "",
    "exit_reason": "",
-   "result_pct": 27.78,
-   "r": 1.78,
-   "days": 16,
+   "result_pct": 27.41,
+   "r": 1.75,
+   "days": 17,
    "targets_hit": 2,
-   "last_price": 0.03908
+   "last_price": 0.03872
   }
  },
  {
@@ -92,7 +92,7 @@
    "r": -1.02,
    "days": 1,
    "targets_hit": 0,
-   "last_price": 0.03791
+   "last_price": 0.03825
   }
  },
  {
@@ -116,7 +116,7 @@
    "r": 0.49,
    "days": 3,
    "targets_hit": 1,
-   "last_price": 0.0951
+   "last_price": 0.096
   }
  },
  {
@@ -140,7 +140,7 @@
    "r": -0.26,
    "days": 2,
    "targets_hit": 1,
-   "last_price": 0.1726
+   "last_price": 0.1521
   }
  },
  {
@@ -164,7 +164,7 @@
    "r": -1.02,
    "days": 1,
    "targets_hit": 0,
-   "last_price": 0.1388
+   "last_price": 0.1186
   }
  },
  {
@@ -188,7 +188,55 @@
    "r": 0.83,
    "days": 2,
    "targets_hit": 2,
-   "last_price": 2.401
+   "last_price": 2.259
+  }
+ },
+ {
+  "id": "EUL-2026-11-30",
+  "symbol": "EUL",
+  "pair": "EULUSDT",
+  "type": "Breakout",
+  "signal_date": "2026-11-30",
+  "entry": 1.32,
+  "stop": 1.1808,
+  "targets": [
+   1.392,
+   1.48,
+   1.522
+  ],
+  "result": {
+   "status": "open",
+   "exit_date": "",
+   "exit_reason": "",
+   "result_pct": -0.2,
+   "r": -0.02,
+   "days": 1,
+   "targets_hit": 0,
+   "last_price": 1.32
+  }
+ },
+ {
+  "id": "JST-2026-11-30",
+  "symbol": "JST",
+  "pair": "JSTUSDT",
+  "type": "Breakout",
+  "signal_date": "2026-11-30",
+  "entry": 0.17212,
+  "stop": 0.139869,
+  "targets": [
+   0.22049649999999998,
+   0.2527475,
+   0.301124
+  ],
+  "result": {
+   "status": "open",
+   "exit_date": "",
+   "exit_reason": "",
+   "result_pct": -0.2,
+   "r": -0.01,
+   "days": 1,
+   "targets_hit": 0,
+   "last_price": 0.17212
   }
  }
 ]
