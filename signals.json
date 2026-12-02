@@ -1,14 +1,14 @@
 {
-  "generated_utc": "2026-12-02 22:01",
-  "scanned": 55,
+  "generated_utc": "2026-12-02 23:01",
+  "scanned": 54,
   "market": {
     "BTC": {
-      "price": 59206.54,
-      "chg24h": -1.94
+      "price": 59135.11,
+      "chg24h": -1.355
     },
     "ETH": {
-      "price": 1659.33,
-      "chg24h": -1.233
+      "price": 1655.24,
+      "chg24h": -0.622
     }
   },
   "signals": [],
@@ -536,58 +536,58 @@
       {
         "symbol": "RITUAL",
         "name": "Ritual",
-        "rank": 99,
-        "ch24": 1030.5,
+        "rank": 101,
+        "ch24": 996.8,
         "on_binance": false,
         "note": "Many people are searching for it on CoinGecko right now. That is attention, not quality, and attention often peaks near a top. Not in this screener's Binance list, so none of the checks here apply."
       },
       {
-        "symbol": "SI",
-        "name": "Super Inu",
-        "rank": 783,
-        "ch24": 30.5,
-        "on_binance": false,
-        "note": "Many people are searching for it on CoinGecko right now. That is attention, not quality, and attention often peaks near a top. It is a small coin (rank 783), so moves both ways are violent. Not in this screener's Binance list, so none of the checks here apply."
-      },
-      {
         "symbol": "EVAA",
         "name": "EVAA Protocol",
-        "rank": 204,
-        "ch24": 31.8,
+        "rank": 208,
+        "ch24": 25.3,
         "on_binance": false,
         "note": "Many people are searching for it on CoinGecko right now. That is attention, not quality, and attention often peaks near a top. Not in this screener's Binance list, so none of the checks here apply."
       },
       {
         "symbol": "APE",
         "name": "ApeCoin",
-        "rank": 353,
-        "ch24": -16.6,
+        "rank": 358,
+        "ch24": -17.0,
         "on_binance": true,
-        "note": "Many people are searching for it on CoinGecko right now. That is attention, not quality, and attention often peaks near a top. It is a small coin (rank 353), so moves both ways are violent."
+        "note": "Many people are searching for it on CoinGecko right now. That is attention, not quality, and attention often peaks near a top. It is a small coin (rank 358), so moves both ways are violent."
+      },
+      {
+        "symbol": "PENGU",
+        "name": "Pudgy Penguins",
+        "rank": 125,
+        "ch24": 0.9,
+        "on_binance": false,
+        "note": "Many people are searching for it on CoinGecko right now. That is attention, not quality, and attention often peaks near a top. Not in this screener's Binance list, so none of the checks here apply."
+      },
+      {
+        "symbol": "STONK",
+        "name": "STONK",
+        "rank": 416,
+        "ch24": 61.2,
+        "on_binance": false,
+        "note": "Many people are searching for it on CoinGecko right now. That is attention, not quality, and attention often peaks near a top. It is a small coin (rank 416), so moves both ways are violent. Not in this screener's Binance list, so none of the checks here apply."
+      },
+      {
+        "symbol": "BTC",
+        "name": "Bitcoin",
+        "rank": 1,
+        "ch24": -0.8,
+        "on_binance": true,
+        "note": "Many people are searching for it on CoinGecko right now. That is attention, not quality, and attention often peaks near a top."
       },
       {
         "symbol": "NEAR",
         "name": "NEAR Protocol",
         "rank": 23,
-        "ch24": 0.8,
+        "ch24": 1.1,
         "on_binance": true,
         "note": "Many people are searching for it on CoinGecko right now. That is attention, not quality, and attention often peaks near a top."
-      },
-      {
-        "symbol": "SOL",
-        "name": "Solana",
-        "rank": 7,
-        "ch24": -2.2,
-        "on_binance": true,
-        "note": "Many people are searching for it on CoinGecko right now. That is attention, not quality, and attention often peaks near a top."
-      },
-      {
-        "symbol": "STONK",
-        "name": "STONK",
-        "rank": 399,
-        "ch24": 63.9,
-        "on_binance": false,
-        "note": "Many people are searching for it on CoinGecko right now. That is attention, not quality, and attention often peaks near a top. It is a small coin (rank 399), so moves both ways are violent. Not in this screener's Binance list, so none of the checks here apply."
       }
     ],
     "bottoms": [
@@ -789,6 +789,16 @@
     "news": [
       {
         "source": "Cointelegraph",
+        "title": "Here\u2019s what happened in crypto today",
+        "link": "https://cointelegraph.com/news/what-happened-in-crypto-today?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound"
+      },
+      {
+        "source": "Cointelegraph",
+        "title": "Bitcoin may stay in $60K\u2013$90K range until inflation eases: CoinShares",
+        "link": "https://cointelegraph.com/news/bitcoin-may-stay-60k90k-range-until-inflation-eases-coinshares?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound"
+      },
+      {
+        "source": "Cointelegraph",
         "title": "NSA urges immediate shift to quantum-resistant security after AI breakthroughs",
         "link": "https://cointelegraph.com/news/nsa-shift-quantum-resistant-security-ai-breakthroughs?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound"
       },
@@ -806,16 +816,6 @@
         "source": "Cointelegraph",
         "title": "Metaplanet expands into US as Bitcoin treasury firms face growing pressure",
         "link": "https://cointelegraph.com/news/metaplanet-expands-us-bitcoin-treasury-market-superplanet?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound"
-      },
-      {
-        "source": "Cointelegraph",
-        "title": "South Korean parliament passes bill delaying crypto tax until 2029",
-        "link": "https://cointelegraph.com/news/south-korean-parliament-passes-bill-delaying-crypto-tax-until-2029?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound"
-      },
-      {
-        "source": "Cointelegraph",
-        "title": "Frozen USD1 from Binance hack returned to exchange",
-        "link": "https://cointelegraph.com/news/frozen-usd1-binance-hack-returned-exchange?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound"
       }
     ],
     "regime": {
@@ -826,11 +826,11 @@
       "summary": "The market is weak. BTC is below its 50 day average and below its 200 day average, and 6% of coins are above their 50 day average. Most breakouts fail even in good markets, so in a weak market protecting cash matters more than finding a winner. There is no signal today, so by the rules there is nothing to buy. Use the lists below to learn the market and build your own watchlist, not as buy tips. Should you invest at all? Only money you can afford to lose completely, and only after a few weeks of paper trading these signals."
     },
     "global": {
-      "total_usd": 2066688193182.9465,
+      "total_usd": 2066593492949.0747,
       "btc_dom": 57.6,
       "eth_dom": 9.8,
-      "total3_usd": 674874928549.0579,
-      "chg24h": -4.4
+      "total3_usd": 674425106252.8765,
+      "chg24h": -4.2
     },
     "fng": {
       "value": 12,
@@ -1152,20 +1152,9 @@
     "near_support_note": "Not a buy signal. In our backtests, buying bounces at support did no better than random entries, so this list is for watching only. A daily close below the support means it broke.",
     "sectors": [
       {
-        "id": "yield-bearing-tokens",
-        "name": "Yield-Bearing Tokens",
-        "chg24h": 0.5,
-        "mcap_busd": 2.8,
-        "top": [
-          "Ondo Us Dollar Yield",
-          "Susdai",
-          "Spark Usdc"
-        ]
-      },
-      {
         "id": "data-availability",
         "name": "Data Availability",
-        "chg24h": 0.3,
+        "chg24h": 0.9,
         "mcap_busd": 5.0,
         "top": [
           "Near",
@@ -1174,10 +1163,43 @@
         ]
       },
       {
+        "id": "layer-0-l0",
+        "name": "Layer 0 (L0)",
+        "chg24h": 0.5,
+        "mcap_busd": 3.0,
+        "top": [
+          "Polkadot",
+          "Internet Computer",
+          "Cosmos"
+        ]
+      },
+      {
+        "id": "yield-bearing-tokens",
+        "name": "Yield-Bearing Tokens",
+        "chg24h": 0.4,
+        "mcap_busd": 2.8,
+        "top": [
+          "Ondo Us Dollar Yield",
+          "Susdai",
+          "Spark Usdc"
+        ]
+      },
+      {
+        "id": "solana-meme-coins",
+        "name": "Solana Meme",
+        "chg24h": 0.4,
+        "mcap_busd": 1.9,
+        "top": [
+          "Pudgy Penguins",
+          "Official Trump",
+          "Bonk"
+        ]
+      },
+      {
         "id": "real-world-assets-rwa",
         "name": "Real World Assets (RWA)",
-        "chg24h": -0.1,
-        "mcap_busd": 70.2,
+        "chg24h": 0.3,
+        "mcap_busd": 70.3,
         "top": [
           "Figure Heloc",
           "Chainlink",
@@ -1185,31 +1207,20 @@
         ]
       },
       {
-        "id": "synthetic-dollar",
-        "name": "Synthetic Dollar",
-        "chg24h": -0.5,
-        "mcap_busd": 6.8,
+        "id": "chain-abstraction",
+        "name": "Chain Abstraction",
+        "chg24h": 0.3,
+        "mcap_busd": 11.2,
         "top": [
-          "Ethena Usde",
-          "Falcon Finance",
-          "Usdai"
-        ]
-      },
-      {
-        "id": "yield-farming",
-        "name": "Yield Farming",
-        "chg24h": -0.6,
-        "mcap_busd": 9.0,
-        "top": [
-          "Uniswap",
-          "Bitway",
-          "Aave"
+          "Chainlink",
+          "Near",
+          "Zetachain"
         ]
       },
       {
         "id": "bitcoin-fork",
         "name": "Bitcoin Fork",
-        "chg24h": -0.6,
+        "chg24h": 0.3,
         "mcap_busd": 4.7,
         "top": [
           "Bitcoin Cash",
@@ -1218,25 +1229,14 @@
         ]
       },
       {
-        "id": "base-native",
-        "name": "Base Native",
-        "chg24h": -0.7,
-        "mcap_busd": 101.2,
+        "id": "yield-farming",
+        "name": "Yield Farming",
+        "chg24h": 0.2,
+        "mcap_busd": 9.0,
         "top": [
-          "Usd Coin",
-          "Usds",
-          "Chainlink"
-        ]
-      },
-      {
-        "id": "meme-token",
-        "name": "Meme",
-        "chg24h": -0.7,
-        "mcap_busd": 20.2,
-        "top": [
-          "Dogecoin",
-          "Shiba Inu",
-          "Memecore"
+          "Uniswap",
+          "Bitway",
+          "Aave"
         ]
       }
     ],
@@ -1685,6 +1685,11 @@
         "t": 1796248878,
         "btc_dom": 57.6,
         "total3": 674874928549.0579
+      },
+      {
+        "t": 1796252474,
+        "btc_dom": 57.6,
+        "total3": 674425106252.8765
       }
     ],
     "rotation": {
@@ -1700,14 +1705,14 @@
         "symbol": "NEAR",
         "name": "NEAR Protocol",
         "sector": "Data Availability",
-        "mcap_musd": 4285,
+        "mcap_musd": 4227,
         "rank": 23,
-        "price": 3.26,
+        "price": 3.22,
         "binance_days": null,
         "binance_days_min": 220,
         "facts": [
-          "In Data Availability, a sector up 0.3% today.",
-          "-16% over 30 days, +8% over 7 days.",
+          "In Data Availability, a sector up 0.9% today.",
+          "-18% over 30 days, +7% over 7 days.",
           "Daily trend: downtrend."
         ],
         "risks": [
@@ -1718,14 +1723,14 @@
         "symbol": "TIA",
         "name": "Celestia",
         "sector": "Data Availability",
-        "mcap_musd": 330,
+        "mcap_musd": 329,
         "rank": 115,
-        "price": 0.331049,
+        "price": 0.330793,
         "binance_days": null,
         "binance_days_min": null,
         "facts": [
-          "In Data Availability, a sector up 0.3% today.",
-          "-25% over 30 days, +0% over 7 days."
+          "In Data Availability, a sector up 0.9% today.",
+          "-27% over 30 days, -0% over 7 days."
         ],
         "risks": [
           "No standout risk in this data, which is not the same as safe."
@@ -1735,14 +1740,14 @@
         "symbol": "EIGEN",
         "name": "EigenCloud (prev. EigenLayer)",
         "sector": "Data Availability",
-        "mcap_musd": 114,
+        "mcap_musd": 113,
         "rank": 221,
-        "price": 0.107131,
+        "price": 0.106371,
         "binance_days": null,
         "binance_days_min": null,
         "facts": [
-          "In Data Availability, a sector up 0.3% today.",
-          "-40% over 30 days, -2% over 7 days."
+          "In Data Availability, a sector up 0.9% today.",
+          "-42% over 30 days, -2% over 7 days."
         ],
         "risks": [
           "Only 57% of supply circulating, so unlocks can add selling."
@@ -1753,12 +1758,12 @@
         "name": "Syscoin",
         "sector": "Data Availability",
         "mcap_musd": 2,
-        "rank": 2262,
-        "price": 0.00189459,
+        "rank": 2263,
+        "price": 0.0018914,
         "binance_days": null,
         "binance_days_min": null,
         "facts": [
-          "In Data Availability, a sector up 0.3% today.",
+          "In Data Availability, a sector up 0.9% today.",
           "-24% over 30 days, -12% over 7 days."
         ],
         "risks": [
@@ -1766,17 +1771,34 @@
         ]
       },
       {
-        "symbol": "LINK",
-        "name": "Chainlink",
-        "sector": "Real World Assets (RWA)",
-        "mcap_musd": 6839,
-        "rank": 17,
-        "price": 8.92,
+        "symbol": "DOT",
+        "name": "Polkadot",
+        "sector": "Layer 0 (L0)",
+        "mcap_musd": 1145,
+        "rank": 62,
+        "price": 0.667977,
+        "binance_days": null,
+        "binance_days_min": null,
+        "facts": [
+          "In Layer 0 (L0), a sector up 0.5% today.",
+          "-29% over 30 days, +1% over 7 days."
+        ],
+        "risks": [
+          "No standout risk in this data, which is not the same as safe."
+        ]
+      },
+      {
+        "symbol": "ICP",
+        "name": "Internet Computer",
+        "sector": "Layer 0 (L0)",
+        "mcap_musd": 1102,
+        "rank": 64,
+        "price": 1.97,
         "binance_days": null,
         "binance_days_min": 220,
         "facts": [
-          "In Real World Assets (RWA), a sector down 0.1% today.",
-          "-19% over 30 days, -2% over 7 days.",
+          "In Layer 0 (L0), a sector up 0.5% today.",
+          "-20% over 30 days, -3% over 7 days.",
           "Daily trend: downtrend."
         ],
         "risks": [
@@ -1784,58 +1806,38 @@
         ]
       },
       {
-        "symbol": "XLM",
-        "name": "Stellar",
-        "sector": "Real World Assets (RWA)",
-        "mcap_musd": 4332,
-        "rank": 20,
-        "price": 0.121977,
+        "symbol": "ATOM",
+        "name": "Cosmos Hub",
+        "sector": "Layer 0 (L0)",
+        "mcap_musd": 640,
+        "rank": 85,
+        "price": 1.17,
         "binance_days": null,
-        "binance_days_min": 220,
+        "binance_days_min": null,
         "facts": [
-          "In Real World Assets (RWA), a sector down 0.1% today.",
-          "-26% over 30 days, -5% over 7 days.",
-          "Daily trend: downtrend."
+          "In Layer 0 (L0), a sector up 0.5% today.",
+          "-18% over 30 days, -5% over 7 days."
         ],
         "risks": [
-          "Below its 50 day average: the trend is still down."
+          "No standout risk in this data, which is not the same as safe."
         ]
       },
       {
-        "symbol": "QNT",
-        "name": "Quant",
-        "sector": "Real World Assets (RWA)",
-        "mcap_musd": 2088,
-        "rank": 42,
-        "price": 143.42,
+        "symbol": "BTG",
+        "name": "Openverse Network",
+        "sector": "Layer 0 (L0)",
+        "mcap_musd": 1,
+        "rank": 2567,
+        "price": 0.663689,
         "binance_days": null,
-        "binance_days_min": 220,
+        "binance_days_min": null,
         "facts": [
-          "In Real World Assets (RWA), a sector down 0.1% today.",
-          "-26% over 30 days, -2% over 7 days.",
-          "Daily trend: downtrend."
+          "In Layer 0 (L0), a sector up 0.5% today.",
+          "-6% over 30 days, +2% over 7 days."
         ],
         "risks": [
-          "Below its 50 day average: the trend is still down."
-        ]
-      },
-      {
-        "symbol": "ONDO",
-        "name": "Ondo",
-        "sector": "Real World Assets (RWA)",
-        "mcap_musd": 1358,
-        "rank": 55,
-        "price": 0.278906,
-        "binance_days": null,
-        "binance_days_min": 220,
-        "facts": [
-          "In Real World Assets (RWA), a sector down 0.1% today.",
-          "-27% over 30 days, -1% over 7 days.",
-          "Daily trend: downtrend."
-        ],
-        "risks": [
-          "Only 49% of supply circulating, so unlocks can add selling.",
-          "Below its 50 day average: the trend is still down."
+          "Small cap: thin order books and large swings.",
+          "Only 10% of supply circulating, so unlocks can add selling."
         ]
       }
     ]
@@ -1855,7 +1857,6 @@
     "BNB",
     "BTC",
     "DOGE",
-    "DOT",
     "ENA",
     "ETH",
     "ETHFI",
@@ -1898,8 +1899,8 @@
     "ZRO"
   ],
   "universe": {
-    "top100_on_binance": 40,
-    "total": 55,
+    "top100_on_binance": 39,
+    "total": 54,
     "rule": "Top 100 coins by market cap with at least $2M daily volume on Binance, plus any pair over $5M"
   },
   "last_brief_date": "2026-12-02"
