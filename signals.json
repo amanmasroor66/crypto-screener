@@ -1,14 +1,14 @@
 {
-  "generated_utc": "2026-12-02 03:01",
-  "scanned": 53,
+  "generated_utc": "2026-12-02 04:01",
+  "scanned": 51,
   "market": {
     "BTC": {
-      "price": 59775.76,
-      "chg24h": -0.8
+      "price": 59849.36,
+      "chg24h": -1.177
     },
     "ETH": {
-      "price": 1662.95,
-      "chg24h": -1.677
+      "price": 1664.89,
+      "chg24h": -2.446
     }
   },
   "signals": [],
@@ -534,34 +534,34 @@
     ],
     "trending": [
       {
-        "symbol": "EVAA",
-        "name": "EVAA Protocol",
-        "rank": 261,
-        "ch24": -8.0,
-        "on_binance": false,
-        "note": "Many people are searching for it on CoinGecko right now. That is attention, not quality, and attention often peaks near a top. Not in this screener's Binance list, so none of the checks here apply."
-      },
-      {
         "symbol": "WLFI",
         "name": "World Liberty Financial",
-        "rank": 108,
-        "ch24": -0.8,
+        "rank": 109,
+        "ch24": -0.4,
         "on_binance": true,
         "note": "Many people are searching for it on CoinGecko right now. That is attention, not quality, and attention often peaks near a top."
       },
       {
-        "symbol": "XTEN",
-        "name": "Extended",
-        "rank": 445,
-        "ch24": -0.5,
+        "symbol": "EVAA",
+        "name": "EVAA Protocol",
+        "rank": 269,
+        "ch24": 5.8,
         "on_binance": false,
-        "note": "Many people are searching for it on CoinGecko right now. That is attention, not quality, and attention often peaks near a top. It is a small coin (rank 445), so moves both ways are violent. Not in this screener's Binance list, so none of the checks here apply."
+        "note": "Many people are searching for it on CoinGecko right now. That is attention, not quality, and attention often peaks near a top. Not in this screener's Binance list, so none of the checks here apply."
+      },
+      {
+        "symbol": "HYPE",
+        "name": "Hyperliquid",
+        "rank": 10,
+        "ch24": -3.9,
+        "on_binance": true,
+        "note": "Many people are searching for it on CoinGecko right now. That is attention, not quality, and attention often peaks near a top."
       },
       {
         "symbol": "PENGU",
         "name": "Pudgy Penguins",
         "rank": 124,
-        "ch24": -3.6,
+        "ch24": -3.8,
         "on_binance": false,
         "note": "Many people are searching for it on CoinGecko right now. That is attention, not quality, and attention often peaks near a top. Not in this screener's Binance list, so none of the checks here apply."
       },
@@ -569,15 +569,7 @@
         "symbol": "BTC",
         "name": "Bitcoin",
         "rank": 1,
-        "ch24": -0.9,
-        "on_binance": true,
-        "note": "Many people are searching for it on CoinGecko right now. That is attention, not quality, and attention often peaks near a top."
-      },
-      {
-        "symbol": "LINK",
-        "name": "Chainlink",
-        "rank": 17,
-        "ch24": -4.7,
+        "ch24": -1.1,
         "on_binance": true,
         "note": "Many people are searching for it on CoinGecko right now. That is attention, not quality, and attention often peaks near a top."
       },
@@ -585,9 +577,17 @@
         "symbol": "TRUMP",
         "name": "Official Trump",
         "rank": 140,
-        "ch24": -0.2,
+        "ch24": 2.3,
         "on_binance": true,
         "note": "Many people are searching for it on CoinGecko right now. That is attention, not quality, and attention often peaks near a top."
+      },
+      {
+        "symbol": "BLESS",
+        "name": "Bless",
+        "rank": 574,
+        "ch24": 2.4,
+        "on_binance": false,
+        "note": "Many people are searching for it on CoinGecko right now. That is attention, not quality, and attention often peaks near a top. It is a small coin (rank 574), so moves both ways are violent. Not in this screener's Binance list, so none of the checks here apply."
       }
     ],
     "bottoms": [
@@ -824,11 +824,11 @@
       "summary": "The market is weak. BTC is below its 50 day average and below its 200 day average, and 6% of coins are above their 50 day average. Most breakouts fail even in good markets, so in a weak market protecting cash matters more than finding a winner. There is no signal today, so by the rules there is nothing to buy. Use the lists below to learn the market and build your own watchlist, not as buy tips. Should you invest at all? Only money you can afford to lose completely, and only after a few weeks of paper trading these signals."
     },
     "global": {
-      "total_usd": 2079657268935.2363,
+      "total_usd": 2083600022803.4158,
       "btc_dom": 57.7,
       "eth_dom": 9.8,
-      "total3_usd": 677355620348.022,
-      "chg24h": -3.5
+      "total3_usd": 678305350605.4329,
+      "chg24h": -3.8
     },
     "fng": {
       "value": 12,
@@ -1084,66 +1084,66 @@
         "note": "EUL is 1.1% above support at 1.22, a recent swing low where buyers stepped in. Trend: sideways. A daily close below 1.22 breaks it."
       },
       {
-        "symbol": "RAY",
-        "price": 1.3256,
-        "support": 1.3048,
-        "gap_pct": 1.59,
+        "symbol": "AVAX",
+        "price": 6.504,
+        "support": 6.376,
+        "gap_pct": 2.01,
         "trend": "Downtrend",
-        "ch30": -18.5,
+        "ch30": -25.2,
         "plan": {
-          "atr_pct": 8.2,
+          "atr_pct": 6.2,
           "resistance": [
-            1.3974,
-            1.4658,
-            1.79
+            6.688,
+            6.845,
+            6.987
           ],
           "support": [
-            1.2007,
-            1.1688,
-            0.7582
+            6.373,
+            6.243,
+            6.11
           ],
-          "trigger": 2.0873,
-          "ma20": 1.3601699999999999,
-          "ma50": 1.6052799999999998,
-          "ma200": 1.121198,
+          "trigger": 10.054,
+          "ma20": 6.920699999999999,
+          "ma50": 8.16548,
+          "ma200": 7.850599999999999,
           "status": "No buy",
           "entry_lo": null,
           "entry_hi": null,
           "stop": null,
-          "why": "Downtrend. No buy zone until price closes back above the 50 day average (1.60528) or breaks the 42 day high (2.0873)."
+          "why": "Downtrend. No buy zone until price closes back above the 50 day average (8.16548) or breaks the 42 day high (10.054)."
         },
-        "note": "RAY is 1.6% above support at 1.3048, a recent swing low where buyers stepped in. Trend: downtrend. A daily close below 1.3048 breaks it."
+        "note": "AVAX is 2.0% above support at 6.376, a recent swing low where buyers stepped in. Trend: downtrend. A daily close below 6.376 breaks it."
       },
       {
-        "symbol": "POL",
-        "price": 0.07478,
-        "support": 0.0735,
-        "gap_pct": 1.74,
+        "symbol": "BCH",
+        "price": 212.5,
+        "support": 207.6,
+        "gap_pct": 2.36,
         "trend": "Downtrend",
-        "ch30": -18.2,
+        "ch30": -25.3,
         "plan": {
-          "atr_pct": 4.8,
+          "atr_pct": 5.7,
           "resistance": [
-            0.07864,
-            0.08043,
-            0.08404
+            218.8,
+            226.8,
+            251.1
           ],
           "support": [
-            0.07293,
-            0.07139,
-            0.06827
+            207.6,
+            201.8,
+            195.7
           ],
-          "trigger": 0.10009,
-          "ma20": 0.078584,
-          "ma50": 0.0866132,
-          "ma200": 0.08773194999999999,
+          "trigger": 304.8,
+          "ma20": 207.91500000000002,
+          "ma50": 246.66,
+          "ma200": 250.21,
           "status": "No buy",
           "entry_lo": null,
           "entry_hi": null,
           "stop": null,
-          "why": "Downtrend. No buy zone until price closes back above the 50 day average (0.0866132) or breaks the 42 day high (0.10009)."
+          "why": "Downtrend. No buy zone until price closes back above the 50 day average (246.66) or breaks the 42 day high (304.8)."
         },
-        "note": "POL is 1.7% above support at 0.0735, a recent swing low where buyers stepped in. Trend: downtrend. A daily close below 0.0735 breaks it."
+        "note": "BCH is 2.4% above support at 207.6, a recent swing low where buyers stepped in. Trend: downtrend. A daily close below 207.6 breaks it."
       }
     ],
     "near_support_note": "Not a buy signal. In our backtests, buying bounces at support did no better than random entries, so this list is for watching only. A daily close below the support means it broke.",
@@ -1151,8 +1151,8 @@
       {
         "id": "yield-farming",
         "name": "Yield Farming",
-        "chg24h": 1.8,
-        "mcap_busd": 9.0,
+        "chg24h": 1.2,
+        "mcap_busd": 8.9,
         "top": [
           "Uniswap",
           "Bitway",
@@ -1171,43 +1171,10 @@
         ]
       },
       {
-        "id": "lending-borrowing",
-        "name": "Lending/Borrowing Protocols",
-        "chg24h": 0.3,
-        "mcap_busd": 3.9,
-        "top": [
-          "Aave",
-          "Morpho",
-          "Olympus"
-        ]
-      },
-      {
-        "id": "wallets",
-        "name": "Wallets",
-        "chg24h": 0.2,
-        "mcap_busd": 2.1,
-        "top": [
-          "Kaspa",
-          "Beldex",
-          "Backpack"
-        ]
-      },
-      {
-        "id": "masternodes",
-        "name": "Masternodes",
-        "chg24h": -0.2,
-        "mcap_busd": 1.0,
-        "top": [
-          "Beldex",
-          "Dash",
-          "Ontology"
-        ]
-      },
-      {
         "id": "base-native",
         "name": "Base Native",
-        "chg24h": -0.3,
-        "mcap_busd": 101.7,
+        "chg24h": -0.4,
+        "mcap_busd": 101.6,
         "top": [
           "Usd Coin",
           "Usds",
@@ -1215,10 +1182,43 @@
         ]
       },
       {
+        "id": "synthetic-dollar",
+        "name": "Synthetic Dollar",
+        "chg24h": -0.4,
+        "mcap_busd": 6.8,
+        "top": [
+          "Ethena Usde",
+          "Falcon Finance",
+          "Usdai"
+        ]
+      },
+      {
+        "id": "lending-borrowing",
+        "name": "Lending/Borrowing Protocols",
+        "chg24h": -0.4,
+        "mcap_busd": 3.8,
+        "top": [
+          "Aave",
+          "Morpho",
+          "Olympus"
+        ]
+      },
+      {
+        "id": "bitcoin-fork",
+        "name": "Bitcoin Fork",
+        "chg24h": -0.5,
+        "mcap_busd": 4.7,
+        "top": [
+          "Bitcoin Cash",
+          "Bitcoin Cash Sv",
+          "Ecash"
+        ]
+      },
+      {
         "id": "real-world-assets-rwa",
         "name": "Real World Assets (RWA)",
-        "chg24h": -0.5,
-        "mcap_busd": 70.0,
+        "chg24h": -0.8,
+        "mcap_busd": 69.9,
         "top": [
           "Figure Heloc",
           "Chainlink",
@@ -1226,14 +1226,14 @@
         ]
       },
       {
-        "id": "synthetic-dollar",
-        "name": "Synthetic Dollar",
-        "chg24h": -0.5,
-        "mcap_busd": 6.8,
+        "id": "gaming",
+        "name": "Gaming (GameFi)",
+        "chg24h": -0.9,
+        "mcap_busd": 2.8,
         "top": [
-          "Ethena Usde",
-          "Falcon Finance",
-          "Usdai"
+          "Beam 2",
+          "Floki",
+          "Gmt Token"
         ]
       }
     ],
@@ -1587,6 +1587,11 @@
         "t": 1796180473,
         "btc_dom": 57.7,
         "total3": 677355620348.022
+      },
+      {
+        "t": 1796184091,
+        "btc_dom": 57.7,
+        "total3": 678305350605.4329
       }
     ],
     "rotation": {
@@ -1594,7 +1599,7 @@
       "text": "Most altcoins beat BTC this week and are rising, while BTC dominance is flat or falling.",
       "btc_7d": -0.2,
       "alt_median_7d": 3.2,
-      "btc_dom_7d_change": -0.1,
+      "btc_dom_7d_change": 0.1,
       "how": "Compares the median 7 day move of all scanned altcoins with BTC, plus the 7 day change in BTC dominance once a week of history is stored."
     },
     "sector_coins": [
@@ -1602,13 +1607,13 @@
         "symbol": "UNI",
         "name": "Uniswap",
         "sector": "Yield Farming",
-        "mcap_musd": 2912,
+        "mcap_musd": 2908,
         "rank": 26,
-        "price": 4.8,
+        "price": 4.79,
         "binance_days": null,
         "binance_days_min": 220,
         "facts": [
-          "In Yield Farming, a sector up 1.8% today.",
+          "In Yield Farming, a sector up 1.2% today.",
           "-34% over 30 days, +4% over 7 days.",
           "Daily trend: downtrend."
         ],
@@ -1620,14 +1625,14 @@
         "symbol": "AAVE",
         "name": "Aave",
         "sector": "Yield Farming",
-        "mcap_musd": 1491,
+        "mcap_musd": 1496,
         "rank": 51,
-        "price": 96.55,
+        "price": 96.85,
         "binance_days": null,
         "binance_days_min": 220,
         "facts": [
-          "In Yield Farming, a sector up 1.8% today.",
-          "-29% over 30 days, +4% over 7 days.",
+          "In Yield Farming, a sector up 1.2% today.",
+          "-28% over 30 days, +4% over 7 days.",
           "Daily trend: downtrend."
         ],
         "risks": [
@@ -1638,14 +1643,14 @@
         "symbol": "CAKE",
         "name": "PancakeSwap",
         "sector": "Yield Farming",
-        "mcap_musd": 494,
-        "rank": 96,
+        "mcap_musd": 495,
+        "rank": 95,
         "price": 1.56,
         "binance_days": null,
         "binance_days_min": null,
         "facts": [
-          "In Yield Farming, a sector up 1.8% today.",
-          "-19% over 30 days, +3% over 7 days."
+          "In Yield Farming, a sector up 1.2% today.",
+          "-18% over 30 days, +4% over 7 days."
         ],
         "risks": [
           "No standout risk in this data, which is not the same as safe."
@@ -1655,32 +1660,66 @@
         "symbol": "RAY",
         "name": "Raydium",
         "sector": "Yield Farming",
-        "mcap_musd": 357,
+        "mcap_musd": 358,
         "rank": 112,
-        "price": 1.32,
+        "price": 1.33,
+        "binance_days": null,
+        "binance_days_min": null,
+        "facts": [
+          "In Yield Farming, a sector up 1.2% today.",
+          "-18% over 30 days, +9% over 7 days."
+        ],
+        "risks": [
+          "Only 49% of supply circulating, so unlocks can add selling."
+        ]
+      },
+      {
+        "symbol": "LINK",
+        "name": "Chainlink",
+        "sector": "Base Native",
+        "mcap_musd": 6831,
+        "rank": 17,
+        "price": 8.91,
         "binance_days": null,
         "binance_days_min": 220,
         "facts": [
-          "In Yield Farming, a sector up 1.8% today.",
-          "-18% over 30 days, +8% over 7 days.",
+          "In Base Native, a sector down 0.4% today.",
+          "-21% over 30 days, +2% over 7 days.",
           "Daily trend: downtrend."
         ],
         "risks": [
-          "Only 49% of supply circulating, so unlocks can add selling.",
+          "Below its 50 day average: the trend is still down."
+        ]
+      },
+      {
+        "symbol": "DOT",
+        "name": "Polkadot",
+        "sector": "Base Native",
+        "mcap_musd": 1144,
+        "rank": 63,
+        "price": 0.666823,
+        "binance_days": null,
+        "binance_days_min": 220,
+        "facts": [
+          "In Base Native, a sector down 0.4% today.",
+          "-30% over 30 days, +3% over 7 days.",
+          "Daily trend: downtrend."
+        ],
+        "risks": [
           "Below its 50 day average: the trend is still down."
         ]
       },
       {
         "symbol": "MORPHO",
         "name": "Morpho",
-        "sector": "Lending/Borrowing Protocols",
-        "mcap_musd": 1104,
+        "sector": "Base Native",
+        "mcap_musd": 1102,
         "rank": 64,
         "price": 1.56,
         "binance_days": null,
         "binance_days_min": null,
         "facts": [
-          "In Lending/Borrowing Protocols, a sector up 0.3% today.",
+          "In Base Native, a sector down 0.4% today.",
           "-30% over 30 days, +1% over 7 days."
         ],
         "risks": [
@@ -1688,54 +1727,21 @@
         ]
       },
       {
-        "symbol": "COMP",
-        "name": "Compound",
-        "sector": "Lending/Borrowing Protocols",
-        "mcap_musd": 181,
-        "rank": 163,
-        "price": 18.14,
+        "symbol": "ICP",
+        "name": "Internet Computer",
+        "sector": "Base Native",
+        "mcap_musd": 1093,
+        "rank": 65,
+        "price": 1.96,
         "binance_days": null,
-        "binance_days_min": null,
+        "binance_days_min": 220,
         "facts": [
-          "In Lending/Borrowing Protocols, a sector up 0.3% today.",
-          "-11% over 30 days, +6% over 7 days."
+          "In Base Native, a sector down 0.4% today.",
+          "-23% over 30 days, -1% over 7 days.",
+          "Daily trend: downtrend."
         ],
         "risks": [
-          "No standout risk in this data, which is not the same as safe."
-        ]
-      },
-      {
-        "symbol": "KMNO",
-        "name": "Kamino",
-        "sector": "Lending/Borrowing Protocols",
-        "mcap_musd": 141,
-        "rank": 188,
-        "price": 0.0230594,
-        "binance_days": null,
-        "binance_days_min": null,
-        "facts": [
-          "In Lending/Borrowing Protocols, a sector up 0.3% today.",
-          "-29% over 30 days, +2% over 7 days."
-        ],
-        "risks": [
-          "No standout risk in this data, which is not the same as safe."
-        ]
-      },
-      {
-        "symbol": "SYRUP",
-        "name": "Maple Finance",
-        "sector": "Lending/Borrowing Protocols",
-        "mcap_musd": 88,
-        "rank": 259,
-        "price": 0.075401,
-        "binance_days": null,
-        "binance_days_min": null,
-        "facts": [
-          "In Lending/Borrowing Protocols, a sector up 0.3% today.",
-          "-53% over 30 days, +7% over 7 days."
-        ],
-        "risks": [
-          "Small cap: thin order books and large swings."
+          "Below its 50 day average: the trend is still down."
         ]
       }
     ]
@@ -1775,10 +1781,8 @@
     "NIGHT",
     "ONDO",
     "PEPE",
-    "POL",
     "PUMP",
     "QNT",
-    "RAY",
     "SKY",
     "SOL",
     "SUI",
@@ -1796,9 +1800,9 @@
     "ZRO"
   ],
   "universe": {
-    "top100_on_binance": 44,
-    "total": 53,
+    "top100_on_binance": 42,
+    "total": 51,
     "rule": "Top 100 coins by market cap with at least $2M daily volume on Binance, plus any pair over $5M"
   },
-  "last_brief_date": "2026-12-01"
+  "last_brief_date": "2026-12-02"
 }
