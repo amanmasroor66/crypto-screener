@@ -1,14 +1,14 @@
 {
-  "generated_utc": "2026-12-04 21:01",
+  "generated_utc": "2026-12-04 21:04",
   "scanned": 69,
   "market": {
     "BTC": {
-      "price": 48746.01,
-      "chg24h": -7.583
+      "price": 48653.94,
+      "chg24h": -7.087
     },
     "ETH": {
-      "price": 1536.52,
-      "chg24h": -5.264
+      "price": 1533.63,
+      "chg24h": -5.114
     }
   },
   "signals": [],
@@ -797,11 +797,11 @@
       "summary": "The market is weak. BTC is below its 50 day average and below its 200 day average, and 6% of coins are above their 50 day average. Most breakouts fail even in good markets, so in a weak market protecting cash matters more than finding a winner. There is no signal today, so by the rules there is nothing to buy. Use the lists below to learn the market and build your own watchlist, not as buy tips. Should you invest at all? Only money you can afford to lose completely, and only after a few weeks of paper trading these signals."
     },
     "global": {
-      "total_usd": 1798743783512.6045,
-      "btc_dom": 54.2,
+      "total_usd": 1809473111895.576,
+      "btc_dom": 54.3,
       "eth_dom": 10.4,
-      "total3_usd": 636902149034.2086,
-      "chg24h": -7.0
+      "total3_usd": 639004746563.039,
+      "chg24h": -8.2
     },
     "fng": {
       "value": 6,
@@ -1114,7 +1114,7 @@
       {
         "id": "yield-farming",
         "name": "Yield Farming",
-        "chg24h": 4.2,
+        "chg24h": 4.6,
         "mcap_busd": 8.8,
         "top": [
           "Bitway",
@@ -1125,8 +1125,8 @@
       {
         "id": "quantum-resistant",
         "name": "Quantum-Resistant",
-        "chg24h": 2.0,
-        "mcap_busd": 18.6,
+        "chg24h": 3.5,
+        "mcap_busd": 18.9,
         "top": [
           "Zcash",
           "Algorand",
@@ -1136,8 +1136,8 @@
       {
         "id": "zero-knowledge-zk",
         "name": "Zero Knowledge (ZK)",
-        "chg24h": 1.8,
-        "mcap_busd": 19.4,
+        "chg24h": 3.2,
+        "mcap_busd": 19.7,
         "top": [
           "Zcash",
           "Midnight 3",
@@ -1147,7 +1147,7 @@
       {
         "id": "ai-applications",
         "name": "AI Applications",
-        "chg24h": 1.3,
+        "chg24h": 1.6,
         "mcap_busd": 2.6,
         "top": [
           "Venice Token",
@@ -1158,12 +1158,34 @@
       {
         "id": "yield-bearing-tokens",
         "name": "Yield-Bearing Tokens",
-        "chg24h": 0.4,
+        "chg24h": 0.6,
         "mcap_busd": 2.8,
         "top": [
           "Ondo Us Dollar Yield",
           "Susdai",
           "Spark Usdc"
+        ]
+      },
+      {
+        "id": "privacy-coins",
+        "name": "Privacy Coins",
+        "chg24h": -0.2,
+        "mcap_busd": 23.1,
+        "top": [
+          "Zcash",
+          "Monero",
+          "Decred"
+        ]
+      },
+      {
+        "id": "base-native",
+        "name": "Base Native",
+        "chg24h": -0.9,
+        "mcap_busd": 99.2,
+        "top": [
+          "Usd Coin",
+          "Usds",
+          "Chainlink"
         ]
       },
       {
@@ -1175,28 +1197,6 @@
           "Ethena Usde",
           "Falcon Finance",
           "Usdai"
-        ]
-      },
-      {
-        "id": "base-native",
-        "name": "Base Native",
-        "chg24h": -1.0,
-        "mcap_busd": 99.1,
-        "top": [
-          "Usd Coin",
-          "Usds",
-          "Chainlink"
-        ]
-      },
-      {
-        "id": "privacy-coins",
-        "name": "Privacy Coins",
-        "chg24h": -1.5,
-        "mcap_busd": 22.8,
-        "top": [
-          "Zcash",
-          "Monero",
-          "Decred"
         ]
       }
     ],
@@ -1890,6 +1890,11 @@
         "t": 1796418089,
         "btc_dom": 54.2,
         "total3": 636902149034.2086
+      },
+      {
+        "t": 1796418267,
+        "btc_dom": 54.3,
+        "total3": 639004746563.039
       }
     ],
     "rotation": {
@@ -1897,7 +1902,7 @@
       "text": "Altcoins and BTC are moving roughly together. No rotation either way.",
       "btc_7d": -12.8,
       "alt_median_7d": -4.9,
-      "btc_dom_7d_change": -3.6,
+      "btc_dom_7d_change": -3.5,
       "how": "Compares the median 7 day move of all scanned altcoins with BTC, plus the 7 day change in BTC dominance once a week of history is stored."
     },
     "sector_coins": [
@@ -1905,13 +1910,13 @@
         "symbol": "UNI",
         "name": "Uniswap",
         "sector": "Yield Farming",
-        "mcap_musd": 2499,
+        "mcap_musd": 2492,
         "rank": 32,
         "price": 4.12,
         "binance_days": null,
         "binance_days_min": 220,
         "facts": [
-          "In Yield Farming, a sector up 4.2% today.",
+          "In Yield Farming, a sector up 4.6% today.",
           "-45% over 30 days, -15% over 7 days.",
           "Daily trend: downtrend."
         ],
@@ -1923,13 +1928,13 @@
         "symbol": "AAVE",
         "name": "Aave",
         "sector": "Yield Farming",
-        "mcap_musd": 1338,
+        "mcap_musd": 1336,
         "rank": 52,
-        "price": 86.61,
+        "price": 86.6,
         "binance_days": null,
         "binance_days_min": 220,
         "facts": [
-          "In Yield Farming, a sector up 4.2% today.",
+          "In Yield Farming, a sector up 4.6% today.",
           "-33% over 30 days, -9% over 7 days.",
           "Daily trend: downtrend."
         ],
@@ -1941,13 +1946,13 @@
         "symbol": "CAKE",
         "name": "PancakeSwap",
         "sector": "Yield Farming",
-        "mcap_musd": 432,
+        "mcap_musd": 431,
         "rank": 98,
         "price": 1.36,
         "binance_days": null,
         "binance_days_min": 220,
         "facts": [
-          "In Yield Farming, a sector up 4.2% today.",
+          "In Yield Farming, a sector up 4.6% today.",
           "-32% over 30 days, -13% over 7 days.",
           "Daily trend: downtrend."
         ],
@@ -1959,13 +1964,13 @@
         "symbol": "RAY",
         "name": "Raydium",
         "sector": "Yield Farming",
-        "mcap_musd": 322,
+        "mcap_musd": 321,
         "rank": 116,
         "price": 1.19,
         "binance_days": null,
         "binance_days_min": null,
         "facts": [
-          "In Yield Farming, a sector up 4.2% today.",
+          "In Yield Farming, a sector up 4.6% today.",
           "-31% over 30 days, -10% over 7 days."
         ],
         "risks": [
@@ -1976,13 +1981,13 @@
         "symbol": "ZEC",
         "name": "Zcash",
         "sector": "Quantum-Resistant",
-        "mcap_musd": 16625,
+        "mcap_musd": 16495,
         "rank": 10,
-        "price": 970.67,
+        "price": 967.79,
         "binance_days": null,
         "binance_days_min": 220,
         "facts": [
-          "In Quantum-Resistant, a sector up 2.0% today.",
+          "In Quantum-Resistant, a sector up 3.5% today.",
           "-24% over 30 days, +30% over 7 days.",
           "Daily trend: downtrend."
         ],
@@ -1994,13 +1999,13 @@
         "symbol": "ALGO",
         "name": "Algorand",
         "sector": "Quantum-Resistant",
-        "mcap_musd": 868,
+        "mcap_musd": 873,
         "rank": 69,
-        "price": 0.09573,
+        "price": 0.096371,
         "binance_days": null,
         "binance_days_min": 220,
         "facts": [
-          "In Quantum-Resistant, a sector up 2.0% today.",
+          "In Quantum-Resistant, a sector up 3.5% today.",
           "-4% over 30 days, +17% over 7 days.",
           "Daily trend: sideways."
         ],
@@ -2012,13 +2017,13 @@
         "symbol": "INJ",
         "name": "Injective",
         "sector": "Quantum-Resistant",
-        "mcap_musd": 608,
+        "mcap_musd": 607,
         "rank": 85,
-        "price": 6.07,
+        "price": 6.08,
         "binance_days": null,
         "binance_days_min": 220,
         "facts": [
-          "In Quantum-Resistant, a sector up 2.0% today.",
+          "In Quantum-Resistant, a sector up 3.5% today.",
           "-22% over 30 days, -5% over 7 days.",
           "Daily trend: downtrend."
         ],
@@ -2030,13 +2035,13 @@
         "symbol": "STRK",
         "name": "Starknet",
         "sector": "Quantum-Resistant",
-        "mcap_musd": 262,
+        "mcap_musd": 263,
         "rank": 123,
-        "price": 0.0332171,
+        "price": 0.03335835,
         "binance_days": null,
         "binance_days_min": 220,
         "facts": [
-          "In Quantum-Resistant, a sector up 2.0% today.",
+          "In Quantum-Resistant, a sector up 3.5% today.",
           "-23% over 30 days, +6% over 7 days.",
           "Daily trend: downtrend."
         ],
@@ -2048,13 +2053,13 @@
         "symbol": "NIGHT",
         "name": "Midnight",
         "sector": "Zero Knowledge (ZK)",
-        "mcap_musd": 816,
+        "mcap_musd": 813,
         "rank": 73,
-        "price": 0.04904364,
+        "price": 0.04898219,
         "binance_days": null,
         "binance_days_min": 220,
         "facts": [
-          "In Zero Knowledge (ZK), a sector up 1.8% today.",
+          "In Zero Knowledge (ZK), a sector up 3.2% today.",
           "+15% over 30 days, -3% over 7 days.",
           "Daily trend: uptrend."
         ],
@@ -2066,13 +2071,13 @@
         "symbol": "POL",
         "name": "POL (ex-MATIC)",
         "sector": "Zero Knowledge (ZK)",
-        "mcap_musd": 706,
+        "mcap_musd": 705,
         "rank": 79,
-        "price": 0.066135,
+        "price": 0.066216,
         "binance_days": null,
         "binance_days_min": 220,
         "facts": [
-          "In Zero Knowledge (ZK), a sector up 1.8% today.",
+          "In Zero Knowledge (ZK), a sector up 3.2% today.",
           "-31% over 30 days, -15% over 7 days.",
           "Daily trend: downtrend."
         ],
@@ -2086,11 +2091,11 @@
         "sector": "Zero Knowledge (ZK)",
         "mcap_musd": 73,
         "rank": 284,
-        "price": 0.080987,
+        "price": 0.080897,
         "binance_days": null,
         "binance_days_min": null,
         "facts": [
-          "In Zero Knowledge (ZK), a sector up 1.8% today.",
+          "In Zero Knowledge (ZK), a sector up 3.2% today.",
           "-33% over 30 days, -14% over 7 days."
         ],
         "risks": [
@@ -2108,7 +2113,7 @@
         "binance_days": null,
         "binance_days_min": null,
         "facts": [
-          "In Zero Knowledge (ZK), a sector up 1.8% today.",
+          "In Zero Knowledge (ZK), a sector up 3.2% today.",
           "-31% over 30 days, -2% over 7 days."
         ],
         "risks": [
