@@ -1,14 +1,14 @@
 {
-  "generated_utc": "2026-12-05 21:01",
+  "generated_utc": "2026-12-05 22:01",
   "scanned": 81,
   "market": {
     "BTC": {
-      "price": 43178.21,
-      "chg24h": -11.557
+      "price": 43669.98,
+      "chg24h": -9.062
     },
     "ETH": {
-      "price": 1318.86,
-      "chg24h": -14.371
+      "price": 1340.21,
+      "chg24h": -10.722
     }
   },
   "signals": [],
@@ -465,7 +465,7 @@
         "symbol": "BTC",
         "name": "Bitcoin",
         "rank": 1,
-        "ch24": -10.6,
+        "ch24": -9.0,
         "on_binance": true,
         "note": "Many people are searching for it on CoinGecko right now. That is attention, not quality, and attention often peaks near a top."
       },
@@ -473,47 +473,47 @@
         "symbol": "ALGO",
         "name": "Algorand",
         "rank": 53,
-        "ch24": 38.6,
+        "ch24": 43.9,
         "on_binance": true,
         "note": "Many people are searching for it on CoinGecko right now. That is attention, not quality, and attention often peaks near a top."
       },
       {
-        "symbol": "USDC",
-        "name": "USDC",
-        "rank": 4,
-        "ch24": 0.0,
-        "on_binance": false,
-        "note": "Many people are searching for it on CoinGecko right now. That is attention, not quality, and attention often peaks near a top. Not in this screener's Binance list, so none of the checks here apply."
+        "symbol": "BNB",
+        "name": "BNB",
+        "rank": 5,
+        "ch24": -9.4,
+        "on_binance": true,
+        "note": "Many people are searching for it on CoinGecko right now. That is attention, not quality, and attention often peaks near a top."
+      },
+      {
+        "symbol": "SOL",
+        "name": "Solana",
+        "rank": 7,
+        "ch24": -5.8,
+        "on_binance": true,
+        "note": "Many people are searching for it on CoinGecko right now. That is attention, not quality, and attention often peaks near a top."
       },
       {
         "symbol": "QTC",
         "name": "Quantus",
         "rank": 581,
-        "ch24": 52.8,
+        "ch24": 25.8,
         "on_binance": false,
         "note": "Many people are searching for it on CoinGecko right now. That is attention, not quality, and attention often peaks near a top. It is a small coin (rank 581), so moves both ways are violent. Not in this screener's Binance list, so none of the checks here apply."
       },
       {
-        "symbol": "STRK",
-        "name": "Starknet",
-        "rank": 100,
-        "ch24": 45.9,
+        "symbol": "HYPE",
+        "name": "Hyperliquid",
+        "rank": 11,
+        "ch24": -3.4,
         "on_binance": true,
         "note": "Many people are searching for it on CoinGecko right now. That is attention, not quality, and attention often peaks near a top."
       },
       {
-        "symbol": "TAO",
-        "name": "Bittensor",
-        "rank": 42,
-        "ch24": -11.9,
-        "on_binance": true,
-        "note": "Many people are searching for it on CoinGecko right now. That is attention, not quality, and attention often peaks near a top."
-      },
-      {
-        "symbol": "ETH",
-        "name": "Ethereum",
-        "rank": 3,
-        "ch24": -13.9,
+        "symbol": "CKB",
+        "name": "Nervos Network",
+        "rank": 229,
+        "ch24": 81.6,
         "on_binance": true,
         "note": "Many people are searching for it on CoinGecko right now. That is attention, not quality, and attention often peaks near a top."
       }
@@ -746,11 +746,11 @@
       "summary": "The market is weak. BTC is below its 50 day average and below its 200 day average, and 3% of coins are above their 50 day average. Most breakouts fail even in good markets, so in a weak market protecting cash matters more than finding a winner. There is no signal today, so by the rules there is nothing to buy. Use the lists below to learn the market and build your own watchlist, not as buy tips. Should you invest at all? Only money you can afford to lose completely, and only after a few weeks of paper trading these signals."
     },
     "global": {
-      "total_usd": 1635436352495.3962,
-      "btc_dom": 53.1,
-      "eth_dom": 9.8,
-      "total3_usd": 606347661602.0574,
-      "chg24h": -12.0
+      "total_usd": 1646654905905.9417,
+      "btc_dom": 53.2,
+      "eth_dom": 9.9,
+      "total3_usd": 607458279002.9554,
+      "chg24h": -11.1
     },
     "fng": {
       "value": 9,
@@ -1062,8 +1062,8 @@
       {
         "id": "sidechain",
         "name": "SideChain",
-        "chg24h": 2.0,
-        "mcap_busd": 1.0,
+        "chg24h": 9.0,
+        "mcap_busd": 1.1,
         "top": [
           "Starknet",
           "Blockstack",
@@ -1071,20 +1071,9 @@
         ]
       },
       {
-        "id": "yield-bearing-tokens",
-        "name": "Yield-Bearing Tokens",
-        "chg24h": -0.2,
-        "mcap_busd": 2.8,
-        "top": [
-          "Ondo Us Dollar Yield",
-          "Susdai",
-          "Spark Usdc"
-        ]
-      },
-      {
         "id": "ai-applications",
         "name": "AI Applications",
-        "chg24h": -0.2,
+        "chg24h": 3.7,
         "mcap_busd": 2.6,
         "top": [
           "Venice Token",
@@ -1093,43 +1082,10 @@
         ]
       },
       {
-        "id": "base-native",
-        "name": "Base Native",
-        "chg24h": -1.6,
-        "mcap_busd": 97.6,
-        "top": [
-          "Usd Coin",
-          "Usds",
-          "Chainlink"
-        ]
-      },
-      {
-        "id": "real-world-assets-rwa",
-        "name": "Real World Assets (RWA)",
-        "chg24h": -1.8,
-        "mcap_busd": 67.3,
-        "top": [
-          "Figure Heloc",
-          "Chainlink",
-          "Stellar"
-        ]
-      },
-      {
-        "id": "synthetic-dollar",
-        "name": "Synthetic Dollar",
-        "chg24h": -2.8,
-        "mcap_busd": 6.5,
-        "top": [
-          "Ethena Usde",
-          "Falcon Finance",
-          "Usdai"
-        ]
-      },
-      {
         "id": "directed-acyclic-graph-dag",
         "name": "Directed Acyclic Graph (DAG)",
-        "chg24h": -2.9,
-        "mcap_busd": 2.8,
+        "chg24h": 2.6,
+        "mcap_busd": 2.9,
         "top": [
           "Hedera Hashgraph",
           "Kaspa",
@@ -1137,14 +1093,58 @@
         ]
       },
       {
+        "id": "rollup",
+        "name": "Rollup",
+        "chg24h": 2.6,
+        "mcap_busd": 1.6,
+        "top": [
+          "Arbitrum",
+          "Starknet",
+          "Optimism"
+        ]
+      },
+      {
+        "id": "prediction-markets",
+        "name": "Prediction Markets",
+        "chg24h": 0.6,
+        "mcap_busd": 1.1,
+        "top": [
+          "Rain",
+          "Dexsport",
+          "Overtime"
+        ]
+      },
+      {
         "id": "decentralized-options",
         "name": "Options",
-        "chg24h": -3.1,
+        "chg24h": 0.4,
         "mcap_busd": 1.4,
         "top": [
           "Rain",
           "Derive",
           "Hegic"
+        ]
+      },
+      {
+        "id": "yield-bearing-tokens",
+        "name": "Yield-Bearing Tokens",
+        "chg24h": -0.1,
+        "mcap_busd": 2.8,
+        "top": [
+          "Ondo Us Dollar Yield",
+          "Susdai",
+          "Spark Usdc"
+        ]
+      },
+      {
+        "id": "real-world-assets-rwa",
+        "name": "Real World Assets (RWA)",
+        "chg24h": -0.3,
+        "mcap_busd": 67.9,
+        "top": [
+          "Figure Heloc",
+          "Chainlink",
+          "Stellar"
         ]
       }
     ],
@@ -1973,6 +1973,11 @@
         "t": 1796504509,
         "btc_dom": 53.1,
         "total3": 606347661602.0574
+      },
+      {
+        "t": 1796508120,
+        "btc_dom": 53.2,
+        "total3": 607458279002.9554
       }
     ],
     "rotation": {
@@ -1980,7 +1985,7 @@
       "text": "Altcoins and BTC are moving roughly together. No rotation either way.",
       "btc_7d": -24.1,
       "alt_median_7d": -19.8,
-      "btc_dom_7d_change": -4.6,
+      "btc_dom_7d_change": -4.5,
       "how": "Compares the median 7 day move of all scanned altcoins with BTC, plus the 7 day change in BTC dominance once a week of history is stored."
     },
     "sector_coins": [
@@ -1988,14 +1993,14 @@
         "symbol": "STRK",
         "name": "Starknet",
         "sector": "SideChain",
-        "mcap_musd": 378,
-        "rank": 100,
-        "price": 0.04787797,
+        "mcap_musd": 417,
+        "rank": 99,
+        "price": 0.052771,
         "binance_days": null,
         "binance_days_min": 220,
         "facts": [
-          "In SideChain, a sector up 2.0% today.",
-          "+18% over 30 days, +59% over 7 days.",
+          "In SideChain, a sector up 9.0% today.",
+          "+31% over 30 days, +73% over 7 days.",
           "Daily trend: downtrend."
         ],
         "risks": [
@@ -2006,14 +2011,14 @@
         "symbol": "STX",
         "name": "Stacks",
         "sector": "SideChain",
-        "mcap_musd": 348,
+        "mcap_musd": 353,
         "rank": 104,
-        "price": 0.184452,
+        "price": 0.18686,
         "binance_days": null,
         "binance_days_min": 220,
         "facts": [
-          "In SideChain, a sector up 2.0% today.",
-          "-48% over 30 days, -30% over 7 days.",
+          "In SideChain, a sector up 9.0% today.",
+          "-47% over 30 days, -29% over 7 days.",
           "Daily trend: downtrend."
         ],
         "risks": [
@@ -2024,17 +2029,69 @@
         "symbol": "GNO",
         "name": "Gnosis",
         "sector": "SideChain",
-        "mcap_musd": 180,
-        "rank": 151,
-        "price": 68.39,
+        "mcap_musd": 183,
+        "rank": 152,
+        "price": 69.27,
         "binance_days": null,
         "binance_days_min": null,
         "facts": [
-          "In SideChain, a sector up 2.0% today.",
-          "-40% over 30 days, -18% over 7 days."
+          "In SideChain, a sector up 9.0% today.",
+          "-39% over 30 days, -17% over 7 days."
         ],
         "risks": [
           "No standout risk in this data, which is not the same as safe."
+        ]
+      },
+      {
+        "symbol": "HBAR",
+        "name": "Hedera",
+        "sector": "Directed Acyclic Graph (DAG)",
+        "mcap_musd": 2189,
+        "rank": 37,
+        "price": 0.049389,
+        "binance_days": null,
+        "binance_days_min": 220,
+        "facts": [
+          "In Directed Acyclic Graph (DAG), a sector up 2.6% today.",
+          "-28% over 30 days, -6% over 7 days.",
+          "Daily trend: downtrend."
+        ],
+        "risks": [
+          "Below its 50 day average: the trend is still down."
+        ]
+      },
+      {
+        "symbol": "IOTA",
+        "name": "IOTA",
+        "sector": "Directed Acyclic Graph (DAG)",
+        "mcap_musd": 131,
+        "rank": 184,
+        "price": 0.02738692,
+        "binance_days": null,
+        "binance_days_min": null,
+        "facts": [
+          "In Directed Acyclic Graph (DAG), a sector up 2.6% today.",
+          "-28% over 30 days, -15% over 7 days."
+        ],
+        "risks": [
+          "No standout risk in this data, which is not the same as safe."
+        ]
+      },
+      {
+        "symbol": "XNO",
+        "name": "Nano",
+        "sector": "Directed Acyclic Graph (DAG)",
+        "mcap_musd": 32,
+        "rank": 481,
+        "price": 0.238165,
+        "binance_days": null,
+        "binance_days_min": null,
+        "facts": [
+          "In Directed Acyclic Graph (DAG), a sector up 2.6% today.",
+          "-25% over 30 days, -16% over 7 days."
+        ],
+        "risks": [
+          "Small cap: thin order books and large swings."
         ]
       }
     ]
