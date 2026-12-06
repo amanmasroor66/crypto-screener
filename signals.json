@@ -1,14 +1,14 @@
 {
-  "generated_utc": "2026-12-06 14:01",
-  "scanned": 63,
+  "generated_utc": "2026-12-06 15:01",
+  "scanned": 62,
   "market": {
     "BTC": {
-      "price": 46087.41,
-      "chg24h": 9.196
+      "price": 45950.01,
+      "chg24h": 7.222
     },
     "ETH": {
-      "price": 1418.69,
-      "chg24h": 9.921
+      "price": 1424.28,
+      "chg24h": 9.004
     }
   },
   "signals": [],
@@ -405,15 +405,15 @@
         "symbol": "BTC",
         "name": "Bitcoin",
         "rank": 1,
-        "ch24": 9.2,
+        "ch24": 7.1,
         "on_binance": true,
         "note": "Many people are searching for it on CoinGecko right now. That is attention, not quality, and attention often peaks near a top."
       },
       {
         "symbol": "STRK",
         "name": "Starknet",
-        "rank": 88,
-        "ch24": 68.8,
+        "rank": 92,
+        "ch24": 46.6,
         "on_binance": true,
         "note": "Many people are searching for it on CoinGecko right now. That is attention, not quality, and attention often peaks near a top."
       },
@@ -421,41 +421,41 @@
         "symbol": "PENGU",
         "name": "Pudgy Penguins",
         "rank": 136,
-        "ch24": 7.5,
-        "on_binance": true,
-        "note": "Many people are searching for it on CoinGecko right now. That is attention, not quality, and attention often peaks near a top."
-      },
-      {
-        "symbol": "ALGO",
-        "name": "Algorand",
-        "rank": 61,
-        "ch24": 20.0,
+        "ch24": 7.3,
         "on_binance": true,
         "note": "Many people are searching for it on CoinGecko right now. That is attention, not quality, and attention often peaks near a top."
       },
       {
         "symbol": "QTC",
         "name": "Quantus",
-        "rank": 784,
-        "ch24": -27.3,
+        "rank": 811,
+        "ch24": -29.8,
         "on_binance": false,
-        "note": "Many people are searching for it on CoinGecko right now. That is attention, not quality, and attention often peaks near a top. It is a small coin (rank 784), so moves both ways are violent. Not in this screener's Binance list, so none of the checks here apply."
+        "note": "Many people are searching for it on CoinGecko right now. That is attention, not quality, and attention often peaks near a top. It is a small coin (rank 811), so moves both ways are violent. Not in this screener's Binance list, so none of the checks here apply."
+      },
+      {
+        "symbol": "SOL",
+        "name": "Solana",
+        "rank": 7,
+        "ch24": 10.3,
+        "on_binance": true,
+        "note": "Many people are searching for it on CoinGecko right now. That is attention, not quality, and attention often peaks near a top."
+      },
+      {
+        "symbol": "ETH",
+        "name": "Ethereum",
+        "rank": 2,
+        "ch24": 9.0,
+        "on_binance": true,
+        "note": "Many people are searching for it on CoinGecko right now. That is attention, not quality, and attention often peaks near a top."
       },
       {
         "symbol": "HYPE",
         "name": "Hyperliquid",
         "rank": 10,
-        "ch24": 9.4,
+        "ch24": 9.2,
         "on_binance": true,
         "note": "Many people are searching for it on CoinGecko right now. That is attention, not quality, and attention often peaks near a top."
-      },
-      {
-        "symbol": "AKE",
-        "name": "Akedo",
-        "rank": 964,
-        "ch24": 11.5,
-        "on_binance": false,
-        "note": "Many people are searching for it on CoinGecko right now. That is attention, not quality, and attention often peaks near a top. It is a small coin (rank 964), so moves both ways are violent. Not in this screener's Binance list, so none of the checks here apply."
       }
     ],
     "bottoms": [
@@ -651,6 +651,21 @@
     "news": [
       {
         "source": "Cointelegraph",
+        "title": "Here\u2019s what happened in crypto today",
+        "link": "https://cointelegraph.com/news/what-happened-in-crypto-today?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound"
+      },
+      {
+        "source": "Cointelegraph",
+        "title": "Payward wins conditional OCC approval for US national trust bank",
+        "link": "https://cointelegraph.com/news/payward-wins-conditional-occ-approval-for-us-national-trust-bank?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound"
+      },
+      {
+        "source": "Cointelegraph",
+        "title": "France\u2019s DeFi liability proposal could leave platforms paying",
+        "link": "https://cointelegraph.com/opinion/frances-defi-liability-proposal-could-leave-platforms-paying?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound"
+      },
+      {
+        "source": "Cointelegraph",
         "title": "Meta has cut 1.5M teen accounts following Australia social media ban: Reuters",
         "link": "https://cointelegraph.com/news/meta-has-cut-15m-teen-accounts-following-australia-social-media-ban-reuters?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound"
       },
@@ -661,23 +676,8 @@
       },
       {
         "source": "Cointelegraph",
-        "title": "Here\u2019s what happened in crypto today",
-        "link": "https://cointelegraph.com/news/what-happened-in-crypto-today?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound"
-      },
-      {
-        "source": "Cointelegraph",
         "title": "Binance announces post-quantum upgrade for blockchain security",
         "link": "https://cointelegraph.com/news/binance-announces-post-quantum-upgrade-for-blockchain-security?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound"
-      },
-      {
-        "source": "Cointelegraph",
-        "title": "Bronx man charged with $6M crypto theft in Coinbase impersonation fraud",
-        "link": "https://cointelegraph.com/news/bronx-man-charged-with-6m-crypto-theft-in-coinbase-impersonation-fraud?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound"
-      },
-      {
-        "source": "Cointelegraph",
-        "title": "Trump Media transfers $25M to cover margin call on Bitcoin-backed loan: Report",
-        "link": "https://cointelegraph.com/news/trump-media-transfers-25m-to-cover-margin-call-on-bitcoin-backed-loan-report?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound"
       }
     ],
     "regime": {
@@ -688,10 +688,10 @@
       "summary": "The market is weak. BTC is below its 50 day average and below its 200 day average, and 7% of coins are above their 50 day average. Most breakouts fail even in good markets, so in a weak market protecting cash matters more than finding a winner. There is no signal today, so by the rules there is nothing to buy. Use the lists below to learn the market and build your own watchlist, not as buy tips. Should you invest at all? Only money you can afford to lose completely, and only after a few weeks of paper trading these signals."
     },
     "global": {
-      "total_usd": 1695957875718.52,
-      "btc_dom": 54.6,
-      "eth_dom": 10.2,
-      "total3_usd": 596400762778.2739,
+      "total_usd": 1721745976102.355,
+      "btc_dom": 53.5,
+      "eth_dom": 10.1,
+      "total3_usd": 625944154740.6633,
       "chg24h": 3.8
     },
     "fng": {
@@ -828,6 +828,28 @@
     "near_support_note": "Not a buy signal. In our backtests, buying bounces at support did no better than random entries, so this list is for watching only. A daily close below the support means it broke.",
     "sectors": [
       {
+        "id": "rollup",
+        "name": "Rollup",
+        "chg24h": 24.7,
+        "mcap_busd": 1.8,
+        "top": [
+          "Arbitrum",
+          "Starknet",
+          "Optimism"
+        ]
+      },
+      {
+        "id": "sidechain",
+        "name": "SideChain",
+        "chg24h": 24.3,
+        "mcap_busd": 1.2,
+        "top": [
+          "Starknet",
+          "Blockstack",
+          "Gnosis"
+        ]
+      },
+      {
         "id": "the-boy-s-club",
         "name": "The Boy\u2019s Club",
         "chg24h": 19.2,
@@ -850,31 +872,9 @@
         ]
       },
       {
-        "id": "directed-acyclic-graph-dag",
-        "name": "Directed Acyclic Graph (DAG)",
-        "chg24h": 15.5,
-        "mcap_busd": 3.1,
-        "top": [
-          "Hedera Hashgraph",
-          "Kaspa",
-          "Iota"
-        ]
-      },
-      {
-        "id": "privacy-blockchain",
-        "name": "Privacy Blockchain",
-        "chg24h": 14.7,
-        "mcap_busd": 6.0,
-        "top": [
-          "Canton Network",
-          "Midnight 3",
-          "Beldex"
-        ]
-      },
-      {
         "id": "bitcoin-fork",
         "name": "Bitcoin Fork",
-        "chg24h": 14.1,
+        "chg24h": 15.0,
         "mcap_busd": 3.9,
         "top": [
           "Bitcoin Cash",
@@ -883,21 +883,21 @@
         ]
       },
       {
-        "id": "layer-2",
-        "name": "Layer 2 (L2)",
-        "chg24h": 13.8,
-        "mcap_busd": 6.6,
+        "id": "directed-acyclic-graph-dag",
+        "name": "Directed Acyclic Graph (DAG)",
+        "chg24h": 14.2,
+        "mcap_busd": 3.1,
         "top": [
-          "Okb",
-          "Mantle",
-          "Arbitrum"
+          "Hedera Hashgraph",
+          "Kaspa",
+          "Iota"
         ]
       },
       {
         "id": "4chan-themed",
         "name": "4chan-Themed",
-        "chg24h": 11.9,
-        "mcap_busd": 9.6,
+        "chg24h": 13.4,
+        "mcap_busd": 9.7,
         "top": [
           "Dogecoin",
           "Pepe",
@@ -905,23 +905,18 @@
         ]
       },
       {
-        "id": "solana-meme-coins",
-        "name": "Solana Meme",
-        "chg24h": 10.8,
-        "mcap_busd": 1.7,
+        "id": "privacy-blockchain",
+        "name": "Privacy Blockchain",
+        "chg24h": 13.0,
+        "mcap_busd": 5.9,
         "top": [
-          "Official Trump",
-          "Pudgy Penguins",
-          "Bonk"
+          "Canton Network",
+          "Midnight 3",
+          "Beldex"
         ]
       }
     ],
     "global_history": [
-      {
-        "t": 1794812925,
-        "btc_dom": 59.3,
-        "total3": 668347110195.3949
-      },
       {
         "t": 1794832128,
         "btc_dom": 59.2,
@@ -1816,6 +1811,11 @@
         "t": 1796565692,
         "btc_dom": 54.6,
         "total3": 596400762778.2739
+      },
+      {
+        "t": 1796569275,
+        "btc_dom": 53.5,
+        "total3": 625944154740.6633
       }
     ],
     "rotation": {
@@ -1823,22 +1823,22 @@
       "text": "Altcoins and BTC are moving roughly together. No rotation either way.",
       "btc_7d": -27.4,
       "alt_median_7d": -19.0,
-      "btc_dom_7d_change": -3.2,
+      "btc_dom_7d_change": -5.1,
       "how": "Compares the median 7 day move of all scanned altcoins with BTC, plus the 7 day change in BTC dominance once a week of history is stored."
     },
     "sector_coins": [
       {
-        "symbol": "PEPE",
-        "name": "Pepe",
-        "sector": "The Boy\u2019s Club",
-        "mcap_musd": 1454,
-        "rank": 51,
-        "price": 3.46e-06,
+        "symbol": "ARB",
+        "name": "Arbitrum",
+        "sector": "Rollup",
+        "mcap_musd": 812,
+        "rank": 72,
+        "price": 0.115984,
         "binance_days": null,
         "binance_days_min": 220,
         "facts": [
-          "In The Boy\u2019s Club, a sector up 19.2% today.",
-          "-32% over 30 days, +2% over 7 days.",
+          "In Rollup, a sector up 24.7% today.",
+          "-31% over 30 days, +3% over 7 days.",
           "Daily trend: downtrend."
         ],
         "risks": [
@@ -1846,89 +1846,109 @@
         ]
       },
       {
-        "symbol": "TURBO",
-        "name": "Turbo",
-        "sector": "Frog-Themed",
-        "mcap_musd": 34,
-        "rank": 472,
-        "price": 0.0004899,
-        "binance_days": null,
-        "binance_days_min": null,
-        "facts": [
-          "In Frog-Themed, a sector up 19.0% today.",
-          "-33% over 30 days, -12% over 7 days."
-        ],
-        "risks": [
-          "Small cap: thin order books and large swings."
-        ]
-      },
-      {
-        "symbol": "BOME",
-        "name": "BOOK OF MEME",
-        "sector": "Frog-Themed",
-        "mcap_musd": 27,
-        "rank": 552,
-        "price": 0.00039229,
-        "binance_days": null,
-        "binance_days_min": null,
-        "facts": [
-          "In Frog-Themed, a sector up 19.0% today.",
-          "-40% over 30 days, -13% over 7 days."
-        ],
-        "risks": [
-          "Small cap: thin order books and large swings."
-        ]
-      },
-      {
-        "symbol": "HBAR",
-        "name": "Hedera",
-        "sector": "Directed Acyclic Graph (DAG)",
-        "mcap_musd": 2232,
-        "rank": 37,
-        "price": 0.050319,
+        "symbol": "STRK",
+        "name": "Starknet",
+        "sector": "Rollup",
+        "mcap_musd": 522,
+        "rank": 92,
+        "price": 0.066044,
         "binance_days": null,
         "binance_days_min": 220,
         "facts": [
-          "In Directed Acyclic Graph (DAG), a sector up 15.5% today.",
-          "-26% over 30 days, -2% over 7 days.",
-          "Daily trend: downtrend."
-        ],
-        "risks": [
-          "Below its 50 day average: the trend is still down."
-        ]
-      },
-      {
-        "symbol": "IOTA",
-        "name": "IOTA",
-        "sector": "Directed Acyclic Graph (DAG)",
-        "mcap_musd": 134,
-        "rank": 184,
-        "price": 0.02817016,
-        "binance_days": null,
-        "binance_days_min": null,
-        "facts": [
-          "In Directed Acyclic Graph (DAG), a sector up 15.5% today.",
-          "-26% over 30 days, -9% over 7 days."
+          "In Rollup, a sector up 24.7% today.",
+          "+64% over 30 days, +120% over 7 days.",
+          "Daily trend: sideways."
         ],
         "risks": [
           "No standout risk in this data, which is not the same as safe."
         ]
       },
       {
-        "symbol": "XNO",
-        "name": "Nano",
-        "sector": "Directed Acyclic Graph (DAG)",
-        "mcap_musd": 32,
-        "rank": 483,
-        "price": 0.243744,
+        "symbol": "OP",
+        "name": "Optimism",
+        "sector": "Rollup",
+        "mcap_musd": 152,
+        "rank": 171,
+        "price": 0.066257,
         "binance_days": null,
         "binance_days_min": null,
         "facts": [
-          "In Directed Acyclic Graph (DAG), a sector up 15.5% today.",
-          "-25% over 30 days, -13% over 7 days."
+          "In Rollup, a sector up 24.7% today.",
+          "-38% over 30 days, -6% over 7 days."
+        ],
+        "risks": [
+          "Only 53% of supply circulating, so unlocks can add selling."
+        ]
+      },
+      {
+        "symbol": "CKB",
+        "name": "Nervos Network",
+        "sector": "Rollup",
+        "mcap_musd": 76,
+        "rank": 271,
+        "price": 0.00151595,
+        "binance_days": null,
+        "binance_days_min": 220,
+        "facts": [
+          "In Rollup, a sector up 24.7% today.",
+          "+37% over 30 days, +92% over 7 days.",
+          "Daily trend: sideways."
         ],
         "risks": [
           "Small cap: thin order books and large swings."
+        ]
+      },
+      {
+        "symbol": "STX",
+        "name": "Stacks",
+        "sector": "SideChain",
+        "mcap_musd": 389,
+        "rank": 102,
+        "price": 0.205954,
+        "binance_days": null,
+        "binance_days_min": 220,
+        "facts": [
+          "In SideChain, a sector up 24.3% today.",
+          "-39% over 30 days, -22% over 7 days.",
+          "Daily trend: downtrend."
+        ],
+        "risks": [
+          "Below its 50 day average: the trend is still down."
+        ]
+      },
+      {
+        "symbol": "GNO",
+        "name": "Gnosis",
+        "sector": "SideChain",
+        "mcap_musd": 197,
+        "rank": 147,
+        "price": 74.79,
+        "binance_days": null,
+        "binance_days_min": null,
+        "facts": [
+          "In SideChain, a sector up 24.3% today.",
+          "-34% over 30 days, -10% over 7 days."
+        ],
+        "risks": [
+          "No standout risk in this data, which is not the same as safe."
+        ]
+      },
+      {
+        "symbol": "PEPE",
+        "name": "Pepe",
+        "sector": "The Boy\u2019s Club",
+        "mcap_musd": 1479,
+        "rank": 50,
+        "price": 3.52e-06,
+        "binance_days": null,
+        "binance_days_min": 220,
+        "facts": [
+          "In The Boy\u2019s Club, a sector up 19.2% today.",
+          "-30% over 30 days, +1% over 7 days.",
+          "Daily trend: downtrend."
+        ],
+        "risks": [
+          "Below its 50 day average: the trend is still down."
         ]
       }
     ]
@@ -1951,7 +1971,6 @@
     "DOGE",
     "DOT",
     "ENA",
-    "ETC",
     "ETH",
     "ETHFI",
     "FET",
@@ -1979,7 +1998,6 @@
     "RAY",
     "RENDER",
     "SHIB",
-    "SKY",
     "SOL",
     "STRK",
     "STX",
@@ -1991,6 +2009,7 @@
     "WBTC",
     "WLD",
     "WLFI",
+    "XEC",
     "XLM",
     "XPL",
     "XRP",
@@ -1999,8 +2018,8 @@
     "ZRO"
   ],
   "universe": {
-    "top100_on_binance": 51,
-    "total": 63,
+    "top100_on_binance": 49,
+    "total": 62,
     "rule": "Top 100 coins by market cap with at least $2M daily volume on Binance, plus any pair over $5M"
   },
   "last_brief_date": "2026-12-06"
