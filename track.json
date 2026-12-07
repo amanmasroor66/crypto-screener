@@ -238,5 +238,29 @@
    "targets_hit": 0,
    "last_price": 0.14441
   }
+ },
+ {
+  "id": "ESP-2026-12-06",
+  "symbol": "ESP",
+  "pair": "ESPUSDT",
+  "type": "Breakout",
+  "signal_date": "2026-12-06",
+  "entry": 0.09728,
+  "stop": 0.085158,
+  "targets": [
+   0.11477,
+   0.11832,
+   0.12114
+  ],
+  "result": {
+   "status": "open",
+   "exit_date": "",
+   "exit_reason": "",
+   "result_pct": -0.2,
+   "r": -0.02,
+   "days": 1,
+   "targets_hit": 0,
+   "last_price": 0.09728
+  }
  }
 ]
