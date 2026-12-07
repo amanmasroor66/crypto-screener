@@ -1,14 +1,14 @@
 {
-  "generated_utc": "2026-12-07 08:42",
+  "generated_utc": "2026-12-07 09:01",
   "scanned": 63,
   "market": {
     "BTC": {
-      "price": 48360.49,
-      "chg24h": 10.019
+      "price": 48523.79,
+      "chg24h": 10.596
     },
     "ETH": {
-      "price": 1501.25,
-      "chg24h": 7.43
+      "price": 1503.96,
+      "chg24h": 7.815
     }
   },
   "signals": [
@@ -24,16 +24,12 @@
       "why": "Closed above the 42 day high (0.09462) on 7.7x average volume.",
       "symbol": "ESP",
       "pair": "ESPUSDT",
-      "qvol_musd": 10.1,
-      "chg24h": 26.2,
+      "qvol_musd": 10.3,
+      "chg24h": 38.3,
       "score": 6,
       "research": {
         "source": "CoinGecko + news RSS",
-        "verified": true,
-        "mcap_musd": 78.4,
-        "rank": 264,
-        "ath_drop_pct": 51.0,
-        "circulating_pct": 20.0,
+        "verified": false,
         "news": [
           {
             "source": "Cointelegraph",
@@ -42,7 +38,7 @@
           }
         ],
         "flags": [
-          "Only 20% of supply is circulating. More tokens are still to unlock. Check the unlock calendar."
+          "CoinGecko may be showing a different coin with this ticker. Check the coin manually."
         ],
         "verdict": "Caution"
       },
@@ -561,60 +557,60 @@
     ],
     "trending": [
       {
-        "symbol": "STRK",
-        "name": "Starknet",
-        "rank": 98,
-        "ch24": -3.2,
-        "on_binance": true,
-        "note": "Many people are searching for it on CoinGecko right now. That is attention, not quality, and attention often peaks near a top."
-      },
-      {
         "symbol": "BTC",
         "name": "Bitcoin",
         "rank": 1,
-        "ch24": 10.1,
+        "ch24": 9.9,
         "on_binance": true,
         "note": "Many people are searching for it on CoinGecko right now. That is attention, not quality, and attention often peaks near a top."
       },
       {
-        "symbol": "PENGU",
-        "name": "Pudgy Penguins",
-        "rank": 132,
-        "ch24": 5.6,
-        "on_binance": false,
-        "note": "Many people are searching for it on CoinGecko right now. That is attention, not quality, and attention often peaks near a top. Not in this screener's Binance list, so none of the checks here apply."
-      },
-      {
-        "symbol": "AZTEC",
-        "name": "Aztec",
-        "rank": 401,
-        "ch24": 59.3,
-        "on_binance": false,
-        "note": "Many people are searching for it on CoinGecko right now. That is attention, not quality, and attention often peaks near a top. It is a small coin (rank 401), so moves both ways are violent. Not in this screener's Binance list, so none of the checks here apply."
-      },
-      {
-        "symbol": "ETH",
-        "name": "Ethereum",
-        "rank": 2,
-        "ch24": 7.6,
-        "on_binance": true,
-        "note": "Many people are searching for it on CoinGecko right now. That is attention, not quality, and attention often peaks near a top."
-      },
-      {
-        "symbol": "HYPE",
-        "name": "Hyperliquid",
-        "rank": 10,
-        "ch24": 4.0,
+        "symbol": "STRK",
+        "name": "Starknet",
+        "rank": 99,
+        "ch24": -7.0,
         "on_binance": true,
         "note": "Many people are searching for it on CoinGecko right now. That is attention, not quality, and attention often peaks near a top."
       },
       {
         "symbol": "QTC",
         "name": "Quantus",
-        "rank": 883,
-        "ch24": -36.0,
+        "rank": 880,
+        "ch24": -34.8,
         "on_binance": false,
-        "note": "Many people are searching for it on CoinGecko right now. That is attention, not quality, and attention often peaks near a top. It is a small coin (rank 883), so moves both ways are violent. Not in this screener's Binance list, so none of the checks here apply."
+        "note": "Many people are searching for it on CoinGecko right now. That is attention, not quality, and attention often peaks near a top. It is a small coin (rank 880), so moves both ways are violent. Not in this screener's Binance list, so none of the checks here apply."
+      },
+      {
+        "symbol": "PENGU",
+        "name": "Pudgy Penguins",
+        "rank": 132,
+        "ch24": 5.5,
+        "on_binance": false,
+        "note": "Many people are searching for it on CoinGecko right now. That is attention, not quality, and attention often peaks near a top. Not in this screener's Binance list, so none of the checks here apply."
+      },
+      {
+        "symbol": "AZTEC",
+        "name": "Aztec",
+        "rank": 393,
+        "ch24": 65.0,
+        "on_binance": false,
+        "note": "Many people are searching for it on CoinGecko right now. That is attention, not quality, and attention often peaks near a top. It is a small coin (rank 393), so moves both ways are violent. Not in this screener's Binance list, so none of the checks here apply."
+      },
+      {
+        "symbol": "HYPE",
+        "name": "Hyperliquid",
+        "rank": 10,
+        "ch24": 3.8,
+        "on_binance": true,
+        "note": "Many people are searching for it on CoinGecko right now. That is attention, not quality, and attention often peaks near a top."
+      },
+      {
+        "symbol": "ETH",
+        "name": "Ethereum",
+        "rank": 2,
+        "ch24": 7.4,
+        "on_binance": true,
+        "note": "Many people are searching for it on CoinGecko right now. That is attention, not quality, and attention often peaks near a top."
       }
     ],
     "bottoms": [
@@ -810,6 +806,11 @@
     "news": [
       {
         "source": "Cointelegraph",
+        "title": "Bitcoin ETF assets plunge 21% in a week amid quantum, AI scare",
+        "link": "https://cointelegraph.com/markets/bitcoin-etf-assets-56-billion-quantum-fears?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound"
+      },
+      {
+        "source": "Cointelegraph",
         "title": "BN254 explained: What Ethereum\u2019s warning means for crypto",
         "link": "https://cointelegraph.com/news/bn254-explained-what-ethereums-warning-means-for-crypto?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound"
       },
@@ -832,11 +833,6 @@
         "source": "Cointelegraph",
         "title": "Here\u2019s what happened in crypto today",
         "link": "https://cointelegraph.com/news/what-happened-in-crypto-today?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound"
-      },
-      {
-        "source": "Cointelegraph",
-        "title": "Payward wins conditional OCC approval for US national trust bank",
-        "link": "https://cointelegraph.com/news/payward-wins-conditional-occ-approval-for-us-national-trust-bank?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound"
       }
     ],
     "regime": {
@@ -847,10 +843,10 @@
       "summary": "The market is weak. BTC is below its 50 day average and below its 200 day average, and 10% of coins are above their 50 day average. Most breakouts fail even in good markets, so in a weak market protecting cash matters more than finding a winner. Today there is 1 signal. If you act, act only on those: read the caution flags, size so a stop out costs about 1% of your capital, and note the sell level. Should you invest at all? Only money you can afford to lose completely, and only after a few weeks of paper trading these signals."
     },
     "global": {
-      "total_usd": 1766692742949.5645,
+      "total_usd": 1757549775943.574,
       "btc_dom": 55.2,
       "eth_dom": 10.4,
-      "total3_usd": 606126061600.8375,
+      "total3_usd": 603490680021.4789,
       "chg24h": 4.0
     },
     "fng": {
@@ -1163,20 +1159,18 @@
     "near_support_note": "Not a buy signal. In our backtests, buying bounces at support did no better than random entries, so this list is for watching only. A daily close below the support means it broke.",
     "sectors": [
       {
-        "id": "frog-themed-coins",
-        "name": "Frog-Themed",
-        "chg24h": 14.2,
-        "mcap_busd": 2.0,
+        "id": "timefi",
+        "name": "TimeFi",
+        "chg24h": 19.3,
+        "mcap_busd": 1.0,
         "top": [
-          "Pepe",
-          "Ape And Pepe",
-          "Turbo"
+          "Pieverse"
         ]
       },
       {
         "id": "the-boy-s-club",
         "name": "The Boy\u2019s Club",
-        "chg24h": 14.2,
+        "chg24h": 15.9,
         "mcap_busd": 2.0,
         "top": [
           "Pepe",
@@ -1185,9 +1179,20 @@
         ]
       },
       {
+        "id": "frog-themed-coins",
+        "name": "Frog-Themed",
+        "chg24h": 15.8,
+        "mcap_busd": 2.0,
+        "top": [
+          "Pepe",
+          "Ape And Pepe",
+          "Turbo"
+        ]
+      },
+      {
         "id": "4chan-themed",
         "name": "4chan-Themed",
-        "chg24h": 11.7,
+        "chg24h": 12.3,
         "mcap_busd": 10.2,
         "top": [
           "Dogecoin",
@@ -1209,7 +1214,7 @@
       {
         "id": "elon-musk-inspired-coins",
         "name": "Elon Musk-Inspired",
-        "chg24h": 10.2,
+        "chg24h": 10.5,
         "mcap_busd": 8.0,
         "top": [
           "Dogecoin",
@@ -1220,8 +1225,8 @@
       {
         "id": "dog-themed-coins",
         "name": "Dog-Themed",
-        "chg24h": 9.7,
-        "mcap_busd": 10.8,
+        "chg24h": 10.0,
+        "mcap_busd": 10.9,
         "top": [
           "Dogecoin",
           "Shiba Inu",
@@ -1238,25 +1243,9 @@
           "Nexo",
           "Wirex"
         ]
-      },
-      {
-        "id": "bitcoin-fork",
-        "name": "Bitcoin Fork",
-        "chg24h": 8.8,
-        "mcap_busd": 4.1,
-        "top": [
-          "Bitcoin Cash",
-          "Bitcoin Cash Sv",
-          "Ecash"
-        ]
       }
     ],
     "global_history": [
-      {
-        "t": 1795331978,
-        "btc_dom": 57.7,
-        "total3": 666382433794.4867
-      },
       {
         "t": 1795349959,
         "btc_dom": 58.9,
@@ -2151,6 +2140,11 @@
         "t": 1796632947,
         "btc_dom": 55.2,
         "total3": 606126061600.8375
+      },
+      {
+        "t": 1796634131,
+        "btc_dom": 55.2,
+        "total3": 603490680021.4789
       }
     ],
     "rotation": {
@@ -2165,15 +2159,15 @@
       {
         "symbol": "PEPE",
         "name": "Pepe",
-        "sector": "Frog-Themed",
-        "mcap_musd": 1569,
+        "sector": "The Boy\u2019s Club",
+        "mcap_musd": 1601,
         "rank": 47,
-        "price": 3.73e-06,
+        "price": 3.8e-06,
         "binance_days": null,
         "binance_days_min": 220,
         "facts": [
-          "In Frog-Themed, a sector up 14.2% today.",
-          "-25% over 30 days, +3% over 7 days.",
+          "In The Boy\u2019s Club, a sector up 15.9% today.",
+          "-23% over 30 days, +8% over 7 days.",
           "Daily trend: downtrend."
         ],
         "risks": [
@@ -2185,13 +2179,13 @@
         "name": "Turbo",
         "sector": "Frog-Themed",
         "mcap_musd": 35,
-        "rank": 471,
-        "price": 0.00051049,
+        "rank": 468,
+        "price": 0.00051282,
         "binance_days": null,
         "binance_days_min": null,
         "facts": [
-          "In Frog-Themed, a sector up 14.2% today.",
-          "-31% over 30 days, -12% over 7 days."
+          "In Frog-Themed, a sector up 15.8% today.",
+          "-30% over 30 days, -11% over 7 days."
         ],
         "risks": [
           "Small cap: thin order books and large swings."
@@ -2202,51 +2196,16 @@
         "name": "BOOK OF MEME",
         "sector": "Frog-Themed",
         "mcap_musd": 30,
-        "rank": 522,
-        "price": 0.00042857,
+        "rank": 523,
+        "price": 0.00043166,
         "binance_days": null,
         "binance_days_min": null,
         "facts": [
-          "In Frog-Themed, a sector up 14.2% today.",
-          "-32% over 30 days, -7% over 7 days."
+          "In Frog-Themed, a sector up 15.8% today.",
+          "-30% over 30 days, -5% over 7 days."
         ],
         "risks": [
           "Small cap: thin order books and large swings."
-        ]
-      },
-      {
-        "symbol": "DOGE",
-        "name": "Dogecoin",
-        "sector": "4chan-Themed",
-        "mcap_musd": 7942,
-        "rank": 13,
-        "price": 0.050577,
-        "binance_days": null,
-        "binance_days_min": 220,
-        "facts": [
-          "In 4chan-Themed, a sector up 11.7% today.",
-          "-30% over 30 days, -14% over 7 days.",
-          "Daily trend: downtrend."
-        ],
-        "risks": [
-          "Below its 50 day average: the trend is still down."
-        ]
-      },
-      {
-        "symbol": "BONK",
-        "name": "Bonk",
-        "sector": "4chan-Themed",
-        "mcap_musd": 174,
-        "rank": 155,
-        "price": 1.97e-06,
-        "binance_days": null,
-        "binance_days_min": null,
-        "facts": [
-          "In 4chan-Themed, a sector up 11.7% today.",
-          "-31% over 30 days, -6% over 7 days."
-        ],
-        "risks": [
-          "No standout risk in this data, which is not the same as safe."
         ]
       }
     ]
