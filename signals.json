@@ -1,14 +1,14 @@
 {
-  "generated_utc": "2026-12-08 15:45",
-  "scanned": 62,
+  "generated_utc": "2026-12-08 16:01",
+  "scanned": 61,
   "market": {
     "BTC": {
-      "price": 46598.87,
-      "chg24h": -2.13
+      "price": 46349.46,
+      "chg24h": -2.618
     },
     "ETH": {
-      "price": 1415.8,
-      "chg24h": -3.93
+      "price": 1411.12,
+      "chg24h": -4.217
     }
   },
   "signals": [],
@@ -465,7 +465,7 @@
         "symbol": "TRUMP",
         "name": "Official Trump",
         "rank": 132,
-        "ch24": -3.0,
+        "ch24": -1.0,
         "on_binance": true,
         "note": "Many people are searching for it on CoinGecko right now. That is attention, not quality, and attention often peaks near a top."
       },
@@ -473,15 +473,23 @@
         "symbol": "BTC",
         "name": "Bitcoin",
         "rank": 1,
-        "ch24": -2.9,
+        "ch24": -2.5,
+        "on_binance": true,
+        "note": "Many people are searching for it on CoinGecko right now. That is attention, not quality, and attention often peaks near a top."
+      },
+      {
+        "symbol": "SOL",
+        "name": "Solana",
+        "rank": 7,
+        "ch24": -4.2,
         "on_binance": true,
         "note": "Many people are searching for it on CoinGecko right now. That is attention, not quality, and attention often peaks near a top."
       },
       {
         "symbol": "ZETA",
         "name": "ZetaChain",
-        "rank": 184,
-        "ch24": 77.1,
+        "rank": 200,
+        "ch24": 43.8,
         "on_binance": false,
         "note": "Many people are searching for it on CoinGecko right now. That is attention, not quality, and attention often peaks near a top. Not in this screener's Binance list, so none of the checks here apply."
       },
@@ -489,31 +497,23 @@
         "symbol": "STRK",
         "name": "Starknet",
         "rank": 100,
-        "ch24": -6.6,
-        "on_binance": true,
-        "note": "Many people are searching for it on CoinGecko right now. That is attention, not quality, and attention often peaks near a top."
-      },
-      {
-        "symbol": "ENA",
-        "name": "Ethena",
-        "rank": 56,
-        "ch24": -0.8,
+        "ch24": -11.0,
         "on_binance": true,
         "note": "Many people are searching for it on CoinGecko right now. That is attention, not quality, and attention often peaks near a top."
       },
       {
         "symbol": "PEARL",
         "name": "Pearl",
-        "rank": 90,
-        "ch24": -6.2,
+        "rank": 89,
+        "ch24": -9.8,
         "on_binance": false,
         "note": "Many people are searching for it on CoinGecko right now. That is attention, not quality, and attention often peaks near a top. Not in this screener's Binance list, so none of the checks here apply."
       },
       {
-        "symbol": "SOL",
-        "name": "Solana",
-        "rank": 7,
-        "ch24": -5.3,
+        "symbol": "ENA",
+        "name": "Ethena",
+        "rank": 56,
+        "ch24": -0.3,
         "on_binance": true,
         "note": "Many people are searching for it on CoinGecko right now. That is attention, not quality, and attention often peaks near a top."
       }
@@ -713,6 +713,11 @@
     "news": [
       {
         "source": "Cointelegraph",
+        "title": "Should Bitcoin honor old keys if quantum computers can forge signatures?",
+        "link": "https://cointelegraph.com/news/should-bitcoin-honor-old-keys-if-quantum-computers-can-forge-signatures?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound"
+      },
+      {
+        "source": "Cointelegraph",
         "title": "Crypto hacks nearly triple as AI reshapes the hunt for security flaws: Immunefi",
         "link": "https://cointelegraph.com/news/crypto-hacks-nearly-triple-ai-hunt-security-flaws-immunefi?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound"
       },
@@ -735,11 +740,6 @@
         "source": "Cointelegraph",
         "title": "Higher interest rates will hurt AI, gold and Bitcoin: Alice Liu",
         "link": "https://cointelegraph.com/magazine/higher-interest-rates-will-hurt-ai-gold-and-bitcoin-alice-liu?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound"
-      },
-      {
-        "source": "Cointelegraph",
-        "title": "Qivalis begins euro stablecoin rollout on Ethereum with select partners",
-        "link": "https://cointelegraph.com/news/qivalis-euro-stablecoin-rollout-ethereum-partners?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound"
       }
     ],
     "regime": {
@@ -750,10 +750,10 @@
       "summary": "The market is weak. BTC is below its 50 day average and below its 200 day average, and 10% of coins are above their 50 day average. Most breakouts fail even in good markets, so in a weak market protecting cash matters more than finding a winner. There is no signal today, so by the rules there is nothing to buy. Use the lists below to learn the market and build your own watchlist, not as buy tips. Should you invest at all? Only money you can afford to lose completely, and only after a few weeks of paper trading these signals."
     },
     "global": {
-      "total_usd": 1722732865129.452,
+      "total_usd": 1729656338716.0647,
       "btc_dom": 54.1,
       "eth_dom": 10.0,
-      "total3_usd": 618268858260.1165,
+      "total3_usd": 620692292750.1879,
       "chg24h": -3.2
     },
     "fng": {
@@ -1086,27 +1086,16 @@
       {
         "id": "timefi",
         "name": "TimeFi",
-        "chg24h": 9.1,
-        "mcap_busd": 1.1,
+        "chg24h": 10.3,
+        "mcap_busd": 1.2,
         "top": [
           "Pieverse"
         ]
       },
       {
-        "id": "lending-borrowing",
-        "name": "Lending/Borrowing Protocols",
-        "chg24h": 3.4,
-        "mcap_busd": 3.3,
-        "top": [
-          "Aave",
-          "Morpho",
-          "Olympus"
-        ]
-      },
-      {
         "id": "data-availability",
         "name": "Data Availability",
-        "chg24h": 3.3,
+        "chg24h": 4.0,
         "mcap_busd": 4.4,
         "top": [
           "Near",
@@ -1115,9 +1104,20 @@
         ]
       },
       {
+        "id": "lending-borrowing",
+        "name": "Lending/Borrowing Protocols",
+        "chg24h": 3.5,
+        "mcap_busd": 3.3,
+        "top": [
+          "Aave",
+          "Morpho",
+          "Olympus"
+        ]
+      },
+      {
         "id": "yield-farming",
         "name": "Yield Farming",
-        "chg24h": 2.1,
+        "chg24h": 2.7,
         "mcap_busd": 7.1,
         "top": [
           "Uniswap",
@@ -1133,13 +1133,13 @@
         "top": [
           "Pieverse",
           "Venice Token",
-          "Zetachain"
+          "Quack Ai"
         ]
       },
       {
         "id": "analytics",
         "name": "Analytics",
-        "chg24h": 0.6,
+        "chg24h": 0.8,
         "mcap_busd": 1.1,
         "top": [
           "Pyth Network",
@@ -1150,8 +1150,8 @@
       {
         "id": "artificial-intelligence",
         "name": "Artificial Intelligence (AI)",
-        "chg24h": 0.3,
-        "mcap_busd": 15.3,
+        "chg24h": 0.6,
+        "mcap_busd": 15.4,
         "top": [
           "Near",
           "Bittensor",
@@ -1161,8 +1161,8 @@
       {
         "id": "chain-abstraction",
         "name": "Chain Abstraction",
-        "chg24h": 0.3,
-        "mcap_busd": 9.6,
+        "chg24h": 0.6,
+        "mcap_busd": 9.7,
         "top": [
           "Chainlink",
           "Near",
@@ -1171,11 +1171,6 @@
       }
     ],
     "global_history": [
-      {
-        "t": 1796137292,
-        "btc_dom": 57.9,
-        "total3": 681748817325.3998
-      },
       {
         "t": 1796140879,
         "btc_dom": 58.0,
@@ -2070,98 +2065,34 @@
         "t": 1796744736,
         "btc_dom": 54.1,
         "total3": 618268858260.1165
+      },
+      {
+        "t": 1796745701,
+        "btc_dom": 54.1,
+        "total3": 620692292750.1879
       }
     ],
     "rotation": {
       "state": "NEUTRAL",
       "text": "Altcoins and BTC are moving roughly together. No rotation either way.",
       "btc_7d": -20.4,
-      "alt_median_7d": -15.0,
-      "btc_dom_7d_change": -3.9,
+      "alt_median_7d": -13.2,
+      "btc_dom_7d_change": -3.8,
       "how": "Compares the median 7 day move of all scanned altcoins with BTC, plus the 7 day change in BTC dominance once a week of history is stored."
     },
     "sector_coins": [
       {
-        "symbol": "AAVE",
-        "name": "Aave",
-        "sector": "Lending/Borrowing Protocols",
-        "mcap_musd": 1408,
-        "rank": 52,
-        "price": 91.16,
-        "binance_days": null,
-        "binance_days_min": 220,
-        "facts": [
-          "In Lending/Borrowing Protocols, a sector up 3.4% today.",
-          "-29% over 30 days, -6% over 7 days.",
-          "Daily trend: downtrend."
-        ],
-        "risks": [
-          "Below its 50 day average: the trend is still down."
-        ]
-      },
-      {
-        "symbol": "MORPHO",
-        "name": "Morpho",
-        "sector": "Lending/Borrowing Protocols",
-        "mcap_musd": 913,
-        "rank": 66,
-        "price": 1.29,
-        "binance_days": null,
-        "binance_days_min": null,
-        "facts": [
-          "In Lending/Borrowing Protocols, a sector up 3.4% today.",
-          "-37% over 30 days, -18% over 7 days."
-        ],
-        "risks": [
-          "No standout risk in this data, which is not the same as safe."
-        ]
-      },
-      {
-        "symbol": "KMNO",
-        "name": "Kamino",
-        "sector": "Lending/Borrowing Protocols",
-        "mcap_musd": 118,
-        "rank": 202,
-        "price": 0.01907822,
-        "binance_days": null,
-        "binance_days_min": null,
-        "facts": [
-          "In Lending/Borrowing Protocols, a sector up 3.4% today.",
-          "-43% over 30 days, -18% over 7 days."
-        ],
-        "risks": [
-          "No standout risk in this data, which is not the same as safe."
-        ]
-      },
-      {
-        "symbol": "COMP",
-        "name": "Compound",
-        "sector": "Lending/Borrowing Protocols",
-        "mcap_musd": 112,
-        "rank": 214,
-        "price": 11.17,
-        "binance_days": null,
-        "binance_days_min": null,
-        "facts": [
-          "In Lending/Borrowing Protocols, a sector up 3.4% today.",
-          "-43% over 30 days, -38% over 7 days."
-        ],
-        "risks": [
-          "No standout risk in this data, which is not the same as safe."
-        ]
-      },
-      {
         "symbol": "NEAR",
         "name": "NEAR Protocol",
         "sector": "Data Availability",
-        "mcap_musd": 3805,
+        "mcap_musd": 3841,
         "rank": 22,
-        "price": 2.9,
+        "price": 2.92,
         "binance_days": null,
         "binance_days_min": 220,
         "facts": [
-          "In Data Availability, a sector up 3.3% today.",
-          "-21% over 30 days, -9% over 7 days.",
+          "In Data Availability, a sector up 4.0% today.",
+          "-21% over 30 days, -10% over 7 days.",
           "Daily trend: downtrend."
         ],
         "risks": [
@@ -2172,14 +2103,14 @@
         "symbol": "TIA",
         "name": "Celestia",
         "sector": "Data Availability",
-        "mcap_musd": 248,
+        "mcap_musd": 249,
         "rank": 124,
-        "price": 0.248786,
+        "price": 0.249499,
         "binance_days": null,
         "binance_days_min": null,
         "facts": [
-          "In Data Availability, a sector up 3.3% today.",
-          "-40% over 30 days, -26% over 7 days."
+          "In Data Availability, a sector up 4.0% today.",
+          "-41% over 30 days, -27% over 7 days."
         ],
         "risks": [
           "No standout risk in this data, which is not the same as safe."
@@ -2190,13 +2121,13 @@
         "name": "EigenCloud (prev. EigenLayer)",
         "sector": "Data Availability",
         "mcap_musd": 72,
-        "rank": 284,
-        "price": 0.067369,
+        "rank": 285,
+        "price": 0.06753,
         "binance_days": null,
         "binance_days_min": null,
         "facts": [
-          "In Data Availability, a sector up 3.3% today.",
-          "-58% over 30 days, -36% over 7 days."
+          "In Data Availability, a sector up 4.0% today.",
+          "-59% over 30 days, -37% over 7 days."
         ],
         "risks": [
           "Small cap: thin order books and large swings.",
@@ -2208,16 +2139,85 @@
         "name": "Syscoin",
         "sector": "Data Availability",
         "mcap_musd": 2,
-        "rank": 2273,
-        "price": 0.00164694,
+        "rank": 2270,
+        "price": 0.00164695,
         "binance_days": null,
         "binance_days_min": null,
         "facts": [
-          "In Data Availability, a sector up 3.3% today.",
-          "-30% over 30 days, -16% over 7 days."
+          "In Data Availability, a sector up 4.0% today.",
+          "-31% over 30 days, -16% over 7 days."
         ],
         "risks": [
           "Small cap: thin order books and large swings."
+        ]
+      },
+      {
+        "symbol": "AAVE",
+        "name": "Aave",
+        "sector": "Lending/Borrowing Protocols",
+        "mcap_musd": 1404,
+        "rank": 52,
+        "price": 90.92,
+        "binance_days": null,
+        "binance_days_min": 220,
+        "facts": [
+          "In Lending/Borrowing Protocols, a sector up 3.5% today.",
+          "-30% over 30 days, -7% over 7 days.",
+          "Daily trend: downtrend."
+        ],
+        "risks": [
+          "Below its 50 day average: the trend is still down."
+        ]
+      },
+      {
+        "symbol": "MORPHO",
+        "name": "Morpho",
+        "sector": "Lending/Borrowing Protocols",
+        "mcap_musd": 914,
+        "rank": 66,
+        "price": 1.29,
+        "binance_days": null,
+        "binance_days_min": null,
+        "facts": [
+          "In Lending/Borrowing Protocols, a sector up 3.5% today.",
+          "-38% over 30 days, -20% over 7 days."
+        ],
+        "risks": [
+          "No standout risk in this data, which is not the same as safe."
+        ]
+      },
+      {
+        "symbol": "KMNO",
+        "name": "Kamino",
+        "sector": "Lending/Borrowing Protocols",
+        "mcap_musd": 118,
+        "rank": 202,
+        "price": 0.01910001,
+        "binance_days": null,
+        "binance_days_min": null,
+        "facts": [
+          "In Lending/Borrowing Protocols, a sector up 3.5% today.",
+          "-43% over 30 days, -19% over 7 days."
+        ],
+        "risks": [
+          "No standout risk in this data, which is not the same as safe."
+        ]
+      },
+      {
+        "symbol": "COMP",
+        "name": "Compound",
+        "sector": "Lending/Borrowing Protocols",
+        "mcap_musd": 112,
+        "rank": 213,
+        "price": 11.2,
+        "binance_days": null,
+        "binance_days_min": null,
+        "facts": [
+          "In Lending/Borrowing Protocols, a sector up 3.5% today.",
+          "-44% over 30 days, -38% over 7 days."
+        ],
+        "risks": [
+          "No standout risk in this data, which is not the same as safe."
         ]
       }
     ]
@@ -2275,7 +2275,6 @@
     "TRUMP",
     "TRX",
     "UNI",
-    "WBTC",
     "WIN",
     "WLD",
     "XLM",
@@ -2288,7 +2287,7 @@
   ],
   "universe": {
     "top100_on_binance": 42,
-    "total": 62,
+    "total": 61,
     "rule": "Top 100 coins by market cap with at least $2M daily volume on Binance, plus any pair over $5M"
   },
   "last_brief_date": "2026-12-08"
