@@ -1,14 +1,14 @@
 {
-  "generated_utc": "2026-12-08 00:01",
-  "scanned": 60,
+  "generated_utc": "2026-12-08 01:01",
+  "scanned": 61,
   "market": {
     "BTC": {
-      "price": 47427.61,
-      "chg24h": 2.147
+      "price": 46874.72,
+      "chg24h": 1.534
     },
     "ETH": {
-      "price": 1440.87,
-      "chg24h": 0.667
+      "price": 1431.38,
+      "chg24h": 0.05
     }
   },
   "signals": [],
@@ -503,60 +503,60 @@
     ],
     "trending": [
       {
-        "symbol": "TRUMP",
-        "name": "Official Trump",
-        "rank": 130,
-        "ch24": 2.3,
-        "on_binance": true,
-        "note": "Many people are searching for it on CoinGecko right now. That is attention, not quality, and attention often peaks near a top."
-      },
-      {
         "symbol": "BTC",
         "name": "Bitcoin",
         "rank": 1,
-        "ch24": 2.4,
+        "ch24": 1.8,
         "on_binance": true,
         "note": "Many people are searching for it on CoinGecko right now. That is attention, not quality, and attention often peaks near a top."
       },
       {
-        "symbol": "ALGO",
-        "name": "Algorand",
-        "rank": 63,
-        "ch24": -10.2,
+        "symbol": "TRUMP",
+        "name": "Official Trump",
+        "rank": 132,
+        "ch24": 2.1,
         "on_binance": true,
         "note": "Many people are searching for it on CoinGecko right now. That is attention, not quality, and attention often peaks near a top."
       },
       {
-        "symbol": "HYPE",
-        "name": "Hyperliquid",
-        "rank": 10,
-        "ch24": -7.4,
+        "symbol": "NEAR",
+        "name": "NEAR Protocol",
+        "rank": 22,
+        "ch24": 2.6,
         "on_binance": true,
         "note": "Many people are searching for it on CoinGecko right now. That is attention, not quality, and attention often peaks near a top."
       },
       {
-        "symbol": "STRK",
-        "name": "Starknet",
-        "rank": 99,
-        "ch24": -8.3,
-        "on_binance": true,
-        "note": "Many people are searching for it on CoinGecko right now. That is attention, not quality, and attention often peaks near a top."
-      },
-      {
-        "symbol": "PENGU",
-        "name": "Pudgy Penguins",
-        "rank": 137,
-        "ch24": -2.5,
+        "symbol": "ZETA",
+        "name": "ZetaChain",
+        "rank": 287,
+        "ch24": 23.8,
         "on_binance": false,
         "note": "Many people are searching for it on CoinGecko right now. That is attention, not quality, and attention often peaks near a top. Not in this screener's Binance list, so none of the checks here apply."
       },
       {
-        "symbol": "ETH",
-        "name": "Ethereum",
-        "rank": 2,
-        "ch24": 0.9,
+        "symbol": "PENGU",
+        "name": "Pudgy Penguins",
+        "rank": 138,
+        "ch24": -2.8,
+        "on_binance": false,
+        "note": "Many people are searching for it on CoinGecko right now. That is attention, not quality, and attention often peaks near a top. Not in this screener's Binance list, so none of the checks here apply."
+      },
+      {
+        "symbol": "STRK",
+        "name": "Starknet",
+        "rank": 100,
+        "ch24": -4.1,
         "on_binance": true,
         "note": "Many people are searching for it on CoinGecko right now. That is attention, not quality, and attention often peaks near a top."
+      },
+      {
+        "symbol": "QTC",
+        "name": "Quantus",
+        "rank": 870,
+        "ch24": -11.6,
+        "on_binance": false,
+        "note": "Many people are searching for it on CoinGecko right now. That is attention, not quality, and attention often peaks near a top. It is a small coin (rank 870), so moves both ways are violent. Not in this screener's Binance list, so none of the checks here apply."
       }
     ],
     "bottoms": [
@@ -711,37 +711,40 @@
         }
       },
       {
-        "drawdown_pct": 79,
-        "base_range_pct": 153,
+        "drawdown_pct": 81,
+        "base_range_pct": 108,
         "divergence": false,
         "rsi_lows": null,
         "div_days_ago": null,
-        "vol_pickup": 3.0,
+        "vol_pickup": 3.8,
         "above20": false,
-        "base_low": 0.02263,
-        "base_high": 0.05726,
-        "score": 3.08,
-        "symbol": "XPL",
-        "price": 0.02622,
-        "note": "XPL is 79% below its 6 month high and has moved in a 153% range for 30 days. No bullish divergence yet. Volume is picking up (3.0x its recent average). A bottom is only confirmed once price breaks above the base (0.05726) on a daily close. Below the base low (0.02263) the idea is wrong.",
+        "base_low": 0.00318,
+        "base_high": 0.00662,
+        "score": 3.12,
+        "symbol": "BB",
+        "price": 0.00471,
+        "note": "BB is 81% below its 6 month high and has moved in a 108% range for 30 days. No bullish divergence yet. Volume is picking up (3.8x its recent average). A bottom is only confirmed once price breaks above the base (0.00662) on a daily close. Below the base low (0.00318) the idea is wrong.",
         "label": "Still swinging, no base yet",
         "plan": {
-          "atr_pct": 18.9,
+          "atr_pct": 14.2,
           "resistance": [
-            0.04895,
-            0.08639,
-            0.08978
+            0.0062,
+            0.0083,
+            0.00912
           ],
-          "support": [],
-          "trigger": 0.08639,
-          "ma20": 0.042089,
-          "ma50": 0.055229999999999994,
-          "ma200": 0.07954015,
+          "support": [
+            0.00456,
+            0.00318
+          ],
+          "trigger": 0.0083,
+          "ma20": 0.004802,
+          "ma50": 0.006063999999999999,
+          "ma200": 0.012984450000000002,
           "status": "No buy",
           "entry_lo": null,
           "entry_hi": null,
           "stop": null,
-          "why": "Downtrend. No buy zone until price closes back above the 50 day average (0.05523) or breaks the 42 day high (0.08639)."
+          "why": "Downtrend. No buy zone until price closes back above the 50 day average (0.006064) or breaks the 42 day high (0.0083)."
         }
       }
     ],
@@ -786,11 +789,11 @@
       "summary": "The market is weak. BTC is below its 50 day average and below its 200 day average, and 12% of coins are above their 50 day average. Most breakouts fail even in good markets, so in a weak market protecting cash matters more than finding a winner. There is no signal today, so by the rules there is nothing to buy. Use the lists below to learn the market and build your own watchlist, not as buy tips. Should you invest at all? Only money you can afford to lose completely, and only after a few weeks of paper trading these signals."
     },
     "global": {
-      "total_usd": 1751822478285.5222,
-      "btc_dom": 54.4,
+      "total_usd": 1741270323232.139,
+      "btc_dom": 54.2,
       "eth_dom": 10.1,
-      "total3_usd": 621612823995.0879,
-      "chg24h": -0.9
+      "total3_usd": 621678128626.0503,
+      "chg24h": -2.6
     },
     "fng": {
       "value": 7,
@@ -1120,7 +1123,7 @@
       {
         "id": "timefi",
         "name": "TimeFi",
-        "chg24h": 17.1,
+        "chg24h": 18.7,
         "mcap_busd": 1.1,
         "top": [
           "Pieverse"
@@ -1129,7 +1132,7 @@
       {
         "id": "ai-applications",
         "name": "AI Applications",
-        "chg24h": 8.0,
+        "chg24h": 8.3,
         "mcap_busd": 3.0,
         "top": [
           "Venice Token",
@@ -1138,20 +1141,9 @@
         ]
       },
       {
-        "id": "bitcoin-fork",
-        "name": "Bitcoin Fork",
-        "chg24h": 2.6,
-        "mcap_busd": 4.1,
-        "top": [
-          "Bitcoin Cash",
-          "Bitcoin Cash Sv",
-          "Ecash"
-        ]
-      },
-      {
         "id": "artificial-intelligence",
         "name": "Artificial Intelligence (AI)",
-        "chg24h": 2.4,
+        "chg24h": 2.6,
         "mcap_busd": 15.4,
         "top": [
           "Near",
@@ -1160,9 +1152,42 @@
         ]
       },
       {
+        "id": "data-availability",
+        "name": "Data Availability",
+        "chg24h": 2.5,
+        "mcap_busd": 4.4,
+        "top": [
+          "Near",
+          "Celestia",
+          "Unibase"
+        ]
+      },
+      {
+        "id": "bitcoin-fork",
+        "name": "Bitcoin Fork",
+        "chg24h": 2.2,
+        "mcap_busd": 4.1,
+        "top": [
+          "Bitcoin Cash",
+          "Bitcoin Cash Sv",
+          "Ecash"
+        ]
+      },
+      {
+        "id": "meme-token",
+        "name": "Meme",
+        "chg24h": 1.9,
+        "mcap_busd": 17.7,
+        "top": [
+          "Dogecoin",
+          "Shiba Inu",
+          "Pepe"
+        ]
+      },
+      {
         "id": "frog-themed-coins",
         "name": "Frog-Themed",
-        "chg24h": 2.3,
+        "chg24h": 1.8,
         "mcap_busd": 1.9,
         "top": [
           "Pepe",
@@ -1173,43 +1198,16 @@
       {
         "id": "the-boy-s-club",
         "name": "The Boy\u2019s Club",
-        "chg24h": 2.3,
+        "chg24h": 1.8,
         "mcap_busd": 1.9,
         "top": [
           "Pepe",
           "Ape And Pepe",
           "Based Brett"
         ]
-      },
-      {
-        "id": "meme-token",
-        "name": "Meme",
-        "chg24h": 2.1,
-        "mcap_busd": 17.7,
-        "top": [
-          "Dogecoin",
-          "Shiba Inu",
-          "Pepe"
-        ]
-      },
-      {
-        "id": "crypto-card-issuer",
-        "name": "Crypto Card Issuer",
-        "chg24h": 2.0,
-        "mcap_busd": 2.3,
-        "top": [
-          "Crypto Com Chain",
-          "Nexo",
-          "Wirex"
-        ]
       }
     ],
     "global_history": [
-      {
-        "t": 1795774470,
-        "btc_dom": 58.0,
-        "total3": 685324171540.1176
-      },
       {
         "t": 1795786323,
         "btc_dom": 58.8,
@@ -2104,29 +2102,34 @@
         "t": 1796688075,
         "btc_dom": 54.4,
         "total3": 621612823995.0879
+      },
+      {
+        "t": 1796691679,
+        "btc_dom": 54.2,
+        "total3": 621678128626.0503
       }
     ],
     "rotation": {
       "state": "NEUTRAL",
       "text": "Altcoins and BTC are moving roughly together. No rotation either way.",
       "btc_7d": -20.4,
-      "alt_median_7d": -15.4,
-      "btc_dom_7d_change": -3.2,
+      "alt_median_7d": -15.1,
+      "btc_dom_7d_change": -4.6,
       "how": "Compares the median 7 day move of all scanned altcoins with BTC, plus the 7 day change in BTC dominance once a week of history is stored."
     },
     "sector_coins": [
       {
-        "symbol": "BCH",
-        "name": "Bitcoin Cash",
-        "sector": "Bitcoin Fork",
-        "mcap_musd": 3736,
-        "rank": 23,
-        "price": 185.61,
+        "symbol": "NEAR",
+        "name": "NEAR Protocol",
+        "sector": "Artificial Intelligence (AI)",
+        "mcap_musd": 3842,
+        "rank": 22,
+        "price": 2.92,
         "binance_days": null,
         "binance_days_min": 220,
         "facts": [
-          "In Bitcoin Fork, a sector up 2.6% today.",
-          "-25% over 30 days, -12% over 7 days.",
+          "In Artificial Intelligence (AI), a sector up 2.6% today.",
+          "-22% over 30 days, -7% over 7 days.",
           "Daily trend: downtrend."
         ],
         "risks": [
@@ -2134,20 +2137,58 @@
         ]
       },
       {
-        "symbol": "XEC",
-        "name": "eCash",
-        "sector": "Bitcoin Fork",
-        "mcap_musd": 95,
-        "rank": 231,
-        "price": 4.73e-06,
+        "symbol": "TAO",
+        "name": "Bittensor",
+        "sector": "Artificial Intelligence (AI)",
+        "mcap_musd": 1783,
+        "rank": 42,
+        "price": 151.99,
         "binance_days": null,
-        "binance_days_min": null,
+        "binance_days_min": 220,
         "facts": [
-          "In Bitcoin Fork, a sector up 2.6% today.",
-          "-19% over 30 days, -8% over 7 days."
+          "In Artificial Intelligence (AI), a sector up 2.6% today.",
+          "-32% over 30 days, -17% over 7 days.",
+          "Daily trend: downtrend."
         ],
         "risks": [
-          "Small cap: thin order books and large swings."
+          "Only 56% of supply circulating, so unlocks can add selling.",
+          "Below its 50 day average: the trend is still down."
+        ]
+      },
+      {
+        "symbol": "ICP",
+        "name": "Internet Computer",
+        "sector": "Artificial Intelligence (AI)",
+        "mcap_musd": 908,
+        "rank": 68,
+        "price": 1.62,
+        "binance_days": null,
+        "binance_days_min": 220,
+        "facts": [
+          "In Artificial Intelligence (AI), a sector up 2.6% today.",
+          "-33% over 30 days, -17% over 7 days.",
+          "Daily trend: downtrend."
+        ],
+        "risks": [
+          "Below its 50 day average: the trend is still down."
+        ]
+      },
+      {
+        "symbol": "RENDER",
+        "name": "Render",
+        "sector": "Artificial Intelligence (AI)",
+        "mcap_musd": 599,
+        "rank": 84,
+        "price": 1.075,
+        "binance_days": null,
+        "binance_days_min": 220,
+        "facts": [
+          "In Artificial Intelligence (AI), a sector up 2.6% today.",
+          "-31% over 30 days, -18% over 7 days.",
+          "Daily trend: downtrend."
+        ],
+        "risks": [
+          "Below its 50 day average: the trend is still down."
         ]
       }
     ]
@@ -2161,6 +2202,7 @@
     "ARB",
     "ASTER",
     "AVAX",
+    "BB",
     "BCH",
     "BNB",
     "BTC",
@@ -2216,7 +2258,7 @@
   ],
   "universe": {
     "top100_on_binance": 47,
-    "total": 60,
+    "total": 61,
     "rule": "Top 100 coins by market cap with at least $2M daily volume on Binance, plus any pair over $5M"
   },
   "last_brief_date": "2026-12-07"
