@@ -1,14 +1,14 @@
 {
-  "generated_utc": "2026-12-09 18:01",
+  "generated_utc": "2026-12-09 18:10",
   "scanned": 58,
   "market": {
     "BTC": {
-      "price": 50859.37,
-      "chg24h": 8.247
+      "price": 50884.39,
+      "chg24h": 6.777
     },
     "ETH": {
-      "price": 1507.15,
-      "chg24h": 5.535
+      "price": 1511.23,
+      "chg24h": 4.651
     }
   },
   "signals": [],
@@ -517,32 +517,40 @@
       {
         "symbol": "SHRUB",
         "name": "Lil' Shrub",
-        "rank": 794,
-        "ch24": 396.7,
+        "rank": 793,
+        "ch24": 400.1,
         "on_binance": false,
-        "note": "Many people are searching for it on CoinGecko right now. That is attention, not quality, and attention often peaks near a top. It is a small coin (rank 794), so moves both ways are violent. Not in this screener's Binance list, so none of the checks here apply."
+        "note": "Many people are searching for it on CoinGecko right now. That is attention, not quality, and attention often peaks near a top. It is a small coin (rank 793), so moves both ways are violent. Not in this screener's Binance list, so none of the checks here apply."
       },
       {
         "symbol": "BTC",
         "name": "Bitcoin",
         "rank": 1,
-        "ch24": 8.3,
+        "ch24": 8.4,
         "on_binance": true,
         "note": "Many people are searching for it on CoinGecko right now. That is attention, not quality, and attention often peaks near a top."
       },
       {
         "symbol": "IOTX",
         "name": "IoTeX",
-        "rank": 421,
-        "ch24": 133.0,
+        "rank": 422,
+        "ch24": 130.6,
         "on_binance": true,
-        "note": "Many people are searching for it on CoinGecko right now. That is attention, not quality, and attention often peaks near a top. It is a small coin (rank 421), so moves both ways are violent."
+        "note": "Many people are searching for it on CoinGecko right now. That is attention, not quality, and attention often peaks near a top. It is a small coin (rank 422), so moves both ways are violent."
+      },
+      {
+        "symbol": "STRN",
+        "name": "Saturn",
+        "rank": 751,
+        "ch24": 0,
+        "on_binance": false,
+        "note": "Many people are searching for it on CoinGecko right now. That is attention, not quality, and attention often peaks near a top. It is a small coin (rank 751), so moves both ways are violent. Not in this screener's Binance list, so none of the checks here apply."
       },
       {
         "symbol": "STRK",
         "name": "Starknet",
         "rank": 107,
-        "ch24": -13.6,
+        "ch24": -14.3,
         "on_binance": true,
         "note": "Many people are searching for it on CoinGecko right now. That is attention, not quality, and attention often peaks near a top."
       },
@@ -550,25 +558,17 @@
         "symbol": "SOL",
         "name": "Solana",
         "rank": 7,
-        "ch24": 3.6,
+        "ch24": 3.0,
         "on_binance": true,
         "note": "Many people are searching for it on CoinGecko right now. That is attention, not quality, and attention often peaks near a top."
       },
       {
-        "symbol": "PENGU",
-        "name": "Pudgy Penguins",
-        "rank": 141,
-        "ch24": -1.7,
-        "on_binance": false,
-        "note": "Many people are searching for it on CoinGecko right now. That is attention, not quality, and attention often peaks near a top. Not in this screener's Binance list, so none of the checks here apply."
-      },
-      {
-        "symbol": "STRN",
-        "name": "Saturn",
-        "rank": 767,
-        "ch24": 0,
-        "on_binance": false,
-        "note": "Many people are searching for it on CoinGecko right now. That is attention, not quality, and attention often peaks near a top. It is a small coin (rank 767), so moves both ways are violent. Not in this screener's Binance list, so none of the checks here apply."
+        "symbol": "NEAR",
+        "name": "NEAR Protocol",
+        "rank": 23,
+        "ch24": -4.7,
+        "on_binance": true,
+        "note": "Many people are searching for it on CoinGecko right now. That is attention, not quality, and attention often peaks near a top."
       }
     ],
     "bottoms": [
@@ -804,11 +804,11 @@
       "summary": "The market is weak. BTC is below its 50 day average and below its 200 day average, and 12% of coins are above their 50 day average. Most breakouts fail even in good markets, so in a weak market protecting cash matters more than finding a winner. There is no signal today, so by the rules there is nothing to buy. Use the lists below to learn the market and build your own watchlist, not as buy tips. Should you invest at all? Only money you can afford to lose completely, and only after a few weeks of paper trading these signals."
     },
     "global": {
-      "total_usd": 1838719247320.9148,
+      "total_usd": 1837915471993.7346,
       "btc_dom": 55.6,
       "eth_dom": 10.0,
-      "total3_usd": 632821802192.4316,
-      "chg24h": 3.5
+      "total3_usd": 632042794780.1414,
+      "chg24h": 2.6
     },
     "fng": {
       "value": 5,
@@ -1126,7 +1126,7 @@
       {
         "id": "decentralized-derivatives",
         "name": "Derivatives",
-        "chg24h": 7.0,
+        "chg24h": 7.2,
         "mcap_busd": 16.6,
         "top": [
           "Hyperliquid",
@@ -1137,7 +1137,7 @@
       {
         "id": "decentralized-perpetuals",
         "name": "Perpetuals",
-        "chg24h": 6.4,
+        "chg24h": 6.5,
         "mcap_busd": 18.9,
         "top": [
           "Hyperliquid",
@@ -1148,7 +1148,7 @@
       {
         "id": "timefi",
         "name": "TimeFi",
-        "chg24h": 5.3,
+        "chg24h": 4.7,
         "mcap_busd": 1.2,
         "top": [
           "Pieverse"
@@ -1157,8 +1157,8 @@
       {
         "id": "governance",
         "name": "Governance",
-        "chg24h": 4.2,
-        "mcap_busd": 30.3,
+        "chg24h": 4.4,
+        "mcap_busd": 30.4,
         "top": [
           "Hyperliquid",
           "Uniswap",
@@ -1168,7 +1168,7 @@
       {
         "id": "crypto-card-issuer",
         "name": "Crypto Card Issuer",
-        "chg24h": 4.0,
+        "chg24h": 4.3,
         "mcap_busd": 2.4,
         "top": [
           "Crypto Com Chain",
@@ -1179,7 +1179,7 @@
       {
         "id": "storage",
         "name": "Storage",
-        "chg24h": 3.8,
+        "chg24h": 3.9,
         "mcap_busd": 1.2,
         "top": [
           "Filecoin",
@@ -1188,34 +1188,29 @@
         ]
       },
       {
+        "id": "decentralized-finance-defi",
+        "name": "Decentralized Finance (DeFi)",
+        "chg24h": 3.5,
+        "mcap_busd": 49.1,
+        "top": [
+          "Hyperliquid",
+          "Staked Ether",
+          "Wrapped Steth"
+        ]
+      },
+      {
         "id": "ai-agents",
         "name": "AI Agents",
-        "chg24h": 3.7,
+        "chg24h": 3.5,
         "mcap_busd": 2.5,
         "top": [
           "Venice Token",
           "Kite 2",
           "Fetch Ai"
         ]
-      },
-      {
-        "id": "decentralized-finance-defi",
-        "name": "Decentralized Finance (DeFi)",
-        "chg24h": 3.3,
-        "mcap_busd": 49.0,
-        "top": [
-          "Hyperliquid",
-          "Staked Ether",
-          "Wrapped Steth"
-        ]
       }
     ],
     "global_history": [
-      {
-        "t": 1796238092,
-        "btc_dom": 57.6,
-        "total3": 675649425190.8607
-      },
       {
         "t": 1796241693,
         "btc_dom": 57.6,
@@ -2110,6 +2105,11 @@
         "t": 1796839291,
         "btc_dom": 55.6,
         "total3": 632821802192.4316
+      },
+      {
+        "t": 1796839820,
+        "btc_dom": 55.6,
+        "total3": 632042794780.1414
       }
     ],
     "rotation": {
@@ -2125,13 +2125,13 @@
         "symbol": "HYPE",
         "name": "Hyperliquid",
         "sector": "Derivatives",
-        "mcap_musd": 15033,
+        "mcap_musd": 15066,
         "rank": 10,
-        "price": 63.24,
+        "price": 63.42,
         "binance_days": 76,
         "binance_days_min": null,
         "facts": [
-          "In Derivatives, a sector up 7.0% today.",
+          "In Derivatives, a sector up 7.2% today.",
           "-16% over 30 days, -5% over 7 days.",
           "Daily trend: downtrend."
         ],
@@ -2144,13 +2144,13 @@
         "symbol": "LIT",
         "name": "Lighter",
         "sector": "Derivatives",
-        "mcap_musd": 467,
+        "mcap_musd": 470,
         "rank": 98,
-        "price": 1.87,
+        "price": 1.88,
         "binance_days": null,
         "binance_days_min": null,
         "facts": [
-          "In Derivatives, a sector up 7.0% today.",
+          "In Derivatives, a sector up 7.2% today.",
           "-42% over 30 days, -34% over 7 days."
         ],
         "risks": [
@@ -2161,13 +2161,13 @@
         "symbol": "PENDLE",
         "name": "Pendle",
         "sector": "Derivatives",
-        "mcap_musd": 169,
-        "rank": 157,
-        "price": 0.972816,
+        "mcap_musd": 171,
+        "rank": 156,
+        "price": 0.97972,
         "binance_days": null,
         "binance_days_min": null,
         "facts": [
-          "In Derivatives, a sector up 7.0% today.",
+          "In Derivatives, a sector up 7.2% today.",
           "-39% over 30 days, -19% over 7 days."
         ],
         "risks": [
@@ -2180,11 +2180,11 @@
         "sector": "Derivatives",
         "mcap_musd": 79,
         "rank": 265,
-        "price": 0.04068611,
+        "price": 0.04071225,
         "binance_days": null,
         "binance_days_min": null,
         "facts": [
-          "In Derivatives, a sector up 7.0% today.",
+          "In Derivatives, a sector up 7.2% today.",
           "-35% over 30 days, -17% over 7 days."
         ],
         "risks": [
@@ -2195,13 +2195,13 @@
         "symbol": "ASTER",
         "name": "Aster",
         "sector": "Perpetuals",
-        "mcap_musd": 1008,
+        "mcap_musd": 1009,
         "rank": 63,
-        "price": 0.398444,
+        "price": 0.398862,
         "binance_days": null,
         "binance_days_min": 220,
         "facts": [
-          "In Perpetuals, a sector up 6.4% today.",
+          "In Perpetuals, a sector up 6.5% today.",
           "-38% over 30 days, -17% over 7 days.",
           "Daily trend: downtrend."
         ],
@@ -2214,13 +2214,13 @@
         "symbol": "JUP",
         "name": "Jupiter",
         "sector": "Perpetuals",
-        "mcap_musd": 663,
+        "mcap_musd": 667,
         "rank": 81,
-        "price": 0.199633,
+        "price": 0.201054,
         "binance_days": null,
         "binance_days_min": null,
         "facts": [
-          "In Perpetuals, a sector up 6.4% today.",
+          "In Perpetuals, a sector up 6.5% today.",
           "-20% over 30 days, -17% over 7 days."
         ],
         "risks": [
@@ -2237,7 +2237,7 @@
         "binance_days": null,
         "binance_days_min": null,
         "facts": [
-          "In Perpetuals, a sector up 6.4% today.",
+          "In Perpetuals, a sector up 6.5% today.",
           "-28% over 30 days, -12% over 7 days."
         ],
         "risks": [
@@ -2248,13 +2248,13 @@
         "symbol": "RAY",
         "name": "Raydium",
         "sector": "Perpetuals",
-        "mcap_musd": 322,
+        "mcap_musd": 323,
         "rank": 113,
-        "price": 1.19,
+        "price": 1.2,
         "binance_days": null,
         "binance_days_min": null,
         "facts": [
-          "In Perpetuals, a sector up 6.4% today.",
+          "In Perpetuals, a sector up 6.5% today.",
           "-33% over 30 days, -13% over 7 days."
         ],
         "risks": [
