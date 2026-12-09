@@ -1,14 +1,14 @@
 {
-  "generated_utc": "2026-12-09 01:58",
+  "generated_utc": "2026-12-09 02:01",
   "scanned": 61,
   "market": {
     "BTC": {
-      "price": 47707.25,
-      "chg24h": 1.865
+      "price": 47748.88,
+      "chg24h": 1.76
     },
     "ETH": {
-      "price": 1434.16,
-      "chg24h": 0.363
+      "price": 1436.12,
+      "chg24h": 0.408
     }
   },
   "signals": [],
@@ -804,11 +804,11 @@
       "summary": "The market is weak. BTC is below its 50 day average and below its 200 day average, and 16% of coins are above their 50 day average. Most breakouts fail even in good markets, so in a weak market protecting cash matters more than finding a winner. There is no signal today, so by the rules there is nothing to buy. Use the lists below to learn the market and build your own watchlist, not as buy tips. Should you invest at all? Only money you can afford to lose completely, and only after a few weeks of paper trading these signals."
     },
     "global": {
-      "total_usd": 1755330907710.6658,
+      "total_usd": 1756215449883.5635,
       "btc_dom": 54.5,
       "eth_dom": 10.0,
-      "total3_usd": 624799874315.8601,
-      "chg24h": -2.0
+      "total3_usd": 624427146900.4781,
+      "chg24h": -1.8
     },
     "fng": {
       "value": 5,
@@ -1216,11 +1216,6 @@
       }
     ],
     "global_history": [
-      {
-        "t": 1796176888,
-        "btc_dom": 57.7,
-        "total3": 675864335943.2239
-      },
       {
         "t": 1796180473,
         "btc_dom": 57.7,
@@ -2115,6 +2110,11 @@
         "t": 1796781545,
         "btc_dom": 54.5,
         "total3": 624799874315.8601
+      },
+      {
+        "t": 1796781673,
+        "btc_dom": 54.5,
+        "total3": 624427146900.4781
       }
     ],
     "rotation": {
@@ -2130,14 +2130,14 @@
         "symbol": "PUMP",
         "name": "Pump.fun",
         "sector": "SocialFi",
-        "mcap_musd": 827,
+        "mcap_musd": 828,
         "rank": 71,
-        "price": 0.00236241,
+        "price": 0.00236336,
         "binance_days": null,
         "binance_days_min": 220,
         "facts": [
           "In SocialFi, a sector up 7.5% today.",
-          "-33% over 30 days, -18% over 7 days.",
+          "-34% over 30 days, -18% over 7 days.",
           "Daily trend: downtrend."
         ],
         "risks": [
@@ -2150,8 +2150,8 @@
         "name": "GAL (migrated to Gravity - G)",
         "sector": "SocialFi",
         "mcap_musd": 33,
-        "rank": 482,
-        "price": 0.261507,
+        "rank": 483,
+        "price": 0.261687,
         "binance_days": null,
         "binance_days_min": null,
         "facts": [
@@ -2168,12 +2168,12 @@
         "sector": "SocialFi",
         "mcap_musd": 23,
         "rank": 632,
-        "price": 0.00484203,
+        "price": 0.00485192,
         "binance_days": null,
         "binance_days_min": null,
         "facts": [
           "In SocialFi, a sector up 7.5% today.",
-          "-23% over 30 days, -16% over 7 days."
+          "-23% over 30 days, -14% over 7 days."
         ],
         "risks": [
           "Small cap: thin order books and large swings."
@@ -2184,8 +2184,8 @@
         "name": "Steem",
         "sector": "SocialFi",
         "mcap_musd": 21,
-        "rank": 673,
-        "price": 0.0367722,
+        "rank": 672,
+        "price": 0.03682262,
         "binance_days": null,
         "binance_days_min": null,
         "facts": [
@@ -2201,13 +2201,13 @@
         "name": "Dash",
         "sector": "Payment Solutions",
         "mcap_musd": 368,
-        "rank": 103,
-        "price": 28.57,
+        "rank": 102,
+        "price": 28.59,
         "binance_days": null,
         "binance_days_min": null,
         "facts": [
           "In Payment Solutions, a sector up 6.1% today.",
-          "-36% over 30 days, -20% over 7 days."
+          "-38% over 30 days, -20% over 7 days."
         ],
         "risks": [
           "No standout risk in this data, which is not the same as safe."
@@ -2218,13 +2218,13 @@
         "name": "Amp",
         "sector": "Payment Solutions",
         "mcap_musd": 42,
-        "rank": 416,
-        "price": 0.00046777,
+        "rank": 417,
+        "price": 0.00046759,
         "binance_days": null,
         "binance_days_min": null,
         "facts": [
           "In Payment Solutions, a sector up 6.1% today.",
-          "-26% over 30 days, +0% over 7 days."
+          "-26% over 30 days, +2% over 7 days."
         ],
         "risks": [
           "Small cap: thin order books and large swings."
@@ -2241,7 +2241,7 @@
         "binance_days_min": null,
         "facts": [
           "In Payment Solutions, a sector up 6.1% today.",
-          "-20% over 30 days, -15% over 7 days."
+          "-22% over 30 days, -15% over 7 days."
         ],
         "risks": [
           "Small cap: thin order books and large swings."
@@ -2252,8 +2252,8 @@
         "name": "Request",
         "sector": "Payment Solutions",
         "mcap_musd": 27,
-        "rank": 559,
-        "price": 0.03436813,
+        "rank": 558,
+        "price": 0.03436812,
         "binance_days": null,
         "binance_days_min": null,
         "facts": [
@@ -2268,14 +2268,14 @@
         "symbol": "WLD",
         "name": "Worldcoin",
         "sector": "Decentralized Identifier (DID)",
-        "mcap_musd": 780,
+        "mcap_musd": 781,
         "rank": 73,
-        "price": 0.20422,
+        "price": 0.204246,
         "binance_days": null,
         "binance_days_min": 220,
         "facts": [
           "In Decentralized Identifier (DID), a sector up 6.1% today.",
-          "-34% over 30 days, -15% over 7 days.",
+          "-36% over 30 days, -16% over 7 days.",
           "Daily trend: downtrend."
         ],
         "risks": [
@@ -2294,7 +2294,7 @@
         "binance_days_min": null,
         "facts": [
           "In Decentralized Identifier (DID), a sector up 6.1% today.",
-          "-35% over 30 days, -17% over 7 days."
+          "-36% over 30 days, -17% over 7 days."
         ],
         "risks": [
           "Only 42% of supply circulating, so unlocks can add selling."
@@ -2305,13 +2305,13 @@
         "name": "Gravity (by Galxe)",
         "sector": "Decentralized Identifier (DID)",
         "mcap_musd": 17,
-        "rank": 772,
-        "price": 0.00235991,
+        "rank": 770,
+        "price": 0.0023604,
         "binance_days": null,
         "binance_days_min": null,
         "facts": [
           "In Decentralized Identifier (DID), a sector up 6.1% today.",
-          "-19% over 30 days, -18% over 7 days."
+          "-21% over 30 days, -17% over 7 days."
         ],
         "risks": [
           "Small cap: thin order books and large swings."
@@ -2322,13 +2322,13 @@
         "name": "Civic",
         "sector": "Decentralized Identifier (DID)",
         "mcap_musd": 12,
-        "rank": 926,
-        "price": 0.01237936,
+        "rank": 924,
+        "price": 0.01238443,
         "binance_days": null,
         "binance_days_min": null,
         "facts": [
           "In Decentralized Identifier (DID), a sector up 6.1% today.",
-          "-39% over 30 days, -21% over 7 days."
+          "-40% over 30 days, -20% over 7 days."
         ],
         "risks": [
           "Small cap: thin order books and large swings."
