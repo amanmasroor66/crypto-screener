@@ -1,14 +1,14 @@
 {
-  "generated_utc": "2026-12-10 08:56",
+  "generated_utc": "2026-12-10 09:01",
   "scanned": 61,
   "market": {
     "BTC": {
-      "price": 47573.05,
-      "chg24h": -1.939
+      "price": 47691.2,
+      "chg24h": -1.591
     },
     "ETH": {
-      "price": 1452.62,
-      "chg24h": 0.613
+      "price": 1455.63,
+      "chg24h": 0.849
     }
   },
   "signals": [
@@ -24,8 +24,8 @@
       "why": "Closed above the 42 day high (0.09408) on 20.1x average volume.",
       "symbol": "EDEN",
       "pair": "EDENUSDT",
-      "qvol_musd": 54.3,
-      "chg24h": 37.6,
+      "qvol_musd": 54.7,
+      "chg24h": 45.8,
       "score": 7,
       "research": {
         "source": "CoinGecko + news RSS",
@@ -78,13 +78,13 @@
       "symbol": "IOTX",
       "pair": "IOTXUSDT",
       "qvol_musd": 22.4,
-      "chg24h": 115.8,
+      "chg24h": 114.9,
       "score": 7,
       "research": {
         "source": "CoinGecko + news RSS",
         "verified": true,
-        "mcap_musd": 38.8,
-        "rank": 437,
+        "mcap_musd": 39.2,
+        "rank": 433,
         "ath_drop_pct": 98.0,
         "circulating_pct": 94.0,
         "news": [],
@@ -1299,11 +1299,6 @@
     ],
     "global_history": [
       {
-        "t": 1796295699,
-        "btc_dom": 56.9,
-        "total3": 617355160845.714
-      },
-      {
         "t": 1796299301,
         "btc_dom": 56.8,
         "total3": 617134456113.977
@@ -2197,6 +2192,11 @@
         "t": 1796893019,
         "btc_dom": 55.2,
         "total3": 595612856527.9799
+      },
+      {
+        "t": 1796893284,
+        "btc_dom": 55.2,
+        "total3": 595612856527.9799
       }
     ],
     "rotation": {
@@ -2204,7 +2204,7 @@
       "text": "Altcoins and BTC are moving roughly together. No rotation either way.",
       "btc_7d": -14.4,
       "alt_median_7d": -10.8,
-      "btc_dom_7d_change": -1.7,
+      "btc_dom_7d_change": -1.6,
       "how": "Compares the median 7 day move of all scanned altcoins with BTC, plus the 7 day change in BTC dominance once a week of history is stored."
     },
     "sector_coins": [
@@ -2212,14 +2212,14 @@
         "symbol": "KITE",
         "name": "Kite",
         "sector": "AI Agents",
-        "mcap_musd": 273,
+        "mcap_musd": 274,
         "rank": 121,
-        "price": 0.114241,
+        "price": 0.114618,
         "binance_days": null,
         "binance_days_min": null,
         "facts": [
           "In AI Agents, a sector up 6.9% today.",
-          "-2% over 30 days, +10% over 7 days."
+          "-1% over 30 days, +13% over 7 days."
         ],
         "risks": [
           "Only 24% of supply circulating, so unlocks can add selling."
@@ -2231,12 +2231,12 @@
         "sector": "AI Agents",
         "mcap_musd": 205,
         "rank": 143,
-        "price": 0.088411,
+        "price": 0.088593,
         "binance_days": null,
         "binance_days_min": 220,
         "facts": [
           "In AI Agents, a sector up 6.9% today.",
-          "-37% over 30 days, -22% over 7 days.",
+          "-39% over 30 days, -24% over 7 days.",
           "Daily trend: downtrend."
         ],
         "risks": [
@@ -2249,7 +2249,7 @@
         "sector": "AI Agents",
         "mcap_musd": 178,
         "rank": 155,
-        "price": 0.270801,
+        "price": 0.270651,
         "binance_days": null,
         "binance_days_min": null,
         "facts": [
@@ -2264,14 +2264,14 @@
         "symbol": "AWE",
         "name": "AWE Network",
         "sector": "AI Agents",
-        "mcap_musd": 80,
+        "mcap_musd": 79,
         "rank": 264,
-        "price": 0.04100745,
+        "price": 0.04087385,
         "binance_days": null,
         "binance_days_min": null,
         "facts": [
           "In AI Agents, a sector up 6.9% today.",
-          "-33% over 30 days, -9% over 7 days."
+          "-34% over 30 days, -9% over 7 days."
         ],
         "risks": [
           "Small cap: thin order books and large swings."
@@ -2281,14 +2281,14 @@
         "symbol": "UNI",
         "name": "Uniswap",
         "sector": "Yield Farming",
-        "mcap_musd": 2349,
+        "mcap_musd": 2350,
         "rank": 33,
-        "price": 3.87,
+        "price": 3.88,
         "binance_days": null,
         "binance_days_min": 220,
         "facts": [
           "In Yield Farming, a sector up 6.8% today.",
-          "-44% over 30 days, -13% over 7 days.",
+          "-45% over 30 days, -14% over 7 days.",
           "Daily trend: downtrend."
         ],
         "risks": [
@@ -2299,14 +2299,14 @@
         "symbol": "AAVE",
         "name": "Aave",
         "sector": "Yield Farming",
-        "mcap_musd": 1423,
+        "mcap_musd": 1424,
         "rank": 51,
-        "price": 92.11,
+        "price": 92.2,
         "binance_days": null,
         "binance_days_min": 220,
         "facts": [
           "In Yield Farming, a sector up 6.8% today.",
-          "-26% over 30 days, +2% over 7 days.",
+          "-27% over 30 days, +1% over 7 days.",
           "Daily trend: downtrend."
         ],
         "risks": [
@@ -2324,7 +2324,7 @@
         "binance_days_min": null,
         "facts": [
           "In Yield Farming, a sector up 6.8% today.",
-          "-27% over 30 days, -9% over 7 days."
+          "-28% over 30 days, -9% over 7 days."
         ],
         "risks": [
           "No standout risk in this data, which is not the same as safe."
@@ -2341,7 +2341,7 @@
         "binance_days_min": null,
         "facts": [
           "In Yield Farming, a sector up 6.8% today.",
-          "-29% over 30 days, -5% over 7 days."
+          "-30% over 30 days, -5% over 7 days."
         ],
         "risks": [
           "Only 49% of supply circulating, so unlocks can add selling."
@@ -2351,14 +2351,14 @@
         "symbol": "MORPHO",
         "name": "Morpho",
         "sector": "Lending/Borrowing Protocols",
-        "mcap_musd": 906,
+        "mcap_musd": 905,
         "rank": 67,
         "price": 1.28,
         "binance_days": null,
         "binance_days_min": null,
         "facts": [
           "In Lending/Borrowing Protocols, a sector up 3.4% today.",
-          "-36% over 30 days, -13% over 7 days."
+          "-37% over 30 days, -14% over 7 days."
         ],
         "risks": [
           "No standout risk in this data, which is not the same as safe."
@@ -2370,7 +2370,7 @@
         "sector": "Lending/Borrowing Protocols",
         "mcap_musd": 118,
         "rank": 204,
-        "price": 0.01907316,
+        "price": 0.01907914,
         "binance_days": null,
         "binance_days_min": null,
         "facts": [
@@ -2392,7 +2392,7 @@
         "binance_days_min": null,
         "facts": [
           "In Lending/Borrowing Protocols, a sector up 3.4% today.",
-          "-45% over 30 days, -37% over 7 days."
+          "-46% over 30 days, -38% over 7 days."
         ],
         "risks": [
           "No standout risk in this data, which is not the same as safe."
@@ -2404,7 +2404,7 @@
         "sector": "Lending/Borrowing Protocols",
         "mcap_musd": 89,
         "rank": 243,
-        "price": 0.076403,
+        "price": 0.076391,
         "binance_days": null,
         "binance_days_min": null,
         "facts": [
