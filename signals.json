@@ -1,14 +1,14 @@
 {
-  "generated_utc": "2026-12-11 10:01",
-  "scanned": 59,
+  "generated_utc": "2026-12-11 11:01",
+  "scanned": 60,
   "market": {
     "BTC": {
-      "price": 46863.94,
-      "chg24h": -1.877
+      "price": 46814.34,
+      "chg24h": -2.325
     },
     "ETH": {
-      "price": 1454.7,
-      "chg24h": -0.375
+      "price": 1460.6,
+      "chg24h": -0.507
     }
   },
   "signals": [],
@@ -524,26 +524,10 @@
     ],
     "trending": [
       {
-        "symbol": "AT",
-        "name": "Apro",
-        "rank": 388,
-        "ch24": 242.0,
-        "on_binance": true,
-        "note": "Many people are searching for it on CoinGecko right now. That is attention, not quality, and attention often peaks near a top. It is a small coin (rank 388), so moves both ways are violent."
-      },
-      {
         "symbol": "PREDICT",
         "name": "Predict.fun",
-        "rank": 222,
+        "rank": 188,
         "ch24": 0,
-        "on_binance": false,
-        "note": "Many people are searching for it on CoinGecko right now. That is attention, not quality, and attention often peaks near a top. Not in this screener's Binance list, so none of the checks here apply."
-      },
-      {
-        "symbol": "BTC",
-        "name": "Bitcoin",
-        "rank": 1,
-        "ch24": -2.6,
         "on_binance": true,
         "note": "Many people are searching for it on CoinGecko right now. That is attention, not quality, and attention often peaks near a top."
       },
@@ -551,33 +535,49 @@
         "symbol": "BTW",
         "name": "Bitway",
         "rank": 26,
-        "ch24": 75.9,
+        "ch24": 79.7,
         "on_binance": false,
         "note": "Many people are searching for it on CoinGecko right now. That is attention, not quality, and attention often peaks near a top. Not in this screener's Binance list, so none of the checks here apply."
       },
       {
-        "symbol": "STRK",
-        "name": "Starknet",
-        "rank": 111,
-        "ch24": -0.4,
+        "symbol": "AT",
+        "name": "Apro",
+        "rank": 393,
+        "ch24": 241.9,
+        "on_binance": true,
+        "note": "Many people are searching for it on CoinGecko right now. That is attention, not quality, and attention often peaks near a top. It is a small coin (rank 393), so moves both ways are violent."
+      },
+      {
+        "symbol": "EVAA",
+        "name": "EVAA Protocol",
+        "rank": 915,
+        "ch24": 72.3,
+        "on_binance": false,
+        "note": "Many people are searching for it on CoinGecko right now. That is attention, not quality, and attention often peaks near a top. It is a small coin (rank 915), so moves both ways are violent. Not in this screener's Binance list, so none of the checks here apply."
+      },
+      {
+        "symbol": "BTC",
+        "name": "Bitcoin",
+        "rank": 1,
+        "ch24": -2.0,
         "on_binance": true,
         "note": "Many people are searching for it on CoinGecko right now. That is attention, not quality, and attention often peaks near a top."
       },
       {
-        "symbol": "MON",
-        "name": "Monad",
-        "rank": 155,
-        "ch24": -11.3,
-        "on_binance": true,
-        "note": "Many people are searching for it on CoinGecko right now. That is attention, not quality, and attention often peaks near a top."
-      },
-      {
-        "symbol": "PENGU",
-        "name": "Pudgy Penguins",
-        "rank": 143,
-        "ch24": -4.6,
+        "symbol": "XTZ",
+        "name": "Tezos",
+        "rank": 139,
+        "ch24": -1.6,
         "on_binance": false,
         "note": "Many people are searching for it on CoinGecko right now. That is attention, not quality, and attention often peaks near a top. Not in this screener's Binance list, so none of the checks here apply."
+      },
+      {
+        "symbol": "SOL",
+        "name": "Solana",
+        "rank": 7,
+        "ch24": -3.9,
+        "on_binance": true,
+        "note": "Many people are searching for it on CoinGecko right now. That is attention, not quality, and attention often peaks near a top."
       }
     ],
     "bottoms": [
@@ -774,6 +774,11 @@
     "news": [
       {
         "source": "Cointelegraph",
+        "title": "Blockchain.com among first crypto exchanges registered by Nigerian SEC",
+        "link": "https://cointelegraph.com/news/blockchaincom-secures-nigerian-sec-registration?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound"
+      },
+      {
+        "source": "Cointelegraph",
         "title": "Washington state judge rules Coinbase staking is not a security",
         "link": "https://cointelegraph.com/news/washington-judge-rules-coinbase-staking-service-not-securities?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound"
       },
@@ -796,11 +801,6 @@
         "source": "Cointelegraph",
         "title": "Tezos co-founder pitches emergency \u2018rescue keys\u2019 in post-quantum upgrade",
         "link": "https://cointelegraph.com/news/tezos-co-founder-pitches-emergency-rescue-keys-in-post-quantum-upgrade?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound"
-      },
-      {
-        "source": "Cointelegraph",
-        "title": "Triple-leveraged Bitcoin ETF sheds 16.5% on first day of trading",
-        "link": "https://cointelegraph.com/news/triple-leveraged-bitcoin-etf-sheds-first-day-trading?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound"
       }
     ],
     "regime": {
@@ -811,11 +811,11 @@
       "summary": "The market is weak. BTC is below its 50 day average and below its 200 day average, and 14% of coins are above their 50 day average. Most breakouts fail even in good markets, so in a weak market protecting cash matters more than finding a winner. There is no signal today, so by the rules there is nothing to buy. Use the lists below to learn the market and build your own watchlist, not as buy tips. Should you invest at all? Only money you can afford to lose completely, and only after a few weeks of paper trading these signals."
     },
     "global": {
-      "total_usd": 1712256662229.2878,
-      "btc_dom": 55.0,
+      "total_usd": 1711677464640.6433,
+      "btc_dom": 54.9,
       "eth_dom": 10.4,
-      "total3_usd": 593549045928.4457,
-      "chg24h": -4.2
+      "total3_usd": 593326526333.2631,
+      "chg24h": -4.4
     },
     "fng": {
       "value": 5,
@@ -1105,7 +1105,7 @@
       {
         "id": "prediction-markets",
         "name": "Prediction Markets",
-        "chg24h": 19.5,
+        "chg24h": 19.6,
         "mcap_busd": 1.5,
         "top": [
           "Rain",
@@ -1116,7 +1116,7 @@
       {
         "id": "yield-farming",
         "name": "Yield Farming",
-        "chg24h": 16.7,
+        "chg24h": 16.5,
         "mcap_busd": 8.5,
         "top": [
           "Bitway",
@@ -1132,13 +1132,22 @@
         "top": [
           "Rain",
           "Shuffle 2",
-          "Rollbit Coin"
+          "Predict Fun"
+        ]
+      },
+      {
+        "id": "timefi",
+        "name": "TimeFi",
+        "chg24h": 7.2,
+        "mcap_busd": 1.3,
+        "top": [
+          "Pieverse"
         ]
       },
       {
         "id": "decentralized-options",
         "name": "Options",
-        "chg24h": 7.8,
+        "chg24h": 5.9,
         "mcap_busd": 1.6,
         "top": [
           "Rain",
@@ -1147,29 +1156,20 @@
         ]
       },
       {
-        "id": "timefi",
-        "name": "TimeFi",
-        "chg24h": 6.3,
-        "mcap_busd": 1.3,
-        "top": [
-          "Pieverse"
-        ]
-      },
-      {
         "id": "non-fungible-tokens-nft",
         "name": "NFT",
-        "chg24h": 2.4,
+        "chg24h": 2.8,
         "mcap_busd": 3.1,
         "top": [
           "Render Token",
-          "Fetch Ai",
-          "Beam 2"
+          "Beam 2",
+          "Fetch Ai"
         ]
       },
       {
         "id": "synthetic-dollar",
         "name": "Synthetic Dollar",
-        "chg24h": 2.0,
+        "chg24h": 2.3,
         "mcap_busd": 6.4,
         "top": [
           "Ethena Usde",
@@ -1180,8 +1180,8 @@
       {
         "id": "governance",
         "name": "Governance",
-        "chg24h": 0.9,
-        "mcap_busd": 30.5,
+        "chg24h": 0.8,
+        "mcap_busd": 30.6,
         "top": [
           "Hyperliquid",
           "Bitway",
@@ -1190,11 +1190,6 @@
       }
     ],
     "global_history": [
-      {
-        "t": 1796382100,
-        "btc_dom": 55.9,
-        "total3": 618245240591.8503
-      },
       {
         "t": 1796385688,
         "btc_dom": 55.1,
@@ -2089,6 +2084,11 @@
         "t": 1796983276,
         "btc_dom": 55.0,
         "total3": 593549045928.4457
+      },
+      {
+        "t": 1796986875,
+        "btc_dom": 54.9,
+        "total3": 593326526333.2631
       }
     ],
     "rotation": {
@@ -2096,7 +2096,7 @@
       "text": "Altcoins and BTC are moving roughly together. No rotation either way.",
       "btc_7d": -11.2,
       "alt_median_7d": -11.7,
-      "btc_dom_7d_change": -0.9,
+      "btc_dom_7d_change": -0.2,
       "how": "Compares the median 7 day move of all scanned altcoins with BTC, plus the 7 day change in BTC dominance once a week of history is stored."
     },
     "sector_coins": [
@@ -2104,13 +2104,13 @@
         "symbol": "PREDICT",
         "name": "Predict.fun",
         "sector": "Prediction Markets",
-        "mcap_musd": 103,
-        "rank": 220,
-        "price": 0.646062,
+        "mcap_musd": 134,
+        "rank": 188,
+        "price": 0.835001,
         "binance_days": null,
         "binance_days_min": null,
         "facts": [
-          "In Prediction Markets, a sector up 19.5% today."
+          "In Prediction Markets, a sector up 19.6% today."
         ],
         "risks": [
           "Only 16% of supply circulating, so unlocks can add selling."
@@ -2121,13 +2121,13 @@
         "name": "Opinion",
         "sector": "Prediction Markets",
         "mcap_musd": 5,
-        "rank": 1415,
-        "price": 0.02820664,
+        "rank": 1424,
+        "price": 0.02796064,
         "binance_days": null,
         "binance_days_min": null,
         "facts": [
-          "In Prediction Markets, a sector up 19.5% today.",
-          "-21% over 30 days, -5% over 7 days."
+          "In Prediction Markets, a sector up 19.6% today.",
+          "-21% over 30 days, -4% over 7 days."
         ],
         "risks": [
           "Small cap: thin order books and large swings.",
@@ -2144,7 +2144,7 @@
         "binance_days": null,
         "binance_days_min": null,
         "facts": [
-          "In Prediction Markets, a sector up 19.5% today.",
+          "In Prediction Markets, a sector up 19.6% today.",
           "-19% over 30 days, -14% over 7 days."
         ],
         "risks": [
@@ -2156,13 +2156,13 @@
         "name": "Sport.fun",
         "sector": "Prediction Markets",
         "mcap_musd": 2,
-        "rank": 2098,
-        "price": 0.01050447,
+        "rank": 2083,
+        "price": 0.01080458,
         "binance_days": null,
         "binance_days_min": null,
         "facts": [
-          "In Prediction Markets, a sector up 19.5% today.",
-          "-15% over 30 days, -1% over 7 days."
+          "In Prediction Markets, a sector up 19.6% today.",
+          "-13% over 30 days, +3% over 7 days."
         ],
         "risks": [
           "Small cap: thin order books and large swings.",
@@ -2173,14 +2173,14 @@
         "symbol": "UNI",
         "name": "Uniswap",
         "sector": "Yield Farming",
-        "mcap_musd": 2271,
+        "mcap_musd": 2302,
         "rank": 35,
-        "price": 3.75,
+        "price": 3.8,
         "binance_days": null,
         "binance_days_min": 220,
         "facts": [
-          "In Yield Farming, a sector up 16.7% today.",
-          "-41% over 30 days, -12% over 7 days.",
+          "In Yield Farming, a sector up 16.5% today.",
+          "-41% over 30 days, -10% over 7 days.",
           "Daily trend: downtrend."
         ],
         "risks": [
@@ -2191,14 +2191,14 @@
         "symbol": "AAVE",
         "name": "Aave",
         "sector": "Yield Farming",
-        "mcap_musd": 1369,
+        "mcap_musd": 1371,
         "rank": 52,
-        "price": 88.6,
+        "price": 88.77,
         "binance_days": null,
         "binance_days_min": 220,
         "facts": [
-          "In Yield Farming, a sector up 16.7% today.",
-          "-28% over 30 days, +0% over 7 days.",
+          "In Yield Farming, a sector up 16.5% today.",
+          "-28% over 30 days, +1% over 7 days.",
           "Daily trend: downtrend."
         ],
         "risks": [
@@ -2209,14 +2209,14 @@
         "symbol": "CAKE",
         "name": "PancakeSwap",
         "sector": "Yield Farming",
-        "mcap_musd": 467,
+        "mcap_musd": 470,
         "rank": 99,
-        "price": 1.34,
+        "price": 1.35,
         "binance_days": null,
         "binance_days_min": null,
         "facts": [
-          "In Yield Farming, a sector up 16.7% today.",
-          "-27% over 30 days, -5% over 7 days."
+          "In Yield Farming, a sector up 16.5% today.",
+          "-26% over 30 days, -3% over 7 days."
         ],
         "risks": [
           "No standout risk in this data, which is not the same as safe."
@@ -2226,14 +2226,14 @@
         "symbol": "RAY",
         "name": "Raydium",
         "sector": "Yield Farming",
-        "mcap_musd": 311,
+        "mcap_musd": 312,
         "rank": 113,
         "price": 1.15,
         "binance_days": null,
         "binance_days_min": null,
         "facts": [
-          "In Yield Farming, a sector up 16.7% today.",
-          "-29% over 30 days, -8% over 7 days."
+          "In Yield Farming, a sector up 16.5% today.",
+          "-29% over 30 days, -7% over 7 days."
         ],
         "risks": [
           "Only 49% of supply circulating, so unlocks can add selling."
@@ -2281,6 +2281,7 @@
     "PEPE",
     "POL",
     "PORTAL",
+    "PREDICT",
     "PUMP",
     "QNT",
     "SAPIEN",
@@ -2304,7 +2305,7 @@
   ],
   "universe": {
     "top100_on_binance": 38,
-    "total": 59,
+    "total": 60,
     "rule": "Top 100 coins by market cap with at least $2M daily volume on Binance, plus any pair over $5M"
   },
   "last_brief_date": "2026-12-11"
