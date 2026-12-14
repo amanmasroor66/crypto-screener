@@ -1,14 +1,14 @@
 {
-  "generated_utc": "2026-12-14 03:54",
+  "generated_utc": "2026-12-14 04:01",
   "scanned": 49,
   "market": {
     "BTC": {
-      "price": 47476.96,
-      "chg24h": -1.043
+      "price": 47376.83,
+      "chg24h": -1.244
     },
     "ETH": {
-      "price": 1475.01,
-      "chg24h": 0.227
+      "price": 1472.42,
+      "chg24h": 0.086
     }
   },
   "signals": [],
@@ -549,47 +549,47 @@
         "symbol": "TAIKO",
         "name": "Taiko",
         "rank": 720,
-        "ch24": 74.6,
+        "ch24": 73.1,
         "on_binance": false,
         "note": "Many people are searching for it on CoinGecko right now. That is attention, not quality, and attention often peaks near a top. It is a small coin (rank 720), so moves both ways are violent. Not in this screener's Binance list, so none of the checks here apply."
-      },
-      {
-        "symbol": "BTC",
-        "name": "Bitcoin",
-        "rank": 1,
-        "ch24": -1.3,
-        "on_binance": true,
-        "note": "Many people are searching for it on CoinGecko right now. That is attention, not quality, and attention often peaks near a top."
       },
       {
         "symbol": "STRK",
         "name": "Starknet",
         "rank": 113,
-        "ch24": 7.5,
+        "ch24": 8.2,
         "on_binance": true,
         "note": "Many people are searching for it on CoinGecko right now. That is attention, not quality, and attention often peaks near a top."
+      },
+      {
+        "symbol": "BTC",
+        "name": "Bitcoin",
+        "rank": 1,
+        "ch24": -1.0,
+        "on_binance": true,
+        "note": "Many people are searching for it on CoinGecko right now. That is attention, not quality, and attention often peaks near a top."
+      },
+      {
+        "symbol": "PONS",
+        "name": "Pons",
+        "rank": 235,
+        "ch24": -7.1,
+        "on_binance": false,
+        "note": "Many people are searching for it on CoinGecko right now. That is attention, not quality, and attention often peaks near a top. Not in this screener's Binance list, so none of the checks here apply."
+      },
+      {
+        "symbol": "MON",
+        "name": "Monad",
+        "rank": 151,
+        "ch24": -0.8,
+        "on_binance": false,
+        "note": "Many people are searching for it on CoinGecko right now. That is attention, not quality, and attention often peaks near a top. Not in this screener's Binance list, so none of the checks here apply."
       },
       {
         "symbol": "QNT",
         "name": "Quant",
         "rank": 44,
-        "ch24": -1.2,
-        "on_binance": true,
-        "note": "Many people are searching for it on CoinGecko right now. That is attention, not quality, and attention often peaks near a top."
-      },
-      {
-        "symbol": "MON",
-        "name": "Monad",
-        "rank": 152,
-        "ch24": -0.9,
-        "on_binance": false,
-        "note": "Many people are searching for it on CoinGecko right now. That is attention, not quality, and attention often peaks near a top. Not in this screener's Binance list, so none of the checks here apply."
-      },
-      {
-        "symbol": "SOL",
-        "name": "Solana",
-        "rank": 7,
-        "ch24": -0.2,
+        "ch24": -0.5,
         "on_binance": true,
         "note": "Many people are searching for it on CoinGecko right now. That is attention, not quality, and attention often peaks near a top."
       },
@@ -597,7 +597,7 @@
         "symbol": "DOT",
         "name": "Polkadot",
         "rank": 65,
-        "ch24": 2.7,
+        "ch24": 3.6,
         "on_binance": true,
         "note": "Many people are searching for it on CoinGecko right now. That is attention, not quality, and attention often peaks near a top."
       }
@@ -1171,8 +1171,8 @@
       {
         "id": "timefi",
         "name": "TimeFi",
-        "chg24h": 8.0,
-        "mcap_busd": 1.4,
+        "chg24h": 7.8,
+        "mcap_busd": 1.3,
         "top": [
           "Pieverse"
         ]
@@ -1180,7 +1180,7 @@
       {
         "id": "ai-applications",
         "name": "AI Applications",
-        "chg24h": 4.7,
+        "chg24h": 4.9,
         "mcap_busd": 3.2,
         "top": [
           "Pieverse",
@@ -1189,20 +1189,9 @@
         ]
       },
       {
-        "id": "storage",
-        "name": "Storage",
-        "chg24h": 3.7,
-        "mcap_busd": 1.2,
-        "top": [
-          "Bittorrent",
-          "Filecoin",
-          "Arweave"
-        ]
-      },
-      {
         "id": "rollup",
         "name": "Rollup",
-        "chg24h": 3.6,
+        "chg24h": 4.2,
         "mcap_busd": 1.5,
         "top": [
           "Arbitrum",
@@ -1211,9 +1200,20 @@
         ]
       },
       {
+        "id": "storage",
+        "name": "Storage",
+        "chg24h": 3.9,
+        "mcap_busd": 1.2,
+        "top": [
+          "Bittorrent",
+          "Filecoin",
+          "Arweave"
+        ]
+      },
+      {
         "id": "directed-acyclic-graph-dag",
         "name": "Directed Acyclic Graph (DAG)",
-        "chg24h": 2.8,
+        "chg24h": 3.2,
         "mcap_busd": 3.0,
         "top": [
           "Hedera Hashgraph",
@@ -1224,7 +1224,7 @@
       {
         "id": "socialfi",
         "name": "SocialFi",
-        "chg24h": 2.7,
+        "chg24h": 2.9,
         "mcap_busd": 1.1,
         "top": [
           "Pump Fun",
@@ -1233,34 +1233,29 @@
         ]
       },
       {
-        "id": "privacy-blockchain",
-        "name": "Privacy Blockchain",
-        "chg24h": 2.2,
-        "mcap_busd": 5.5,
+        "id": "ai-agents",
+        "name": "AI Agents",
+        "chg24h": 2.7,
+        "mcap_busd": 2.4,
         "top": [
-          "Canton Network",
-          "Midnight 3",
-          "Beldex"
+          "Venice Token",
+          "Fetch Ai",
+          "Virtual Protocol"
         ]
       },
       {
-        "id": "automated-market-maker-amm",
-        "name": "Automated Market Maker (AMM)",
-        "chg24h": 2.2,
-        "mcap_busd": 4.9,
+        "id": "sidechain",
+        "name": "SideChain",
+        "chg24h": 2.7,
+        "mcap_busd": 1.0,
         "top": [
-          "Uniswap",
-          "Pump Fun",
-          "Pancakeswap Token"
+          "Blockstack",
+          "Starknet",
+          "Gnosis"
         ]
       }
     ],
     "global_history": [
-      {
-        "t": 1796608873,
-        "btc_dom": 53.7,
-        "total3": 624355318001.2516
-      },
       {
         "t": 1796612491,
         "btc_dom": 54.0,
@@ -2155,6 +2150,11 @@
         "t": 1797220498,
         "btc_dom": 55.1,
         "total3": 598080340464.5238
+      },
+      {
+        "t": 1797220876,
+        "btc_dom": 55.1,
+        "total3": 598080340464.5238
       }
     ],
     "rotation": {
@@ -2167,74 +2167,74 @@
     },
     "sector_coins": [
       {
-        "symbol": "BTT",
-        "name": "BitTorrent",
-        "sector": "Storage",
-        "mcap_musd": 367,
-        "rank": 105,
-        "price": 3.79095e-07,
-        "binance_days": null,
-        "binance_days_min": null,
-        "facts": [
-          "In Storage, a sector up 3.7% today.",
-          "+18% over 30 days, +35% over 7 days."
-        ],
-        "risks": [
-          "No standout risk in this data, which is not the same as safe."
-        ]
-      },
-      {
-        "symbol": "FIL",
-        "name": "Filecoin",
-        "sector": "Storage",
-        "mcap_musd": 350,
-        "rank": 107,
-        "price": 0.40881,
+        "symbol": "ARB",
+        "name": "Arbitrum",
+        "sector": "Rollup",
+        "mcap_musd": 709,
+        "rank": 79,
+        "price": 0.101279,
         "binance_days": null,
         "binance_days_min": 220,
         "facts": [
-          "In Storage, a sector up 3.7% today.",
-          "-42% over 30 days, -2% over 7 days.",
+          "In Rollup, a sector up 4.2% today.",
+          "-28% over 30 days, -7% over 7 days.",
           "Daily trend: downtrend."
         ],
         "risks": [
-          "Only 44% of supply circulating, so unlocks can add selling.",
           "Below its 50 day average: the trend is still down."
         ]
       },
       {
-        "symbol": "AR",
-        "name": "Arweave",
-        "sector": "Storage",
-        "mcap_musd": 126,
-        "rank": 192,
-        "price": 1.93,
+        "symbol": "STRK",
+        "name": "Starknet",
+        "sector": "Rollup",
+        "mcap_musd": 312,
+        "rank": 113,
+        "price": 0.03942974,
         "binance_days": null,
-        "binance_days_min": null,
+        "binance_days_min": 220,
         "facts": [
-          "In Storage, a sector up 3.7% today.",
-          "-35% over 30 days, +1% over 7 days."
+          "In Rollup, a sector up 4.2% today.",
+          "+8% over 30 days, -25% over 7 days.",
+          "Daily trend: sideways."
         ],
         "risks": [
           "No standout risk in this data, which is not the same as safe."
         ]
       },
       {
-        "symbol": "WAL",
-        "name": "Walrus",
-        "sector": "Storage",
-        "mcap_musd": 53,
-        "rank": 355,
-        "price": 0.01954416,
+        "symbol": "OP",
+        "name": "Optimism",
+        "sector": "Rollup",
+        "mcap_musd": 144,
+        "rank": 177,
+        "price": 0.06281,
         "binance_days": null,
         "binance_days_min": null,
         "facts": [
-          "In Storage, a sector up 3.7% today.",
-          "-26% over 30 days, -4% over 7 days."
+          "In Rollup, a sector up 4.2% today.",
+          "-30% over 30 days, -5% over 7 days."
+        ],
+        "risks": [
+          "Only 53% of supply circulating, so unlocks can add selling."
+        ]
+      },
+      {
+        "symbol": "IMX",
+        "name": "Immutable",
+        "sector": "Rollup",
+        "mcap_musd": 63,
+        "rank": 312,
+        "price": 0.070121,
+        "binance_days": null,
+        "binance_days_min": null,
+        "facts": [
+          "In Rollup, a sector up 4.2% today.",
+          "-31% over 30 days, -9% over 7 days."
         ],
         "risks": [
           "Small cap: thin order books and large swings.",
-          "Only 54% of supply circulating, so unlocks can add selling."
+          "Only 45% of supply circulating, so unlocks can add selling."
         ]
       }
     ]
@@ -2295,5 +2295,5 @@
     "total": 49,
     "rule": "Top 100 coins by market cap with at least $2M daily volume on Binance, plus any pair over $5M"
   },
-  "last_brief_date": "2026-12-13"
+  "last_brief_date": "2026-12-14"
 }
