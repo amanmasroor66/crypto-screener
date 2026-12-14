@@ -1,14 +1,14 @@
 {
-  "generated_utc": "2026-12-14 14:01",
+  "generated_utc": "2026-12-14 15:01",
   "scanned": 46,
   "market": {
     "BTC": {
-      "price": 46861.65,
-      "chg24h": -2.071
+      "price": 46681.15,
+      "chg24h": -2.726
     },
     "ETH": {
-      "price": 1451.59,
-      "chg24h": -1.947
+      "price": 1454.52,
+      "chg24h": -1.875
     }
   },
   "signals": [],
@@ -504,6 +504,15 @@
         "note": "MON was listed about 12 days ago and is -20% since its first day, 33% below its high. New coins are the riskiest group: early investors, team tokens and airdrop holders often sell for months. Too little history for the screener's rules. If you want exposure, use a very small amount you can lose."
       },
       {
+        "symbol": "ANTB",
+        "days_listed": 25,
+        "price": 120.88,
+        "since_listing_pct": 9.9,
+        "from_high_pct": -7.0,
+        "rank": null,
+        "note": "ANTB was listed about 25 days ago and is +10% since its first day, 7% below its high. New coins are the riskiest group: early investors, team tokens and airdrop holders often sell for months. Too little history for the screener's rules. If you want exposure, use a very small amount you can lose."
+      },
+      {
         "symbol": "HYPE",
         "days_listed": 81,
         "price": 61.47,
@@ -515,26 +524,18 @@
     ],
     "trending": [
       {
-        "symbol": "BTC",
-        "name": "Bitcoin",
-        "rank": 1,
-        "ch24": -2.2,
-        "on_binance": true,
-        "note": "Many people are searching for it on CoinGecko right now. That is attention, not quality, and attention often peaks near a top."
-      },
-      {
-        "symbol": "PENGU",
-        "name": "Pudgy Penguins",
-        "rank": 141,
-        "ch24": 0.2,
+        "symbol": "PEARL",
+        "name": "Pearl",
+        "rank": 84,
+        "ch24": -5.4,
         "on_binance": false,
         "note": "Many people are searching for it on CoinGecko right now. That is attention, not quality, and attention often peaks near a top. Not in this screener's Binance list, so none of the checks here apply."
       },
       {
-        "symbol": "ZEC",
-        "name": "Zcash",
-        "rank": 11,
-        "ch24": -2.5,
+        "symbol": "BTC",
+        "name": "Bitcoin",
+        "rank": 1,
+        "ch24": -2.3,
         "on_binance": true,
         "note": "Many people are searching for it on CoinGecko right now. That is attention, not quality, and attention often peaks near a top."
       },
@@ -542,15 +543,7 @@
         "symbol": "HYPE",
         "name": "Hyperliquid",
         "rank": 10,
-        "ch24": 1.4,
-        "on_binance": true,
-        "note": "Many people are searching for it on CoinGecko right now. That is attention, not quality, and attention often peaks near a top."
-      },
-      {
-        "symbol": "TAO",
-        "name": "Bittensor",
-        "rank": 42,
-        "ch24": 5.0,
+        "ch24": 1.9,
         "on_binance": true,
         "note": "Many people are searching for it on CoinGecko right now. That is attention, not quality, and attention often peaks near a top."
       },
@@ -558,17 +551,33 @@
         "symbol": "SOL",
         "name": "Solana",
         "rank": 7,
-        "ch24": 0.1,
+        "ch24": 0.2,
         "on_binance": true,
         "note": "Many people are searching for it on CoinGecko right now. That is attention, not quality, and attention often peaks near a top."
       },
       {
-        "symbol": "PEARL",
-        "name": "Pearl",
-        "rank": 84,
-        "ch24": -5.8,
+        "symbol": "PENGU",
+        "name": "Pudgy Penguins",
+        "rank": 142,
+        "ch24": -0.0,
         "on_binance": false,
         "note": "Many people are searching for it on CoinGecko right now. That is attention, not quality, and attention often peaks near a top. Not in this screener's Binance list, so none of the checks here apply."
+      },
+      {
+        "symbol": "WLFI",
+        "name": "World Liberty Financial",
+        "rank": 152,
+        "ch24": 3.3,
+        "on_binance": false,
+        "note": "Many people are searching for it on CoinGecko right now. That is attention, not quality, and attention often peaks near a top. Not in this screener's Binance list, so none of the checks here apply."
+      },
+      {
+        "symbol": "INIT",
+        "name": "Initia",
+        "rank": 439,
+        "ch24": -18.5,
+        "on_binance": true,
+        "note": "Many people are searching for it on CoinGecko right now. That is attention, not quality, and attention often peaks near a top. It is a small coin (rank 439), so moves both ways are violent."
       }
     ],
     "bottoms": [
@@ -798,17 +807,17 @@
     ],
     "regime": {
       "mood": "Downtrend",
-      "breadth_pct": 9,
+      "breadth_pct": 10,
       "btc_above_50d": false,
       "btc_above_200d": false,
-      "summary": "The market is weak. BTC is below its 50 day average and below its 200 day average, and 9% of coins are above their 50 day average. Most breakouts fail even in good markets, so in a weak market protecting cash matters more than finding a winner. There is no signal today, so by the rules there is nothing to buy. Use the lists below to learn the market and build your own watchlist, not as buy tips. Should you invest at all? Only money you can afford to lose completely, and only after a few weeks of paper trading these signals."
+      "summary": "The market is weak. BTC is below its 50 day average and below its 200 day average, and 10% of coins are above their 50 day average. Most breakouts fail even in good markets, so in a weak market protecting cash matters more than finding a winner. There is no signal today, so by the rules there is nothing to buy. Use the lists below to learn the market and build your own watchlist, not as buy tips. Should you invest at all? Only money you can afford to lose completely, and only after a few weeks of paper trading these signals."
     },
     "global": {
-      "total_usd": 1751074761672.9504,
-      "btc_dom": 54.0,
+      "total_usd": 1735908795496.9385,
+      "btc_dom": 53.9,
       "eth_dom": 10.2,
-      "total3_usd": 627474155545.8866,
-      "chg24h": -3.8
+      "total3_usd": 623923633383.236,
+      "chg24h": -4.5
     },
     "fng": {
       "value": 6,
@@ -819,37 +828,6 @@
       "avg30": 10
     },
     "near_support": [
-      {
-        "symbol": "\u5e01\u5b89\u4eba\u751f",
-        "price": 0.4719,
-        "support": 0.471,
-        "gap_pct": 0.19,
-        "trend": "Downtrend",
-        "ch30": -0.1,
-        "plan": {
-          "atr_pct": 9.4,
-          "resistance": [
-            0.4991,
-            0.5135,
-            0.5274
-          ],
-          "support": [
-            0.46,
-            0.4488,
-            0.4324
-          ],
-          "trigger": 0.55,
-          "ma20": 0.46129999999999993,
-          "ma50": 0.479316,
-          "ma200": 0.5544235,
-          "status": "No buy",
-          "entry_lo": null,
-          "entry_hi": null,
-          "stop": null,
-          "why": "Downtrend. No buy zone until price closes back above the 50 day average (0.479316) or breaks the 42 day high (0.55)."
-        },
-        "note": "\u5e01\u5b89\u4eba\u751f is 0.2% above support at 0.471, a recent swing low where buyers stepped in. Trend: downtrend. A daily close below 0.471 breaks it."
-      },
       {
         "symbol": "NEAR",
         "price": 2.508,
@@ -1110,18 +1088,9 @@
     "near_support_note": "Not a buy signal. In our backtests, buying bounces at support did no better than random entries, so this list is for watching only. A daily close below the support means it broke.",
     "sectors": [
       {
-        "id": "timefi",
-        "name": "TimeFi",
-        "chg24h": 7.4,
-        "mcap_busd": 1.4,
-        "top": [
-          "Pieverse"
-        ]
-      },
-      {
         "id": "crypto-card-issuer",
         "name": "Crypto Card Issuer",
-        "chg24h": 5.2,
+        "chg24h": 7.7,
         "mcap_busd": 2.4,
         "top": [
           "Crypto Com Chain",
@@ -1130,42 +1099,29 @@
         ]
       },
       {
-        "id": "ai-applications",
-        "name": "AI Applications",
-        "chg24h": 2.7,
-        "mcap_busd": 3.2,
+        "id": "timefi",
+        "name": "TimeFi",
+        "chg24h": 5.0,
+        "mcap_busd": 1.4,
         "top": [
-          "Pieverse",
-          "Venice Token",
-          "Quack Ai"
+          "Pieverse"
         ]
       },
       {
-        "id": "infrastructure",
-        "name": "Infrastructure",
-        "chg24h": 2.0,
-        "mcap_busd": 16.8,
+        "id": "decentralized-options",
+        "name": "Options",
+        "chg24h": 2.3,
+        "mcap_busd": 1.6,
         "top": [
-          "Chainlink",
-          "Litecoin",
-          "Quant Network"
-        ]
-      },
-      {
-        "id": "decentralized-derivatives",
-        "name": "Derivatives",
-        "chg24h": 2.0,
-        "mcap_busd": 16.5,
-        "top": [
-          "Hyperliquid",
-          "Lighter",
-          "Derive"
+          "Rain",
+          "Derive",
+          "Strike 2"
         ]
       },
       {
         "id": "layer-2",
         "name": "Layer 2 (L2)",
-        "chg24h": 2.0,
+        "chg24h": 2.2,
         "mcap_busd": 6.4,
         "top": [
           "Okb",
@@ -1174,34 +1130,51 @@
         ]
       },
       {
-        "id": "depin",
-        "name": "DePIN",
-        "chg24h": 1.8,
-        "mcap_busd": 6.5,
+        "id": "rollup",
+        "name": "Rollup",
+        "chg24h": 2.0,
+        "mcap_busd": 1.5,
         "top": [
-          "Bittensor",
-          "Render Token",
-          "Beldex"
+          "Arbitrum",
+          "Starknet",
+          "Optimism"
         ]
       },
       {
-        "id": "solana-meme-coins",
-        "name": "Solana Meme",
-        "chg24h": 1.7,
-        "mcap_busd": 1.7,
+        "id": "infrastructure",
+        "name": "Infrastructure",
+        "chg24h": 1.9,
+        "mcap_busd": 16.8,
         "top": [
-          "Official Trump",
-          "Pudgy Penguins",
-          "Bonk"
+          "Chainlink",
+          "Litecoin",
+          "Quant Network"
+        ]
+      },
+      {
+        "id": "ai-applications",
+        "name": "AI Applications",
+        "chg24h": 1.7,
+        "mcap_busd": 3.2,
+        "top": [
+          "Pieverse",
+          "Venice Token",
+          "Quack Ai"
+        ]
+      },
+      {
+        "id": "privacy-blockchain",
+        "name": "Privacy Blockchain",
+        "chg24h": 1.5,
+        "mcap_busd": 5.5,
+        "top": [
+          "Canton Network",
+          "Midnight 3",
+          "Beldex"
         ]
       }
     ],
     "global_history": [
-      {
-        "t": 1796644897,
-        "btc_dom": 55.0,
-        "total3": 600636083865.7529
-      },
       {
         "t": 1796648491,
         "btc_dom": 54.8,
@@ -2096,13 +2069,18 @@
         "t": 1797256874,
         "btc_dom": 54.0,
         "total3": 627474155545.8866
+      },
+      {
+        "t": 1797260480,
+        "btc_dom": 53.9,
+        "total3": 623923633383.236
       }
     ],
     "rotation": {
       "state": "NEUTRAL",
       "text": "Altcoins and BTC are moving roughly together. No rotation either way.",
       "btc_7d": 2.5,
-      "alt_median_7d": -0.3,
+      "alt_median_7d": -0.6,
       "btc_dom_7d_change": 0.1,
       "how": "Compares the median 7 day move of all scanned altcoins with BTC, plus the 7 day change in BTC dominance once a week of history is stored."
     },
@@ -2111,17 +2089,35 @@
         "symbol": "NEXO",
         "name": "NEXO",
         "sector": "Crypto Card Issuer",
-        "mcap_musd": 520,
+        "mcap_musd": 515,
         "rank": 93,
-        "price": 0.519925,
+        "price": 0.515202,
         "binance_days": null,
         "binance_days_min": null,
         "facts": [
-          "In Crypto Card Issuer, a sector up 5.2% today.",
-          "-23% over 30 days, -0% over 7 days."
+          "In Crypto Card Issuer, a sector up 7.7% today.",
+          "-24% over 30 days, -1% over 7 days."
         ],
         "risks": [
           "No standout risk in this data, which is not the same as safe."
+        ]
+      },
+      {
+        "symbol": "ATM",
+        "name": "A.T.M. by BaseVol",
+        "sector": "Options",
+        "mcap_musd": 0,
+        "rank": 6344,
+        "price": 0.00013145,
+        "binance_days": null,
+        "binance_days_min": null,
+        "facts": [
+          "In Options, a sector up 2.3% today.",
+          "-50% over 30 days, -24% over 7 days."
+        ],
+        "risks": [
+          "Small cap: thin order books and large swings.",
+          "Only 42% of supply circulating, so unlocks can add selling."
         ]
       }
     ]
@@ -2130,6 +2126,7 @@
     "AAVE",
     "ADA",
     "ALGO",
+    "ANTB",
     "ARB",
     "ASTER",
     "AT",
@@ -2171,11 +2168,10 @@
     "XLM",
     "XPL",
     "XRP",
-    "ZEC",
-    "\u5e01\u5b89\u4eba\u751f"
+    "ZEC"
   ],
   "universe": {
-    "top100_on_binance": 36,
+    "top100_on_binance": 35,
     "total": 46,
     "rule": "Top 100 coins by market cap with at least $2M daily volume on Binance, plus any pair over $5M"
   },
