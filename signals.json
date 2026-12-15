@@ -1,14 +1,14 @@
 {
-  "generated_utc": "2026-12-15 01:01",
+  "generated_utc": "2026-12-15 02:01",
   "scanned": 55,
   "market": {
     "BTC": {
-      "price": 45716.12,
-      "chg24h": -4.179
+      "price": 45554.37,
+      "chg24h": -3.498
     },
     "ETH": {
-      "price": 1390.84,
-      "chg24h": -5.727
+      "price": 1388.03,
+      "chg24h": -4.94
     }
   },
   "signals": [],
@@ -536,7 +536,7 @@
         "price": 0.007272,
         "since_listing_pct": -14.5,
         "from_high_pct": -27.8,
-        "rank": 144,
+        "rank": 145,
         "note": "MON was listed about 13 days ago and is -14% since its first day, 28% below its high. New coins are the riskiest group: early investors, team tokens and airdrop holders often sell for months. Too little history for the screener's rules. If you want exposure, use a very small amount you can lose."
       },
       {
@@ -563,15 +563,15 @@
         "symbol": "BTC",
         "name": "Bitcoin",
         "rank": 1,
-        "ch24": -4.2,
+        "ch24": -3.6,
         "on_binance": true,
         "note": "Many people are searching for it on CoinGecko right now. That is attention, not quality, and attention often peaks near a top."
       },
       {
-        "symbol": "ZEC",
-        "name": "Zcash",
-        "rank": 11,
-        "ch24": -13.1,
+        "symbol": "ONDO",
+        "name": "Ondo",
+        "rank": 62,
+        "ch24": -6.3,
         "on_binance": true,
         "note": "Many people are searching for it on CoinGecko right now. That is attention, not quality, and attention often peaks near a top."
       },
@@ -579,23 +579,15 @@
         "symbol": "SOL",
         "name": "Solana",
         "rank": 7,
-        "ch24": -3.2,
+        "ch24": -2.8,
         "on_binance": true,
         "note": "Many people are searching for it on CoinGecko right now. That is attention, not quality, and attention often peaks near a top."
       },
       {
-        "symbol": "STRK",
-        "name": "Starknet",
-        "rank": 106,
-        "ch24": 10.5,
-        "on_binance": true,
-        "note": "Many people are searching for it on CoinGecko right now. That is attention, not quality, and attention often peaks near a top."
-      },
-      {
-        "symbol": "HYPE",
-        "name": "Hyperliquid",
-        "rank": 10,
-        "ch24": -1.7,
+        "symbol": "NEAR",
+        "name": "NEAR Protocol",
+        "rank": 24,
+        "ch24": -10.1,
         "on_binance": true,
         "note": "Many people are searching for it on CoinGecko right now. That is attention, not quality, and attention often peaks near a top."
       },
@@ -603,15 +595,23 @@
         "symbol": "ETH",
         "name": "Ethereum",
         "rank": 3,
-        "ch24": -6.0,
+        "ch24": -5.0,
         "on_binance": true,
         "note": "Many people are searching for it on CoinGecko right now. That is attention, not quality, and attention often peaks near a top."
       },
       {
-        "symbol": "SUI",
-        "name": "Sui",
-        "rank": 36,
-        "ch24": -5.1,
+        "symbol": "ZEC",
+        "name": "Zcash",
+        "rank": 11,
+        "ch24": -12.1,
+        "on_binance": true,
+        "note": "Many people are searching for it on CoinGecko right now. That is attention, not quality, and attention often peaks near a top."
+      },
+      {
+        "symbol": "LINK",
+        "name": "Chainlink",
+        "rank": 17,
+        "ch24": -4.4,
         "on_binance": true,
         "note": "Many people are searching for it on CoinGecko right now. That is attention, not quality, and attention often peaks near a top."
       }
@@ -814,6 +814,11 @@
     "news": [
       {
         "source": "Cointelegraph",
+        "title": "US states sue to block CFTC\u2019s new prediction market rule",
+        "link": "https://cointelegraph.com/news/coalition-of-24-us-states-sue-to-block-cftcs-new-prediction-market-rule?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound"
+      },
+      {
+        "source": "Cointelegraph",
         "title": "Trezor says more data leaked from Skladon, affecting 114K customers",
         "link": "https://cointelegraph.com/news/trezor-says-more-data-leaked-from-skladon-affecting-114k-customers?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound"
       },
@@ -836,11 +841,6 @@
         "source": "Cointelegraph",
         "title": "US disrupts Akira ransomware network following $3M USDT seizure",
         "link": "https://cointelegraph.com/news/us-3m-usdt-seizure-crackdown-400m-ransomware-network?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound"
-      },
-      {
-        "source": "Cointelegraph",
-        "title": "Etherscan discloses server breach linked to Microsoft vulnerabilities",
-        "link": "https://cointelegraph.com/news/etherscan-server-breach-linked-microsoft-vulnerabilities?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound"
       }
     ],
     "regime": {
@@ -851,11 +851,11 @@
       "summary": "The market is weak. BTC is below its 50 day average and below its 200 day average, and 12% of coins are above their 50 day average. Most breakouts fail even in good markets, so in a weak market protecting cash matters more than finding a winner. There is no signal today, so by the rules there is nothing to buy. Use the lists below to learn the market and build your own watchlist, not as buy tips. Should you invest at all? Only money you can afford to lose completely, and only after a few weeks of paper trading these signals."
     },
     "global": {
-      "total_usd": 1699946933520.1865,
+      "total_usd": 1699377877575.5027,
       "btc_dom": 53.9,
       "eth_dom": 10.0,
-      "total3_usd": 614459895640.8773,
-      "chg24h": -4.7
+      "total3_usd": 614452533205.1453,
+      "chg24h": -4.9
     },
     "fng": {
       "value": 5,
@@ -1180,7 +1180,7 @@
       {
         "id": "crypto-card-issuer",
         "name": "Crypto Card Issuer",
-        "chg24h": 6.3,
+        "chg24h": 6.5,
         "mcap_busd": 2.4,
         "top": [
           "Crypto Com Chain",
@@ -1191,8 +1191,8 @@
       {
         "id": "timefi",
         "name": "TimeFi",
-        "chg24h": 1.0,
-        "mcap_busd": 1.4,
+        "chg24h": 1.6,
+        "mcap_busd": 1.3,
         "top": [
           "Pieverse"
         ]
@@ -1200,23 +1200,12 @@
       {
         "id": "yield-bearing-tokens",
         "name": "Yield-Bearing Tokens",
-        "chg24h": 0.2,
+        "chg24h": 0.3,
         "mcap_busd": 2.8,
         "top": [
           "Ondo Us Dollar Yield",
           "Susdai",
           "Savings Usdd"
-        ]
-      },
-      {
-        "id": "rollup",
-        "name": "Rollup",
-        "chg24h": 0.1,
-        "mcap_busd": 1.5,
-        "top": [
-          "Arbitrum",
-          "Starknet",
-          "Optimism"
         ]
       },
       {
@@ -1233,8 +1222,8 @@
       {
         "id": "layer-2",
         "name": "Layer 2 (L2)",
-        "chg24h": -0.0,
-        "mcap_busd": 6.3,
+        "chg24h": 0.0,
+        "mcap_busd": 6.2,
         "top": [
           "Okb",
           "Mantle",
@@ -1244,7 +1233,7 @@
       {
         "id": "payment-solutions",
         "name": "Payment Solutions",
-        "chg24h": -0.0,
+        "chg24h": -0.1,
         "mcap_busd": 1.3,
         "top": [
           "Dash",
@@ -1253,23 +1242,29 @@
         ]
       },
       {
-        "id": "trump-affiliated-tokens",
-        "name": "Trump-Affiliated",
-        "chg24h": -0.6,
-        "mcap_busd": 2.5,
+        "id": "socialfi",
+        "name": "SocialFi",
+        "chg24h": -0.3,
+        "mcap_busd": 1.1,
         "top": [
-          "Usd1 Wlfi",
-          "Official Trump",
-          "World Liberty Financial"
+          "Pump Fun",
+          "Swop 2",
+          "Project Galaxy"
+        ]
+      },
+      {
+        "id": "decentralized-derivatives",
+        "name": "Derivatives",
+        "chg24h": -0.5,
+        "mcap_busd": 15.9,
+        "top": [
+          "Hyperliquid",
+          "Lighter",
+          "Derive"
         ]
       }
     ],
     "global_history": [
-      {
-        "t": 1796688075,
-        "btc_dom": 54.4,
-        "total3": 621612823995.0879
-      },
       {
         "t": 1796691679,
         "btc_dom": 54.2,
@@ -2164,6 +2159,11 @@
         "t": 1797296484,
         "btc_dom": 53.9,
         "total3": 614459895640.8773
+      },
+      {
+        "t": 1797300083,
+        "btc_dom": 53.9,
+        "total3": 614452533205.1453
       }
     ],
     "rotation": {
@@ -2180,13 +2180,13 @@
         "name": "NEXO",
         "sector": "Crypto Card Issuer",
         "mcap_musd": 509,
-        "rank": 92,
-        "price": 0.508783,
+        "rank": 91,
+        "price": 0.508646,
         "binance_days": null,
         "binance_days_min": null,
         "facts": [
-          "In Crypto Card Issuer, a sector up 6.3% today.",
-          "-23% over 30 days, -5% over 7 days."
+          "In Crypto Card Issuer, a sector up 6.5% today.",
+          "-22% over 30 days, -3% over 7 days."
         ],
         "risks": [
           "No standout risk in this data, which is not the same as safe."
