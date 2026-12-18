@@ -1,14 +1,14 @@
 {
-  "generated_utc": "2026-12-18 05:01",
+  "generated_utc": "2026-12-18 05:41",
   "scanned": 57,
   "market": {
     "BTC": {
-      "price": 44632.81,
-      "chg24h": -0.85
+      "price": 44835.73,
+      "chg24h": -0.658
     },
     "ETH": {
-      "price": 1427.16,
-      "chg24h": 2.16
+      "price": 1433.63,
+      "chg24h": 1.91
     }
   },
   "signals": [],
@@ -599,18 +599,26 @@
     ],
     "trending": [
       {
-        "symbol": "HYPE",
-        "name": "Hyperliquid",
-        "rank": 10,
-        "ch24": -4.5,
+        "symbol": "BTC",
+        "name": "Bitcoin",
+        "rank": 1,
+        "ch24": -1.2,
         "on_binance": true,
         "note": "Many people are searching for it on CoinGecko right now. That is attention, not quality, and attention often peaks near a top."
       },
       {
-        "symbol": "ENA",
-        "name": "Ethena",
-        "rank": 47,
-        "ch24": 10.1,
+        "symbol": "HYPE",
+        "name": "Hyperliquid",
+        "rank": 10,
+        "ch24": -4.0,
+        "on_binance": true,
+        "note": "Many people are searching for it on CoinGecko right now. That is attention, not quality, and attention often peaks near a top."
+      },
+      {
+        "symbol": "ETH",
+        "name": "Ethereum",
+        "rank": 2,
+        "ch24": 1.6,
         "on_binance": true,
         "note": "Many people are searching for it on CoinGecko right now. That is attention, not quality, and attention often peaks near a top."
       },
@@ -618,31 +626,15 @@
         "symbol": "TAO",
         "name": "Bittensor",
         "rank": 43,
-        "ch24": 3.1,
+        "ch24": 1.6,
         "on_binance": true,
         "note": "Many people are searching for it on CoinGecko right now. That is attention, not quality, and attention often peaks near a top."
       },
       {
-        "symbol": "BTC",
-        "name": "Bitcoin",
-        "rank": 1,
-        "ch24": -1.1,
-        "on_binance": true,
-        "note": "Many people are searching for it on CoinGecko right now. That is attention, not quality, and attention often peaks near a top."
-      },
-      {
-        "symbol": "PONS",
-        "name": "Pons",
-        "rank": 241,
-        "ch24": -2.5,
-        "on_binance": false,
-        "note": "Many people are searching for it on CoinGecko right now. That is attention, not quality, and attention often peaks near a top. Not in this screener's Binance list, so none of the checks here apply."
-      },
-      {
-        "symbol": "ETH",
-        "name": "Ethereum",
-        "rank": 2,
-        "ch24": 2.0,
+        "symbol": "ENA",
+        "name": "Ethena",
+        "rank": 48,
+        "ch24": 7.6,
         "on_binance": true,
         "note": "Many people are searching for it on CoinGecko right now. That is attention, not quality, and attention often peaks near a top."
       },
@@ -650,9 +642,17 @@
         "symbol": "VVV",
         "name": "Venice Token",
         "rank": 56,
-        "ch24": 1.2,
+        "ch24": 2.8,
         "on_binance": false,
         "note": "Many people are searching for it on CoinGecko right now. That is attention, not quality, and attention often peaks near a top. Not in this screener's Binance list, so none of the checks here apply."
+      },
+      {
+        "symbol": "ZEC",
+        "name": "Zcash",
+        "rank": 11,
+        "ch24": -1.8,
+        "on_binance": true,
+        "note": "Many people are searching for it on CoinGecko right now. That is attention, not quality, and attention often peaks near a top."
       }
     ],
     "bottoms": [
@@ -899,11 +899,11 @@
       "summary": "The market is weak. BTC is below its 50 day average and below its 200 day average, and 11% of coins are above their 50 day average. Most breakouts fail even in good markets, so in a weak market protecting cash matters more than finding a winner. There is no signal today, so by the rules there is nothing to buy. Use the lists below to learn the market and build your own watchlist, not as buy tips. Should you invest at all? Only money you can afford to lose completely, and only after a few weeks of paper trading these signals."
     },
     "global": {
-      "total_usd": 1688816088113.5295,
-      "btc_dom": 53.0,
+      "total_usd": 1702033885286.4958,
+      "btc_dom": 53.1,
       "eth_dom": 10.3,
-      "total3_usd": 619344499407.0361,
-      "chg24h": -3.0
+      "total3_usd": 622635101284.3868,
+      "chg24h": -2.7
     },
     "fng": {
       "value": 8,
@@ -1238,7 +1238,7 @@
       {
         "id": "identity",
         "name": "Decentralized Identifier (DID)",
-        "chg24h": 14.0,
+        "chg24h": 13.6,
         "mcap_busd": 1.3,
         "top": [
           "Worldcoin Wld",
@@ -1249,7 +1249,7 @@
       {
         "id": "rollup",
         "name": "Rollup",
-        "chg24h": 5.5,
+        "chg24h": 5.4,
         "mcap_busd": 1.6,
         "top": [
           "Arbitrum",
@@ -1260,7 +1260,7 @@
       {
         "id": "crypto-card-issuer",
         "name": "Crypto Card Issuer",
-        "chg24h": 4.0,
+        "chg24h": 4.3,
         "mcap_busd": 2.4,
         "top": [
           "Crypto Com Chain",
@@ -1269,42 +1269,9 @@
         ]
       },
       {
-        "id": "non-fungible-tokens-nft",
-        "name": "NFT",
-        "chg24h": 3.7,
-        "mcap_busd": 3.1,
-        "top": [
-          "Render Token",
-          "Fetch Ai",
-          "Beam 2"
-        ]
-      },
-      {
-        "id": "directed-acyclic-graph-dag",
-        "name": "Directed Acyclic Graph (DAG)",
-        "chg24h": 3.7,
-        "mcap_busd": 2.9,
-        "top": [
-          "Hedera Hashgraph",
-          "Kaspa",
-          "Iota"
-        ]
-      },
-      {
-        "id": "layer-0-l0",
-        "name": "Layer 0 (L0)",
-        "chg24h": 3.7,
-        "mcap_busd": 2.4,
-        "top": [
-          "Polkadot",
-          "Internet Computer",
-          "Cosmos"
-        ]
-      },
-      {
         "id": "socialfi",
         "name": "SocialFi",
-        "chg24h": 3.7,
+        "chg24h": 4.2,
         "mcap_busd": 1.2,
         "top": [
           "Pump Fun",
@@ -1315,21 +1282,49 @@
       {
         "id": "decentralized-options",
         "name": "Options",
-        "chg24h": 3.6,
+        "chg24h": 3.7,
         "mcap_busd": 1.6,
         "top": [
           "Rain",
           "Derive",
           "Strike 2"
         ]
+      },
+      {
+        "id": "non-fungible-tokens-nft",
+        "name": "NFT",
+        "chg24h": 3.0,
+        "mcap_busd": 3.1,
+        "top": [
+          "Render Token",
+          "Fetch Ai",
+          "Beam 2"
+        ]
+      },
+      {
+        "id": "directed-acyclic-graph-dag",
+        "name": "Directed Acyclic Graph (DAG)",
+        "chg24h": 2.7,
+        "mcap_busd": 2.8,
+        "top": [
+          "Hedera Hashgraph",
+          "Kaspa",
+          "Iota"
+        ]
+      },
+      {
+        "id": "storage",
+        "name": "Storage",
+        "chg24h": 2.6,
+        "mcap_busd": 1.3,
+        "top": [
+          "Filecoin",
+          "Bittorrent",
+          "Arweave"
+        ]
       }
     ],
     "global_history": [
-      {
-        "t": 1796965305,
-        "btc_dom": 54.0,
-        "total3": 621322425059.6755
-      },
       {
         "t": 1796969061,
         "btc_dom": 54.0,
@@ -2224,6 +2219,11 @@
         "t": 1797570074,
         "btc_dom": 53.0,
         "total3": 619344499407.0361
+      },
+      {
+        "t": 1797572527,
+        "btc_dom": 53.1,
+        "total3": 622635101284.3868
       }
     ],
     "rotation": {
@@ -2231,7 +2231,7 @@
       "text": "Most altcoins beat BTC this week and are rising, while BTC dominance is flat or falling.",
       "btc_7d": -4.4,
       "alt_median_7d": 1.9,
-      "btc_dom_7d_change": -1.0,
+      "btc_dom_7d_change": -0.9,
       "how": "Compares the median 7 day move of all scanned altcoins with BTC, plus the 7 day change in BTC dominance once a week of history is stored."
     },
     "sector_coins": [
@@ -2239,13 +2239,13 @@
         "symbol": "WLD",
         "name": "Worldcoin",
         "sector": "Decentralized Identifier (DID)",
-        "mcap_musd": 868,
+        "mcap_musd": 867,
         "rank": 69,
-        "price": 0.226265,
+        "price": 0.225879,
         "binance_days": null,
         "binance_days_min": 220,
         "facts": [
-          "In Decentralized Identifier (DID), a sector up 14.0% today.",
+          "In Decentralized Identifier (DID), a sector up 13.6% today.",
           "-15% over 30 days, +12% over 7 days.",
           "Daily trend: downtrend."
         ],
@@ -2264,7 +2264,7 @@
         "binance_days": null,
         "binance_days_min": null,
         "facts": [
-          "In Decentralized Identifier (DID), a sector up 14.0% today.",
+          "In Decentralized Identifier (DID), a sector up 13.6% today.",
           "-26% over 30 days, +6% over 7 days."
         ],
         "risks": [
@@ -2276,12 +2276,12 @@
         "name": "GAL (migrated to Gravity - G)",
         "sector": "Decentralized Identifier (DID)",
         "mcap_musd": 31,
-        "rank": 502,
-        "price": 0.243936,
+        "rank": 501,
+        "price": 0.244622,
         "binance_days": null,
         "binance_days_min": null,
         "facts": [
-          "In Decentralized Identifier (DID), a sector up 14.0% today.",
+          "In Decentralized Identifier (DID), a sector up 13.6% today.",
           "-36% over 30 days, -4% over 7 days."
         ],
         "risks": [
@@ -2293,12 +2293,12 @@
         "name": "Gravity (by Galxe)",
         "sector": "Decentralized Identifier (DID)",
         "mcap_musd": 16,
-        "rank": 798,
-        "price": 0.0022255,
+        "rank": 803,
+        "price": 0.00221664,
         "binance_days": null,
         "binance_days_min": null,
         "facts": [
-          "In Decentralized Identifier (DID), a sector up 14.0% today.",
+          "In Decentralized Identifier (DID), a sector up 13.6% today.",
           "-16% over 30 days, -2% over 7 days."
         ],
         "risks": [
@@ -2309,13 +2309,13 @@
         "symbol": "ARB",
         "name": "Arbitrum",
         "sector": "Rollup",
-        "mcap_musd": 741,
+        "mcap_musd": 743,
         "rank": 74,
-        "price": 0.105992,
+        "price": 0.106185,
         "binance_days": null,
         "binance_days_min": 220,
         "facts": [
-          "In Rollup, a sector up 5.5% today.",
+          "In Rollup, a sector up 5.4% today.",
           "-19% over 30 days, +9% over 7 days.",
           "Daily trend: downtrend."
         ],
@@ -2327,13 +2327,13 @@
         "symbol": "STRK",
         "name": "Starknet",
         "sector": "Rollup",
-        "mcap_musd": 345,
-        "rank": 111,
-        "price": 0.04273961,
+        "mcap_musd": 348,
+        "rank": 110,
+        "price": 0.04306802,
         "binance_days": null,
         "binance_days_min": 220,
         "facts": [
-          "In Rollup, a sector up 5.5% today.",
+          "In Rollup, a sector up 5.4% today.",
           "+29% over 30 days, -2% over 7 days.",
           "Daily trend: uptrend."
         ],
@@ -2345,13 +2345,13 @@
         "symbol": "OP",
         "name": "Optimism",
         "sector": "Rollup",
-        "mcap_musd": 147,
-        "rank": 173,
-        "price": 0.064311,
+        "mcap_musd": 148,
+        "rank": 171,
+        "price": 0.06456,
         "binance_days": null,
         "binance_days_min": null,
         "facts": [
-          "In Rollup, a sector up 5.5% today.",
+          "In Rollup, a sector up 5.4% today.",
           "-17% over 30 days, +5% over 7 days."
         ],
         "risks": [
@@ -2363,12 +2363,12 @@
         "name": "Nervos Network",
         "sector": "Rollup",
         "mcap_musd": 69,
-        "rank": 296,
-        "price": 0.00137243,
+        "rank": 297,
+        "price": 0.00138552,
         "binance_days": null,
         "binance_days_min": null,
         "facts": [
-          "In Rollup, a sector up 5.5% today.",
+          "In Rollup, a sector up 5.4% today.",
           "+53% over 30 days, -5% over 7 days."
         ],
         "risks": [
@@ -2379,13 +2379,13 @@
         "symbol": "NEXO",
         "name": "NEXO",
         "sector": "Crypto Card Issuer",
-        "mcap_musd": 521,
+        "mcap_musd": 522,
         "rank": 91,
-        "price": 0.521373,
+        "price": 0.522153,
         "binance_days": null,
         "binance_days_min": null,
         "facts": [
-          "In Crypto Card Issuer, a sector up 4.0% today.",
+          "In Crypto Card Issuer, a sector up 4.3% today.",
           "-22% over 30 days, -1% over 7 days."
         ],
         "risks": [
