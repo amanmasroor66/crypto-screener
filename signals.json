@@ -1,14 +1,14 @@
 {
-  "generated_utc": "2026-12-20 17:18",
-  "scanned": 48,
+  "generated_utc": "2026-12-20 18:01",
+  "scanned": 49,
   "market": {
     "BTC": {
-      "price": 46827.62,
-      "chg24h": -0.463
+      "price": 46729.26,
+      "chg24h": -0.166
     },
     "ETH": {
-      "price": 1548.4,
-      "chg24h": -0.696
+      "price": 1548.21,
+      "chg24h": 0.36
     }
   },
   "signals": [],
@@ -584,6 +584,46 @@
           "profit_plan": "Sell about a third at each target. After target 1, move your stop to your entry price so the rest cannot turn into a loss. If price closes a day below the 20 day average before the targets, sell the rest: that exit beat fixed holding in the backtest.",
           "cancel": "Plan is wrong if price closes below 0.0792837. Sell there, no exceptions."
         }
+      },
+      {
+        "symbol": "DODO",
+        "trend": "Uptrend",
+        "price": 0.0417,
+        "ch7": 21.5,
+        "ch30": 36.4,
+        "from_high_pct": -9.1,
+        "note": "DODO is +36% over 30 days and +22% this week, above its 50 day average. It sits 9% under its recent high. Strength can continue, but buying after a run means a deeper fall if it turns.",
+        "plan": {
+          "atr_pct": 7.2,
+          "resistance": [
+            0.04268,
+            0.04588
+          ],
+          "support": [
+            0.03755,
+            0.03375,
+            0.03242
+          ],
+          "trigger": 0.04588,
+          "ma20": 0.037412,
+          "ma50": 0.0334454,
+          "ma200": 0.02265865,
+          "status": "Wait for a dip",
+          "entry_lo": 0.03441485714285714,
+          "entry_hi": 0.037412,
+          "stop": 0.031417714285714285,
+          "why": "Uptrend, but price is stretched above its 20 day average. Buying the dip to the zone gives a closer stop than buying now.",
+          "tested": "Tested on the last 2.7 years of these coins: dip buys like this won 60% of the time but broke even on average, because the losses were bigger than the wins. Treat the zone as a better price, not an edge. Breakout signals tested better.",
+          "targets": [
+            0.04268,
+            0.04588,
+            0.0538962857142857
+          ],
+          "risk_pct": 12.5,
+          "size_for_1pct_loss": 8.0,
+          "profit_plan": "Sell about a third at each target. After target 1, move your stop to your entry price so the rest cannot turn into a loss. If price closes a day below the 20 day average before the targets, sell the rest: that exit beat fixed holding in the backtest.",
+          "cancel": "Plan is wrong if price closes below 0.0314177. Sell there, no exceptions."
+        }
       }
     ],
     "new_listings": [
@@ -599,60 +639,60 @@
     ],
     "trending": [
       {
-        "symbol": "NATIX",
-        "name": "NATIX Network",
-        "rank": 889,
-        "ch24": -16.4,
-        "on_binance": false,
-        "note": "Many people are searching for it on CoinGecko right now. That is attention, not quality, and attention often peaks near a top. It is a small coin (rank 889), so moves both ways are violent. Not in this screener's Binance list, so none of the checks here apply."
-      },
-      {
         "symbol": "VVV",
         "name": "Venice Token",
-        "rank": 50,
-        "ch24": 11.3,
+        "rank": 51,
+        "ch24": 8.2,
         "on_binance": false,
         "note": "Many people are searching for it on CoinGecko right now. That is attention, not quality, and attention often peaks near a top. Not in this screener's Binance list, so none of the checks here apply."
+      },
+      {
+        "symbol": "STRK",
+        "name": "Starknet",
+        "rank": 101,
+        "ch24": 15.6,
+        "on_binance": true,
+        "note": "Many people are searching for it on CoinGecko right now. That is attention, not quality, and attention often peaks near a top."
+      },
+      {
+        "symbol": "BTW",
+        "name": "Bitway",
+        "rank": 56,
+        "ch24": -48.4,
+        "on_binance": false,
+        "note": "Many people are searching for it on CoinGecko right now. That is attention, not quality, and attention often peaks near a top. Not in this screener's Binance list, so none of the checks here apply."
+      },
+      {
+        "symbol": "BTC",
+        "name": "Bitcoin",
+        "rank": 1,
+        "ch24": -0.2,
+        "on_binance": true,
+        "note": "Many people are searching for it on CoinGecko right now. That is attention, not quality, and attention often peaks near a top."
       },
       {
         "symbol": "ONDO",
         "name": "Ondo",
         "rank": 68,
-        "ch24": -9.2,
+        "ch24": -9.1,
         "on_binance": true,
         "note": "Many people are searching for it on CoinGecko right now. That is attention, not quality, and attention often peaks near a top."
       },
       {
         "symbol": "PONS",
         "name": "Pons",
-        "rank": 217,
-        "ch24": 6.8,
+        "rank": 219,
+        "ch24": 5.9,
         "on_binance": false,
         "note": "Many people are searching for it on CoinGecko right now. That is attention, not quality, and attention often peaks near a top. Not in this screener's Binance list, so none of the checks here apply."
       },
       {
-        "symbol": "ANTS",
-        "name": "AntSeed",
-        "rank": 885,
-        "ch24": -12.9,
-        "on_binance": false,
-        "note": "Many people are searching for it on CoinGecko right now. That is attention, not quality, and attention often peaks near a top. It is a small coin (rank 885), so moves both ways are violent. Not in this screener's Binance list, so none of the checks here apply."
-      },
-      {
-        "symbol": "BTW",
-        "name": "Bitway",
-        "rank": 63,
-        "ch24": -58.9,
-        "on_binance": false,
-        "note": "Many people are searching for it on CoinGecko right now. That is attention, not quality, and attention often peaks near a top. Not in this screener's Binance list, so none of the checks here apply."
-      },
-      {
-        "symbol": "SKYAI",
-        "name": "SkyAI",
-        "rank": 224,
-        "ch24": 44.7,
-        "on_binance": false,
-        "note": "Many people are searching for it on CoinGecko right now. That is attention, not quality, and attention often peaks near a top. Not in this screener's Binance list, so none of the checks here apply."
+        "symbol": "DOGE",
+        "name": "Dogecoin",
+        "rank": 13,
+        "ch24": 0.3,
+        "on_binance": true,
+        "note": "Many people are searching for it on CoinGecko right now. That is attention, not quality, and attention often peaks near a top."
       }
     ],
     "bottoms": [
@@ -894,17 +934,17 @@
     ],
     "regime": {
       "mood": "Downtrend",
-      "breadth_pct": 23,
+      "breadth_pct": 25,
       "btc_above_50d": false,
       "btc_above_200d": false,
-      "summary": "The market is weak. BTC is below its 50 day average and below its 200 day average, and 23% of coins are above their 50 day average. Most breakouts fail even in good markets, so in a weak market protecting cash matters more than finding a winner. There is no signal today, so by the rules there is nothing to buy. Use the lists below to learn the market and build your own watchlist, not as buy tips. Should you invest at all? Only money you can afford to lose completely, and only after a few weeks of paper trading these signals."
+      "summary": "The market is weak. BTC is below its 50 day average and below its 200 day average, and 25% of coins are above their 50 day average. Most breakouts fail even in good markets, so in a weak market protecting cash matters more than finding a winner. There is no signal today, so by the rules there is nothing to buy. Use the lists below to learn the market and build your own watchlist, not as buy tips. Should you invest at all? Only money you can afford to lose completely, and only after a few weeks of paper trading these signals."
     },
     "global": {
-      "total_usd": 1730732221138.6135,
+      "total_usd": 1729903328410.9995,
       "btc_dom": 54.3,
       "eth_dom": 10.9,
-      "total3_usd": 601678946345.675,
-      "chg24h": -5.3
+      "total3_usd": 602365073592.5941,
+      "chg24h": -4.7
     },
     "fng": {
       "value": 13,
@@ -1228,9 +1268,18 @@
     "near_support_note": "Not a buy signal. In our backtests, buying bounces at support did no better than random entries, so this list is for watching only. A daily close below the support means it broke.",
     "sectors": [
       {
+        "id": "timefi",
+        "name": "TimeFi",
+        "chg24h": 9.6,
+        "mcap_busd": 1.1,
+        "top": [
+          "Pieverse"
+        ]
+      },
+      {
         "id": "ai-applications",
         "name": "AI Applications",
-        "chg24h": 6.8,
+        "chg24h": 6.5,
         "mcap_busd": 3.3,
         "top": [
           "Venice Token",
@@ -1239,34 +1288,25 @@
         ]
       },
       {
-        "id": "timefi",
-        "name": "TimeFi",
-        "chg24h": 6.6,
-        "mcap_busd": 1.1,
-        "top": [
-          "Pieverse"
-        ]
-      },
-      {
-        "id": "ai-agents",
-        "name": "AI Agents",
-        "chg24h": 4.6,
-        "mcap_busd": 2.8,
-        "top": [
-          "Venice Token",
-          "Virtual Protocol",
-          "Fetch Ai"
-        ]
-      },
-      {
         "id": "rollup",
         "name": "Rollup",
-        "chg24h": 3.7,
+        "chg24h": 4.9,
         "mcap_busd": 1.7,
         "top": [
           "Arbitrum",
           "Starknet",
           "Optimism"
+        ]
+      },
+      {
+        "id": "ai-agents",
+        "name": "AI Agents",
+        "chg24h": 3.5,
+        "mcap_busd": 2.8,
+        "top": [
+          "Venice Token",
+          "Virtual Protocol",
+          "Fetch Ai"
         ]
       },
       {
@@ -1283,7 +1323,7 @@
       {
         "id": "sidechain",
         "name": "SideChain",
-        "chg24h": 1.5,
+        "chg24h": 2.0,
         "mcap_busd": 1.1,
         "top": [
           "Starknet",
@@ -1292,34 +1332,29 @@
         ]
       },
       {
+        "id": "bitcoin-fork",
+        "name": "Bitcoin Fork",
+        "chg24h": 1.5,
+        "mcap_busd": 4.1,
+        "top": [
+          "Bitcoin Cash",
+          "Bitcoin Cash Sv",
+          "Ecash"
+        ]
+      },
+      {
         "id": "real-world-assets-rwa",
         "name": "Real World Assets (RWA)",
-        "chg24h": 0.9,
-        "mcap_busd": 71.8,
+        "chg24h": 1.3,
+        "mcap_busd": 71.9,
         "top": [
           "Figure Heloc",
           "Chainlink",
           "Stellar"
         ]
-      },
-      {
-        "id": "privacy-coins",
-        "name": "Privacy Coins",
-        "chg24h": 0.6,
-        "mcap_busd": 19.0,
-        "top": [
-          "Zcash",
-          "Monero",
-          "Decred"
-        ]
       }
     ],
     "global_history": [
-      {
-        "t": 1797202869,
-        "btc_dom": 55.2,
-        "total3": 599610524682.607
-      },
       {
         "t": 1797206487,
         "btc_dom": 55.1,
@@ -2214,6 +2249,11 @@
         "t": 1797787138,
         "btc_dom": 54.3,
         "total3": 601678946345.675
+      },
+      {
+        "t": 1797789676,
+        "btc_dom": 54.3,
+        "total3": 602365073592.5941
       }
     ],
     "rotation": {
@@ -2221,39 +2261,22 @@
       "text": "Most altcoins beat BTC this week and are rising, while BTC dominance is flat or falling.",
       "btc_7d": -1.2,
       "alt_median_7d": 8.2,
-      "btc_dom_7d_change": -0.9,
+      "btc_dom_7d_change": -0.8,
       "how": "Compares the median 7 day move of all scanned altcoins with BTC, plus the 7 day change in BTC dominance once a week of history is stored."
     },
     "sector_coins": [
       {
-        "symbol": "VIRTUAL",
-        "name": "Virtuals Protocol",
-        "sector": "AI Agents",
-        "mcap_musd": 202,
-        "rank": 146,
-        "price": 0.306898,
-        "binance_days": null,
-        "binance_days_min": null,
-        "facts": [
-          "In AI Agents, a sector up 4.6% today.",
-          "-18% over 30 days, +17% over 7 days."
-        ],
-        "risks": [
-          "No standout risk in this data, which is not the same as safe."
-        ]
-      },
-      {
-        "symbol": "FET",
-        "name": "Artificial Superintelligence Alliance",
-        "sector": "AI Agents",
-        "mcap_musd": 195,
-        "rank": 149,
-        "price": 0.084325,
+        "symbol": "ARB",
+        "name": "Arbitrum",
+        "sector": "Rollup",
+        "mcap_musd": 808,
+        "rank": 73,
+        "price": 0.112105,
         "binance_days": null,
         "binance_days_min": 220,
         "facts": [
-          "In AI Agents, a sector up 4.6% today.",
-          "-27% over 30 days, -2% over 7 days.",
+          "In Rollup, a sector up 4.9% today.",
+          "-2% over 30 days, +14% over 7 days.",
           "Daily trend: downtrend."
         ],
         "risks": [
@@ -2261,34 +2284,52 @@
         ]
       },
       {
-        "symbol": "KITE",
-        "name": "Kite",
-        "sector": "AI Agents",
-        "mcap_musd": 149,
-        "rank": 175,
-        "price": 0.062459,
+        "symbol": "STRK",
+        "name": "Starknet",
+        "sector": "Rollup",
+        "mcap_musd": 431,
+        "rank": 101,
+        "price": 0.053431,
         "binance_days": null,
-        "binance_days_min": null,
+        "binance_days_min": 220,
         "facts": [
-          "In AI Agents, a sector up 4.6% today.",
-          "-53% over 30 days, -13% over 7 days."
+          "In Rollup, a sector up 4.9% today.",
+          "+76% over 30 days, +41% over 7 days.",
+          "Daily trend: uptrend."
         ],
         "risks": [
-          "Only 24% of supply circulating, so unlocks can add selling."
+          "No standout risk in this data, which is not the same as safe."
         ]
       },
       {
-        "symbol": "AWE",
-        "name": "AWE Network",
-        "sector": "AI Agents",
-        "mcap_musd": 80,
-        "rank": 271,
-        "price": 0.04130548,
+        "symbol": "OP",
+        "name": "Optimism",
+        "sector": "Rollup",
+        "mcap_musd": 139,
+        "rank": 180,
+        "price": 0.060825,
         "binance_days": null,
         "binance_days_min": null,
         "facts": [
-          "In AI Agents, a sector up 4.6% today.",
-          "-24% over 30 days, +2% over 7 days."
+          "In Rollup, a sector up 4.9% today.",
+          "-13% over 30 days, -1% over 7 days."
+        ],
+        "risks": [
+          "Only 53% of supply circulating, so unlocks can add selling."
+        ]
+      },
+      {
+        "symbol": "CKB",
+        "name": "Nervos Network",
+        "sector": "Rollup",
+        "mcap_musd": 73,
+        "rank": 292,
+        "price": 0.00144815,
+        "binance_days": null,
+        "binance_days_min": null,
+        "facts": [
+          "In Rollup, a sector up 4.9% today.",
+          "+80% over 30 days, +16% over 7 days."
         ],
         "risks": [
           "Small cap: thin order books and large swings."
@@ -2307,6 +2348,7 @@
     "BCH",
     "BNB",
     "BTC",
+    "DODO",
     "DOGE",
     "EDEN",
     "EGLD",
@@ -2348,7 +2390,7 @@
   ],
   "universe": {
     "top100_on_binance": 39,
-    "total": 48,
+    "total": 49,
     "rule": "Top 100 coins by market cap with at least $2M daily volume on Binance, plus any pair over $5M"
   },
   "last_brief_date": "2026-12-20"
