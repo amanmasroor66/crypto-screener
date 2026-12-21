@@ -1,14 +1,14 @@
 {
-  "generated_utc": "2026-12-21 05:58",
+  "generated_utc": "2026-12-21 06:01",
   "scanned": 47,
   "market": {
     "BTC": {
-      "price": 45751.4,
-      "chg24h": -1.486
+      "price": 45773.15,
+      "chg24h": -1.579
     },
     "ETH": {
       "price": 1513.96,
-      "chg24h": -2.099
+      "chg24h": -2.154
     }
   },
   "signals": [],
@@ -1351,11 +1351,6 @@
     ],
     "global_history": [
       {
-        "t": 1797253274,
-        "btc_dom": 54.9,
-        "total3": 598254824456.068
-      },
-      {
         "t": 1797256874,
         "btc_dom": 54.0,
         "total3": 627474155545.8866
@@ -2249,6 +2244,11 @@
         "t": 1797832735,
         "btc_dom": 54.0,
         "total3": 599405007062.9066
+      },
+      {
+        "t": 1797832881,
+        "btc_dom": 54.0,
+        "total3": 599405007062.9066
       }
     ],
     "rotation": {
@@ -2256,7 +2256,7 @@
       "text": "Most altcoins beat BTC this week and are rising, while BTC dominance is flat or falling.",
       "btc_7d": -2.4,
       "alt_median_7d": 4.9,
-      "btc_dom_7d_change": -0.9,
+      "btc_dom_7d_change": 0.0,
       "how": "Compares the median 7 day move of all scanned altcoins with BTC, plus the 7 day change in BTC dominance once a week of history is stored."
     },
     "sector_coins": [
@@ -2264,14 +2264,14 @@
         "symbol": "HYPE",
         "name": "Hyperliquid",
         "sector": "Derivatives",
-        "mcap_musd": 15804,
+        "mcap_musd": 15803,
         "rank": 10,
         "price": 67.17,
         "binance_days": 88,
         "binance_days_min": null,
         "facts": [
           "In Derivatives, a sector up 1.5% today.",
-          "+18% over 30 days, +11% over 7 days.",
+          "+19% over 30 days, +10% over 7 days.",
           "Daily trend: downtrend."
         ],
         "risks": [
@@ -2285,12 +2285,12 @@
         "sector": "Derivatives",
         "mcap_musd": 622,
         "rank": 83,
-        "price": 2.49,
+        "price": 2.48,
         "binance_days": null,
         "binance_days_min": null,
         "facts": [
           "In Derivatives, a sector up 1.5% today.",
-          "+12% over 30 days, +16% over 7 days."
+          "+13% over 30 days, +18% over 7 days."
         ],
         "risks": [
           "Only 25% of supply circulating, so unlocks can add selling."
@@ -2302,7 +2302,7 @@
         "sector": "Derivatives",
         "mcap_musd": 159,
         "rank": 164,
-        "price": 0.912745,
+        "price": 0.910751,
         "binance_days": null,
         "binance_days_min": null,
         "facts": [
@@ -2319,12 +2319,12 @@
         "sector": "Derivatives",
         "mcap_musd": 79,
         "rank": 273,
-        "price": 0.04057678,
+        "price": 0.04059301,
         "binance_days": null,
         "binance_days_min": null,
         "facts": [
           "In Derivatives, a sector up 1.5% today.",
-          "-23% over 30 days, +1% over 7 days."
+          "-23% over 30 days, +0% over 7 days."
         ],
         "risks": [
           "Small cap: thin order books and large swings."
