@@ -1,14 +1,14 @@
 {
-  "generated_utc": "2026-12-21 17:01",
-  "scanned": 51,
+  "generated_utc": "2026-12-21 18:01",
+  "scanned": 50,
   "market": {
     "BTC": {
-      "price": 45262.49,
-      "chg24h": -3.293
+      "price": 44869.68,
+      "chg24h": -3.973
     },
     "ETH": {
-      "price": 1486.53,
-      "chg24h": -3.829
+      "price": 1479.85,
+      "chg24h": -4.415
     }
   },
   "signals": [],
@@ -582,45 +582,6 @@
           "profit_plan": "Sell about a third at each target. After target 1, move your stop to your entry price so the rest cannot turn into a loss. If price closes a day below the 20 day average before the targets, sell the rest: that exit beat fixed holding in the backtest.",
           "cancel": "Plan is wrong if price closes below 0.0802354. Sell there, no exceptions."
         }
-      },
-      {
-        "symbol": "DODO",
-        "trend": "Uptrend",
-        "price": 0.04308,
-        "ch7": 24.6,
-        "ch30": 26.8,
-        "from_high_pct": -11.7,
-        "note": "DODO is +27% over 30 days and +25% this week, above its 50 day average. It sits 12% under its recent high. Strength can continue, but buying after a run means a deeper fall if it turns.",
-        "plan": {
-          "atr_pct": 7.6,
-          "resistance": [
-            0.04588
-          ],
-          "support": [
-            0.03755,
-            0.03375,
-            0.03242
-          ],
-          "trigger": 0.04588,
-          "ma20": 0.037630000000000004,
-          "ma50": 0.0338382,
-          "ma200": 0.02278415,
-          "status": "Wait for a dip",
-          "entry_lo": 0.034353571428571435,
-          "entry_hi": 0.037630000000000004,
-          "stop": 0.031077142857142866,
-          "why": "Uptrend, but price is stretched above its 20 day average. Buying the dip to the zone gives a closer stop than buying now.",
-          "tested": "Tested on the last 2.7 years of these coins: dip buys like this won 60% of the time but broke even on average, because the losses were bigger than the wins. Treat the zone as a better price, not an edge. Breakout signals tested better.",
-          "targets": [
-            0.04336375,
-            0.04588,
-            0.04827839285714285
-          ],
-          "risk_pct": 13.7,
-          "size_for_1pct_loss": 7.3,
-          "profit_plan": "Sell about a third at each target. After target 1, move your stop to your entry price so the rest cannot turn into a loss. If price closes a day below the 20 day average before the targets, sell the rest: that exit beat fixed holding in the backtest.",
-          "cancel": "Plan is wrong if price closes below 0.0310771. Sell there, no exceptions."
-        }
       }
     ],
     "new_listings": [
@@ -638,8 +599,16 @@
       {
         "symbol": "ONDO",
         "name": "Ondo",
-        "rank": 74,
-        "ch24": -24.3,
+        "rank": 73,
+        "ch24": -22.8,
+        "on_binance": true,
+        "note": "Many people are searching for it on CoinGecko right now. That is attention, not quality, and attention often peaks near a top."
+      },
+      {
+        "symbol": "BTC",
+        "name": "Bitcoin",
+        "rank": 1,
+        "ch24": -3.8,
         "on_binance": true,
         "note": "Many people are searching for it on CoinGecko right now. That is attention, not quality, and attention often peaks near a top."
       },
@@ -647,15 +616,15 @@
         "symbol": "HOME",
         "name": "HOME",
         "rank": 474,
-        "ch24": 151.2,
+        "ch24": 151.1,
         "on_binance": true,
         "note": "Many people are searching for it on CoinGecko right now. That is attention, not quality, and attention often peaks near a top. It is a small coin (rank 474), so moves both ways are violent."
       },
       {
-        "symbol": "BTC",
-        "name": "Bitcoin",
-        "rank": 1,
-        "ch24": -3.3,
+        "symbol": "SUI",
+        "name": "Sui",
+        "rank": 35,
+        "ch24": -6.1,
         "on_binance": true,
         "note": "Many people are searching for it on CoinGecko right now. That is attention, not quality, and attention often peaks near a top."
       },
@@ -663,33 +632,25 @@
         "symbol": "VVV",
         "name": "Venice Token",
         "rank": 52,
-        "ch24": -8.4,
+        "ch24": -4.2,
         "on_binance": false,
         "note": "Many people are searching for it on CoinGecko right now. That is attention, not quality, and attention often peaks near a top. Not in this screener's Binance list, so none of the checks here apply."
-      },
-      {
-        "symbol": "SUI",
-        "name": "Sui",
-        "rank": 35,
-        "ch24": -4.9,
-        "on_binance": true,
-        "note": "Many people are searching for it on CoinGecko right now. That is attention, not quality, and attention often peaks near a top."
-      },
-      {
-        "symbol": "STRK",
-        "name": "Starknet",
-        "rank": 101,
-        "ch24": -4.8,
-        "on_binance": true,
-        "note": "Many people are searching for it on CoinGecko right now. That is attention, not quality, and attention often peaks near a top."
       },
       {
         "symbol": "HYPE",
         "name": "Hyperliquid",
         "rank": 10,
-        "ch24": 0.3,
+        "ch24": -1.6,
         "on_binance": true,
         "note": "Many people are searching for it on CoinGecko right now. That is attention, not quality, and attention often peaks near a top."
+      },
+      {
+        "symbol": "PONS",
+        "name": "Pons",
+        "rank": 232,
+        "ch24": -11.8,
+        "on_binance": false,
+        "note": "Many people are searching for it on CoinGecko right now. That is attention, not quality, and attention often peaks near a top. Not in this screener's Binance list, so none of the checks here apply."
       }
     ],
     "bottoms": [
@@ -891,6 +852,11 @@
     "news": [
       {
         "source": "Cointelegraph",
+        "title": "Bitcoin falls toward $45K as Iran vows to break US naval blockade",
+        "link": "https://cointelegraph.com/news/bitcoin-falls-toward-45k-as-iran-vows-to-break-us-naval-blockade?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound"
+      },
+      {
+        "source": "Cointelegraph",
         "title": "TAC bridge suffers 3rd security breach of 2026 as token plunges 88%",
         "link": "https://cointelegraph.com/news/tac-bridge-suffers-3rd-security-breach-2026-token-plunges?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound"
       },
@@ -913,26 +879,21 @@
         "source": "Cointelegraph",
         "title": "Hong Kong tells crypto brokers to halt withdrawals unless they meet safeguards",
         "link": "https://cointelegraph.com/news/hong-kong-crypto-brokers-halt-withdrawals-safeguards?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound"
-      },
-      {
-        "source": "Cointelegraph",
-        "title": "Coinbase, Kakao Pay partner on Korean won stablecoin business",
-        "link": "https://cointelegraph.com/news/coinbase-kakao-pay-korean-won-stablecoin?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound"
       }
     ],
     "regime": {
       "mood": "Downtrend",
-      "breadth_pct": 16,
+      "breadth_pct": 15,
       "btc_above_50d": false,
       "btc_above_200d": false,
-      "summary": "The market is weak. BTC is below its 50 day average and below its 200 day average, and 16% of coins are above their 50 day average. Most breakouts fail even in good markets, so in a weak market protecting cash matters more than finding a winner. There is no signal today, so by the rules there is nothing to buy. Use the lists below to learn the market and build your own watchlist, not as buy tips. Should you invest at all? Only money you can afford to lose completely, and only after a few weeks of paper trading these signals."
+      "summary": "The market is weak. BTC is below its 50 day average and below its 200 day average, and 15% of coins are above their 50 day average. Most breakouts fail even in good markets, so in a weak market protecting cash matters more than finding a winner. There is no signal today, so by the rules there is nothing to buy. Use the lists below to learn the market and build your own watchlist, not as buy tips. Should you invest at all? Only money you can afford to lose completely, and only after a few weeks of paper trading these signals."
     },
     "global": {
-      "total_usd": 1706829661346.8447,
-      "btc_dom": 53.1,
+      "total_usd": 1703868300782.499,
+      "btc_dom": 53.0,
       "eth_dom": 10.6,
-      "total3_usd": 620086854957.0533,
-      "chg24h": -3.4
+      "total3_usd": 620150751850.8314,
+      "chg24h": -4.3
     },
     "fng": {
       "value": 14,
@@ -1264,6 +1225,17 @@
     "near_support_note": "Not a buy signal. In our backtests, buying bounces at support did no better than random entries, so this list is for watching only. A daily close below the support means it broke.",
     "sectors": [
       {
+        "id": "wallets",
+        "name": "Wallets",
+        "chg24h": -0.0,
+        "mcap_busd": 1.9,
+        "top": [
+          "Kaspa",
+          "Beldex",
+          "Backpack"
+        ]
+      },
+      {
         "id": "synthetic-dollar",
         "name": "Synthetic Dollar",
         "chg24h": -0.1,
@@ -1277,7 +1249,7 @@
       {
         "id": "yield-bearing-tokens",
         "name": "Yield-Bearing Tokens",
-        "chg24h": -0.2,
+        "chg24h": -0.1,
         "mcap_busd": 2.8,
         "top": [
           "Ondo Us Dollar Yield",
@@ -1286,36 +1258,36 @@
         ]
       },
       {
-        "id": "decentralized-derivatives",
-        "name": "Derivatives",
-        "chg24h": -0.4,
-        "mcap_busd": 17.2,
-        "top": [
-          "Hyperliquid",
-          "Lighter",
-          "Derive"
-        ]
-      },
-      {
-        "id": "gambling",
-        "name": "Gambling (GambleFi)",
-        "chg24h": -0.6,
-        "mcap_busd": 1.8,
-        "top": [
-          "Rain",
-          "Shuffle 2",
-          "Predict Fun"
-        ]
-      },
-      {
         "id": "base-native",
         "name": "Base Native",
-        "chg24h": -0.7,
+        "chg24h": -0.8,
         "mcap_busd": 100.4,
         "top": [
           "Usd Coin",
           "Usds",
           "Chainlink"
+        ]
+      },
+      {
+        "id": "gambling",
+        "name": "Gambling (GambleFi)",
+        "chg24h": -0.8,
+        "mcap_busd": 1.8,
+        "top": [
+          "Rain",
+          "Shuffle 2",
+          "Rollbit Coin"
+        ]
+      },
+      {
+        "id": "gaming",
+        "name": "Gaming (GameFi)",
+        "chg24h": -0.9,
+        "mcap_busd": 2.4,
+        "top": [
+          "Beam 2",
+          "Floki",
+          "Geodnet"
         ]
       },
       {
@@ -1330,20 +1302,9 @@
         ]
       },
       {
-        "id": "payment-solutions",
-        "name": "Payment Solutions",
-        "chg24h": -1.0,
-        "mcap_busd": 1.2,
-        "top": [
-          "Dash",
-          "Stable 2",
-          "Zebec Network"
-        ]
-      },
-      {
         "id": "trump-affiliated-tokens",
         "name": "Trump-Affiliated",
-        "chg24h": -1.1,
+        "chg24h": -1.2,
         "mcap_busd": 2.5,
         "top": [
           "Usd1 Wlfi",
@@ -1353,11 +1314,6 @@
       }
     ],
     "global_history": [
-      {
-        "t": 1797292890,
-        "btc_dom": 54.0,
-        "total3": 616785267381.3282
-      },
       {
         "t": 1797296484,
         "btc_dom": 53.9,
@@ -2252,82 +2208,68 @@
         "t": 1797872484,
         "btc_dom": 53.1,
         "total3": 620086854957.0533
+      },
+      {
+        "t": 1797876073,
+        "btc_dom": 53.0,
+        "total3": 620150751850.8314
       }
     ],
     "rotation": {
       "state": "ALT ROTATION ACTIVE",
       "text": "Most altcoins beat BTC this week and are rising, while BTC dominance is flat or falling.",
       "btc_7d": -2.4,
-      "alt_median_7d": 3.5,
+      "alt_median_7d": 2.1,
       "btc_dom_7d_change": -0.9,
       "how": "Compares the median 7 day move of all scanned altcoins with BTC, plus the 7 day change in BTC dominance once a week of history is stored."
     },
     "sector_coins": [
       {
-        "symbol": "HYPE",
-        "name": "Hyperliquid",
-        "sector": "Derivatives",
-        "mcap_musd": 15582,
-        "rank": 10,
-        "price": 66.23,
-        "binance_days": 88,
-        "binance_days_min": null,
-        "facts": [
-          "In Derivatives, a sector down 0.4% today.",
-          "+9% over 30 days, +6% over 7 days.",
-          "Daily trend: downtrend."
-        ],
-        "risks": [
-          "Only 24% of supply circulating, so unlocks can add selling.",
-          "Below its 50 day average: the trend is still down."
-        ]
-      },
-      {
-        "symbol": "LIT",
-        "name": "Lighter",
-        "sector": "Derivatives",
-        "mcap_musd": 606,
-        "rank": 84,
-        "price": 2.42,
+        "symbol": "TWT",
+        "name": "Trust Wallet",
+        "sector": "Wallets",
+        "mcap_musd": 100,
+        "rank": 222,
+        "price": 0.240852,
         "binance_days": null,
         "binance_days_min": null,
         "facts": [
-          "In Derivatives, a sector down 0.4% today.",
-          "+2% over 30 days, +15% over 7 days."
+          "In Wallets, a sector up 0.0% today.",
+          "-25% over 30 days, +2% over 7 days."
         ],
         "risks": [
-          "Only 25% of supply circulating, so unlocks can add selling."
+          "Only 42% of supply circulating, so unlocks can add selling."
         ]
       },
       {
-        "symbol": "PENDLE",
-        "name": "Pendle",
-        "sector": "Derivatives",
-        "mcap_musd": 155,
-        "rank": 166,
-        "price": 0.887699,
+        "symbol": "SFP",
+        "name": "SafePal",
+        "sector": "Wallets",
+        "mcap_musd": 75,
+        "rank": 282,
+        "price": 0.149904,
         "binance_days": null,
         "binance_days_min": null,
         "facts": [
-          "In Derivatives, a sector down 0.4% today.",
-          "-31% over 30 days, -8% over 7 days."
+          "In Wallets, a sector up 0.0% today.",
+          "-8% over 30 days, +7% over 7 days."
         ],
         "risks": [
-          "No standout risk in this data, which is not the same as safe."
+          "Small cap: thin order books and large swings."
         ]
       },
       {
-        "symbol": "AWE",
-        "name": "AWE Network",
-        "sector": "Derivatives",
-        "mcap_musd": 79,
-        "rank": 267,
-        "price": 0.04092047,
+        "symbol": "PUNDIX",
+        "name": "Pundi X",
+        "sector": "Wallets",
+        "mcap_musd": 16,
+        "rank": 797,
+        "price": 0.061807,
         "binance_days": null,
         "binance_days_min": null,
         "facts": [
-          "In Derivatives, a sector down 0.4% today.",
-          "-26% over 30 days, +1% over 7 days."
+          "In Wallets, a sector up 0.0% today.",
+          "-14% over 30 days, -4% over 7 days."
         ],
         "risks": [
           "Small cap: thin order books and large swings."
@@ -2345,13 +2287,11 @@
     "BCH",
     "BNB",
     "BTC",
-    "DODO",
     "DOGE",
     "EDEN",
     "ENA",
     "ETH",
     "FET",
-    "FIL",
     "GRAM",
     "HBAR",
     "HOME",
@@ -2369,6 +2309,7 @@
     "PEPE",
     "PHA",
     "PNUT",
+    "POL",
     "PUMP",
     "QNT",
     "RESOLV",
@@ -2389,7 +2330,7 @@
   ],
   "universe": {
     "top100_on_binance": 38,
-    "total": 50,
+    "total": 49,
     "rule": "Top 100 coins by market cap with at least $2M daily volume on Binance, plus any pair over $5M"
   },
   "last_brief_date": "2026-12-21"
