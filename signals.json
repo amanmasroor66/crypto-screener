@@ -1,14 +1,14 @@
 {
-  "generated_utc": "2026-12-21 02:01",
-  "scanned": 48,
+  "generated_utc": "2026-12-21 03:01",
+  "scanned": 47,
   "market": {
     "BTC": {
-      "price": 46097.05,
-      "chg24h": -1.84
+      "price": 45619.5,
+      "chg24h": -2.139
     },
     "ETH": {
-      "price": 1519.39,
-      "chg24h": -2.713
+      "price": 1497.05,
+      "chg24h": -3.318
     }
   },
   "signals": [],
@@ -639,7 +639,7 @@
         "symbol": "BTC",
         "name": "Bitcoin",
         "rank": 1,
-        "ch24": -2.0,
+        "ch24": -1.9,
         "on_binance": true,
         "note": "Many people are searching for it on CoinGecko right now. That is attention, not quality, and attention often peaks near a top."
       },
@@ -647,7 +647,23 @@
         "symbol": "ONDO",
         "name": "Ondo",
         "rank": 69,
-        "ch24": -17.6,
+        "ch24": -14.1,
+        "on_binance": true,
+        "note": "Many people are searching for it on CoinGecko right now. That is attention, not quality, and attention often peaks near a top."
+      },
+      {
+        "symbol": "XRP",
+        "name": "XRP",
+        "rank": 6,
+        "ch24": -1.9,
+        "on_binance": true,
+        "note": "Many people are searching for it on CoinGecko right now. That is attention, not quality, and attention often peaks near a top."
+      },
+      {
+        "symbol": "STRK",
+        "name": "Starknet",
+        "rank": 101,
+        "ch24": 21.0,
         "on_binance": true,
         "note": "Many people are searching for it on CoinGecko right now. That is attention, not quality, and attention often peaks near a top."
       },
@@ -655,39 +671,23 @@
         "symbol": "NEAR",
         "name": "NEAR Protocol",
         "rank": 26,
-        "ch24": -5.4,
-        "on_binance": true,
-        "note": "Many people are searching for it on CoinGecko right now. That is attention, not quality, and attention often peaks near a top."
-      },
-      {
-        "symbol": "ZEC",
-        "name": "Zcash",
-        "rank": 11,
-        "ch24": -1.4,
-        "on_binance": true,
-        "note": "Many people are searching for it on CoinGecko right now. That is attention, not quality, and attention often peaks near a top."
-      },
-      {
-        "symbol": "ENA",
-        "name": "Ethena",
-        "rank": 46,
-        "ch24": -5.9,
+        "ch24": -3.3,
         "on_binance": true,
         "note": "Many people are searching for it on CoinGecko right now. That is attention, not quality, and attention often peaks near a top."
       },
       {
         "symbol": "PONS",
         "name": "Pons",
-        "rank": 224,
-        "ch24": -4.5,
+        "rank": 229,
+        "ch24": -4.1,
         "on_binance": false,
         "note": "Many people are searching for it on CoinGecko right now. That is attention, not quality, and attention often peaks near a top. Not in this screener's Binance list, so none of the checks here apply."
       },
       {
-        "symbol": "FET",
-        "name": "Artificial Superintelligence Alliance",
-        "rank": 151,
-        "ch24": -10.6,
+        "symbol": "WLD",
+        "name": "Worldcoin",
+        "rank": 68,
+        "ch24": -7.1,
         "on_binance": true,
         "note": "Many people are searching for it on CoinGecko right now. That is attention, not quality, and attention often peaks near a top."
       }
@@ -849,41 +849,40 @@
         }
       },
       {
-        "drawdown_pct": 53,
+        "drawdown_pct": 56,
         "base_range_pct": 52,
         "divergence": false,
         "rsi_lows": null,
         "div_days_ago": null,
-        "vol_pickup": 2.3,
+        "vol_pickup": 2.4,
         "above20": true,
-        "base_low": 0.003402,
-        "base_high": 0.005171,
-        "score": 3.34,
-        "symbol": "VET",
-        "price": 0.004643,
-        "note": "VET is 53% below its 6 month high and has moved in a 52% range for 30 days. No bullish divergence yet. Volume is picking up (2.3x its recent average). A bottom is only confirmed once price breaks above the base (0.005171) on a daily close. Below the base low (0.003402) the idea is wrong.",
+        "base_low": 0.0233,
+        "base_high": 0.0355,
+        "score": 3.52,
+        "symbol": "LUNA",
+        "price": 0.02858,
+        "note": "LUNA is 56% below its 6 month high and has moved in a 52% range for 30 days. No bullish divergence yet. Volume is picking up (2.4x its recent average). A bottom is only confirmed once price breaks above the base (0.0355) on a daily close. Below the base low (0.0233) the idea is wrong.",
         "label": "Still swinging, no base yet",
         "plan": {
-          "atr_pct": 6.1,
+          "atr_pct": 6.7,
           "resistance": [
-            0.004839,
-            0.005014,
-            0.005995
+            0.0364,
+            0.0406,
+            0.0435
           ],
           "support": [
-            0.004517,
-            0.004408,
-            0.004286
+            0.0251,
+            0.0233
           ],
-          "trigger": 0.00537,
-          "ma20": 0.00408565,
-          "ma50": 0.00464818,
-          "ma200": 0.0056964550000000004,
+          "trigger": 0.0377,
+          "ma20": 0.027274,
+          "ma50": 0.0313336,
+          "ma200": 0.0429739,
           "status": "No buy",
           "entry_lo": null,
           "entry_hi": null,
           "stop": null,
-          "why": "Downtrend. No buy zone until price closes back above the 50 day average (0.00464818) or breaks the 42 day high (0.00537)."
+          "why": "Downtrend. No buy zone until price closes back above the 50 day average (0.0313336) or breaks the 42 day high (0.0377)."
         }
       }
     ],
@@ -922,17 +921,17 @@
     ],
     "regime": {
       "mood": "Downtrend",
-      "breadth_pct": 19,
+      "breadth_pct": 17,
       "btc_above_50d": false,
       "btc_above_200d": false,
-      "summary": "The market is weak. BTC is below its 50 day average and below its 200 day average, and 19% of coins are above their 50 day average. Most breakouts fail even in good markets, so in a weak market protecting cash matters more than finding a winner. There is no signal today, so by the rules there is nothing to buy. Use the lists below to learn the market and build your own watchlist, not as buy tips. Should you invest at all? Only money you can afford to lose completely, and only after a few weeks of paper trading these signals."
+      "summary": "The market is weak. BTC is below its 50 day average and below its 200 day average, and 17% of coins are above their 50 day average. Most breakouts fail even in good markets, so in a weak market protecting cash matters more than finding a winner. There is no signal today, so by the rules there is nothing to buy. Use the lists below to learn the market and build your own watchlist, not as buy tips. Should you invest at all? Only money you can afford to lose completely, and only after a few weeks of paper trading these signals."
     },
     "global": {
-      "total_usd": 1708754573252.8613,
+      "total_usd": 1699084006683.2104,
       "btc_dom": 54.1,
       "eth_dom": 10.8,
-      "total3_usd": 598336530861.5007,
-      "chg24h": -6.3
+      "total3_usd": 596813520441.0715,
+      "chg24h": -6.7
     },
     "fng": {
       "value": 14,
@@ -1266,27 +1265,27 @@
       {
         "id": "timefi",
         "name": "TimeFi",
-        "chg24h": 4.7,
+        "chg24h": 4.6,
         "mcap_busd": 1.0,
         "top": [
           "Pieverse"
         ]
       },
       {
-        "id": "rollup",
-        "name": "Rollup",
-        "chg24h": 2.9,
-        "mcap_busd": 1.7,
+        "id": "ai-applications",
+        "name": "AI Applications",
+        "chg24h": 2.6,
+        "mcap_busd": 3.2,
         "top": [
-          "Arbitrum",
-          "Starknet",
-          "Optimism"
+          "Venice Token",
+          "Pieverse",
+          "Quack Ai"
         ]
       },
       {
         "id": "sidechain",
         "name": "SideChain",
-        "chg24h": 2.4,
+        "chg24h": 2.1,
         "mcap_busd": 1.1,
         "top": [
           "Starknet",
@@ -1295,25 +1294,47 @@
         ]
       },
       {
-        "id": "ai-applications",
-        "name": "AI Applications",
-        "chg24h": 2.3,
-        "mcap_busd": 3.3,
+        "id": "rollup",
+        "name": "Rollup",
+        "chg24h": 1.7,
+        "mcap_busd": 1.7,
         "top": [
-          "Venice Token",
-          "Pieverse",
-          "Quack Ai"
+          "Arbitrum",
+          "Starknet",
+          "Optimism"
+        ]
+      },
+      {
+        "id": "decentralized-derivatives",
+        "name": "Derivatives",
+        "chg24h": 1.4,
+        "mcap_busd": 17.6,
+        "top": [
+          "Hyperliquid",
+          "Lighter",
+          "Derive"
         ]
       },
       {
         "id": "synthetic-dollar",
         "name": "Synthetic Dollar",
-        "chg24h": 1.1,
+        "chg24h": 1.3,
         "mcap_busd": 6.7,
         "top": [
           "Ethena Usde",
           "Falcon Finance",
           "Unity Usd"
+        ]
+      },
+      {
+        "id": "decentralized-perpetuals",
+        "name": "Perpetuals",
+        "chg24h": 0.7,
+        "mcap_busd": 19.9,
+        "top": [
+          "Hyperliquid",
+          "Aster 2",
+          "Jupiter Exchange Solana"
         ]
       },
       {
@@ -1326,36 +1347,9 @@
           "Midnight 3",
           "Beldex"
         ]
-      },
-      {
-        "id": "yield-bearing-tokens",
-        "name": "Yield-Bearing Tokens",
-        "chg24h": 0.1,
-        "mcap_busd": 2.8,
-        "top": [
-          "Ondo Us Dollar Yield",
-          "Susdai",
-          "Savings Usdd"
-        ]
-      },
-      {
-        "id": "base-native",
-        "name": "Base Native",
-        "chg24h": -0.2,
-        "mcap_busd": 100.9,
-        "top": [
-          "Usd Coin",
-          "Usds",
-          "Chainlink"
-        ]
       }
     ],
     "global_history": [
-      {
-        "t": 1797238879,
-        "btc_dom": 54.9,
-        "total3": 598713245646.5272
-      },
       {
         "t": 1797242489,
         "btc_dom": 54.8,
@@ -2250,6 +2244,11 @@
         "t": 1797818477,
         "btc_dom": 54.1,
         "total3": 598336530861.5007
+      },
+      {
+        "t": 1797822089,
+        "btc_dom": 54.1,
+        "total3": 596813520441.0715
       }
     ],
     "rotation": {
@@ -2257,40 +2256,22 @@
       "text": "Most altcoins beat BTC this week and are rising, while BTC dominance is flat or falling.",
       "btc_7d": -2.4,
       "alt_median_7d": 4.9,
-      "btc_dom_7d_change": -0.8,
+      "btc_dom_7d_change": -0.7,
       "how": "Compares the median 7 day move of all scanned altcoins with BTC, plus the 7 day change in BTC dominance once a week of history is stored."
     },
     "sector_coins": [
       {
-        "symbol": "ARB",
-        "name": "Arbitrum",
-        "sector": "Rollup",
-        "mcap_musd": 787,
-        "rank": 73,
-        "price": 0.109267,
-        "binance_days": null,
-        "binance_days_min": 220,
-        "facts": [
-          "In Rollup, a sector up 2.9% today.",
-          "-3% over 30 days, +10% over 7 days.",
-          "Daily trend: downtrend."
-        ],
-        "risks": [
-          "Below its 50 day average: the trend is still down."
-        ]
-      },
-      {
         "symbol": "STRK",
         "name": "Starknet",
-        "sector": "Rollup",
-        "mcap_musd": 434,
+        "sector": "SideChain",
+        "mcap_musd": 431,
         "rank": 101,
-        "price": 0.053728,
+        "price": 0.053381,
         "binance_days": null,
         "binance_days_min": 220,
         "facts": [
-          "In Rollup, a sector up 2.9% today.",
-          "+78% over 30 days, +40% over 7 days.",
+          "In SideChain, a sector up 2.1% today.",
+          "+77% over 30 days, +40% over 7 days.",
           "Daily trend: uptrend."
         ],
         "risks": [
@@ -2298,51 +2279,17 @@
         ]
       },
       {
-        "symbol": "OP",
-        "name": "Optimism",
-        "sector": "Rollup",
-        "mcap_musd": 137,
-        "rank": 181,
-        "price": 0.059711,
-        "binance_days": null,
-        "binance_days_min": null,
-        "facts": [
-          "In Rollup, a sector up 2.9% today.",
-          "-14% over 30 days, -3% over 7 days."
-        ],
-        "risks": [
-          "Only 53% of supply circulating, so unlocks can add selling."
-        ]
-      },
-      {
-        "symbol": "CKB",
-        "name": "Nervos Network",
-        "sector": "Rollup",
-        "mcap_musd": 73,
-        "rank": 291,
-        "price": 0.00145271,
-        "binance_days": null,
-        "binance_days_min": null,
-        "facts": [
-          "In Rollup, a sector up 2.9% today.",
-          "+84% over 30 days, +26% over 7 days."
-        ],
-        "risks": [
-          "Small cap: thin order books and large swings."
-        ]
-      },
-      {
         "symbol": "STX",
         "name": "Stacks",
         "sector": "SideChain",
-        "mcap_musd": 361,
+        "mcap_musd": 360,
         "rank": 110,
-        "price": 0.190854,
+        "price": 0.19038,
         "binance_days": null,
         "binance_days_min": null,
         "facts": [
-          "In SideChain, a sector up 2.4% today.",
-          "-22% over 30 days, -4% over 7 days."
+          "In SideChain, a sector up 2.1% today.",
+          "-23% over 30 days, -4% over 7 days."
         ],
         "risks": [
           "No standout risk in this data, which is not the same as safe."
@@ -2352,14 +2299,14 @@
         "symbol": "GNO",
         "name": "Gnosis",
         "sector": "SideChain",
-        "mcap_musd": 177,
+        "mcap_musd": 178,
         "rank": 154,
-        "price": 67.02,
+        "price": 67.37,
         "binance_days": null,
         "binance_days_min": null,
         "facts": [
-          "In SideChain, a sector up 2.4% today.",
-          "-26% over 30 days, -6% over 7 days."
+          "In SideChain, a sector up 2.1% today.",
+          "-26% over 30 days, -7% over 7 days."
         ],
         "risks": [
           "No standout risk in this data, which is not the same as safe."
@@ -2389,13 +2336,12 @@
     "GRAM",
     "HBAR",
     "HYPE",
-    "ICP",
     "INIT",
     "INJ",
     "LINK",
     "LTC",
+    "LUNA",
     "MMT",
-    "MORPHO",
     "NEAR",
     "ONDO",
     "PEPE",
@@ -2418,8 +2364,8 @@
     "ZEC"
   ],
   "universe": {
-    "top100_on_binance": 38,
-    "total": 48,
+    "top100_on_binance": 36,
+    "total": 47,
     "rule": "Top 100 coins by market cap with at least $2M daily volume on Binance, plus any pair over $5M"
   },
   "last_brief_date": "2026-12-20"
