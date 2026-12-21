@@ -1,14 +1,14 @@
 {
-  "generated_utc": "2026-12-21 04:01",
+  "generated_utc": "2026-12-21 05:01",
   "scanned": 47,
   "market": {
     "BTC": {
-      "price": 45593.25,
-      "chg24h": -1.911
+      "price": 45681.65,
+      "chg24h": -1.486
     },
     "ETH": {
-      "price": 1505.47,
-      "chg24h": -2.724
+      "price": 1509.69,
+      "chg24h": -2.166
     }
   },
   "signals": [],
@@ -636,10 +636,18 @@
     ],
     "trending": [
       {
+        "symbol": "STRK",
+        "name": "Starknet",
+        "rank": 101,
+        "ch24": 20.0,
+        "on_binance": true,
+        "note": "Many people are searching for it on CoinGecko right now. That is attention, not quality, and attention often peaks near a top."
+      },
+      {
         "symbol": "BTC",
         "name": "Bitcoin",
         "rank": 1,
-        "ch24": -1.9,
+        "ch24": -1.6,
         "on_binance": true,
         "note": "Many people are searching for it on CoinGecko right now. That is attention, not quality, and attention often peaks near a top."
       },
@@ -647,31 +655,15 @@
         "symbol": "ONDO",
         "name": "Ondo",
         "rank": 69,
-        "ch24": -13.7,
+        "ch24": -13.5,
         "on_binance": true,
         "note": "Many people are searching for it on CoinGecko right now. That is attention, not quality, and attention often peaks near a top."
       },
       {
-        "symbol": "STRK",
-        "name": "Starknet",
-        "rank": 101,
-        "ch24": 19.0,
-        "on_binance": true,
-        "note": "Many people are searching for it on CoinGecko right now. That is attention, not quality, and attention often peaks near a top."
-      },
-      {
-        "symbol": "VVV",
-        "name": "Venice Token",
-        "rank": 51,
-        "ch24": 4.2,
-        "on_binance": false,
-        "note": "Many people are searching for it on CoinGecko right now. That is attention, not quality, and attention often peaks near a top. Not in this screener's Binance list, so none of the checks here apply."
-      },
-      {
-        "symbol": "HYPE",
-        "name": "Hyperliquid",
-        "rank": 10,
-        "ch24": 2.1,
+        "symbol": "TAO",
+        "name": "Bittensor",
+        "rank": 39,
+        "ch24": -2.8,
         "on_binance": true,
         "note": "Many people are searching for it on CoinGecko right now. That is attention, not quality, and attention often peaks near a top."
       },
@@ -679,15 +671,23 @@
         "symbol": "ETH",
         "name": "Ethereum",
         "rank": 2,
-        "ch24": -2.7,
+        "ch24": -2.3,
         "on_binance": true,
         "note": "Many people are searching for it on CoinGecko right now. That is attention, not quality, and attention often peaks near a top."
       },
       {
-        "symbol": "PONS",
-        "name": "Pons",
-        "rank": 223,
-        "ch24": -2.0,
+        "symbol": "HYPE",
+        "name": "Hyperliquid",
+        "rank": 10,
+        "ch24": 2.4,
+        "on_binance": true,
+        "note": "Many people are searching for it on CoinGecko right now. That is attention, not quality, and attention often peaks near a top."
+      },
+      {
+        "symbol": "LIT",
+        "name": "Lighter",
+        "rank": 84,
+        "ch24": -5.0,
         "on_binance": false,
         "note": "Many people are searching for it on CoinGecko right now. That is attention, not quality, and attention often peaks near a top. Not in this screener's Binance list, so none of the checks here apply."
       }
@@ -927,11 +927,11 @@
       "summary": "The market is weak. BTC is below its 50 day average and below its 200 day average, and 17% of coins are above their 50 day average. Most breakouts fail even in good markets, so in a weak market protecting cash matters more than finding a winner. There is no signal today, so by the rules there is nothing to buy. Use the lists below to learn the market and build your own watchlist, not as buy tips. Should you invest at all? Only money you can afford to lose completely, and only after a few weeks of paper trading these signals."
     },
     "global": {
-      "total_usd": 1696999050902.4736,
+      "total_usd": 1700167267389.4243,
       "btc_dom": 54.0,
       "eth_dom": 10.8,
-      "total3_usd": 597361782398.0197,
-      "chg24h": -6.3
+      "total3_usd": 598094211810.4888,
+      "chg24h": -5.9
     },
     "fng": {
       "value": 14,
@@ -1265,7 +1265,7 @@
       {
         "id": "timefi",
         "name": "TimeFi",
-        "chg24h": 5.3,
+        "chg24h": 5.2,
         "mcap_busd": 1.0,
         "top": [
           "Pieverse"
@@ -1274,7 +1274,7 @@
       {
         "id": "ai-applications",
         "name": "AI Applications",
-        "chg24h": 3.1,
+        "chg24h": 3.9,
         "mcap_busd": 3.3,
         "top": [
           "Venice Token",
@@ -1285,12 +1285,56 @@
       {
         "id": "sidechain",
         "name": "SideChain",
-        "chg24h": 1.6,
+        "chg24h": 3.6,
         "mcap_busd": 1.1,
         "top": [
           "Starknet",
           "Blockstack",
           "Gnosis"
+        ]
+      },
+      {
+        "id": "rollup",
+        "name": "Rollup",
+        "chg24h": 2.0,
+        "mcap_busd": 1.7,
+        "top": [
+          "Arbitrum",
+          "Starknet",
+          "Optimism"
+        ]
+      },
+      {
+        "id": "decentralized-derivatives",
+        "name": "Derivatives",
+        "chg24h": 1.8,
+        "mcap_busd": 17.6,
+        "top": [
+          "Hyperliquid",
+          "Lighter",
+          "Derive"
+        ]
+      },
+      {
+        "id": "ai-agents",
+        "name": "AI Agents",
+        "chg24h": 1.8,
+        "mcap_busd": 2.8,
+        "top": [
+          "Venice Token",
+          "Virtual Protocol",
+          "Fetch Ai"
+        ]
+      },
+      {
+        "id": "privacy-blockchain",
+        "name": "Privacy Blockchain",
+        "chg24h": 1.5,
+        "mcap_busd": 5.8,
+        "top": [
+          "Canton Network",
+          "Midnight 3",
+          "Beldex"
         ]
       },
       {
@@ -1303,58 +1347,9 @@
           "Falcon Finance",
           "Unity Usd"
         ]
-      },
-      {
-        "id": "decentralized-derivatives",
-        "name": "Derivatives",
-        "chg24h": 1.0,
-        "mcap_busd": 17.5,
-        "top": [
-          "Hyperliquid",
-          "Lighter",
-          "Derive"
-        ]
-      },
-      {
-        "id": "rollup",
-        "name": "Rollup",
-        "chg24h": 0.9,
-        "mcap_busd": 1.7,
-        "top": [
-          "Arbitrum",
-          "Starknet",
-          "Optimism"
-        ]
-      },
-      {
-        "id": "ai-agents",
-        "name": "AI Agents",
-        "chg24h": 0.5,
-        "mcap_busd": 2.8,
-        "top": [
-          "Venice Token",
-          "Virtual Protocol",
-          "Fetch Ai"
-        ]
-      },
-      {
-        "id": "decentralized-perpetuals",
-        "name": "Perpetuals",
-        "chg24h": 0.4,
-        "mcap_busd": 19.8,
-        "top": [
-          "Hyperliquid",
-          "Aster 2",
-          "Jupiter Exchange Solana"
-        ]
       }
     ],
     "global_history": [
-      {
-        "t": 1797246075,
-        "btc_dom": 54.9,
-        "total3": 597063929153.3523
-      },
       {
         "t": 1797249682,
         "btc_dom": 54.9,
@@ -2249,6 +2244,11 @@
         "t": 1797825679,
         "btc_dom": 54.0,
         "total3": 597361782398.0197
+      },
+      {
+        "t": 1797829284,
+        "btc_dom": 54.0,
+        "total3": 598094211810.4888
       }
     ],
     "rotation": {
@@ -2264,14 +2264,14 @@
         "symbol": "STRK",
         "name": "Starknet",
         "sector": "SideChain",
-        "mcap_musd": 437,
+        "mcap_musd": 449,
         "rank": 101,
-        "price": 0.05413,
+        "price": 0.055612,
         "binance_days": null,
         "binance_days_min": 220,
         "facts": [
-          "In SideChain, a sector up 1.6% today.",
-          "+79% over 30 days, +31% over 7 days.",
+          "In SideChain, a sector up 3.6% today.",
+          "+95% over 30 days, +41% over 7 days.",
           "Daily trend: uptrend."
         ],
         "risks": [
@@ -2282,14 +2282,14 @@
         "symbol": "STX",
         "name": "Stacks",
         "sector": "SideChain",
-        "mcap_musd": 360,
-        "rank": 110,
-        "price": 0.190245,
+        "mcap_musd": 365,
+        "rank": 108,
+        "price": 0.193068,
         "binance_days": null,
         "binance_days_min": null,
         "facts": [
-          "In SideChain, a sector up 1.6% today.",
-          "-21% over 30 days, -5% over 7 days."
+          "In SideChain, a sector up 3.6% today.",
+          "-17% over 30 days, -3% over 7 days."
         ],
         "risks": [
           "No standout risk in this data, which is not the same as safe."
@@ -2301,12 +2301,12 @@
         "sector": "SideChain",
         "mcap_musd": 178,
         "rank": 153,
-        "price": 67.57,
+        "price": 67.38,
         "binance_days": null,
         "binance_days_min": null,
         "facts": [
-          "In SideChain, a sector up 1.6% today.",
-          "-26% over 30 days, -6% over 7 days."
+          "In SideChain, a sector up 3.6% today.",
+          "-23% over 30 days, -6% over 7 days."
         ],
         "risks": [
           "No standout risk in this data, which is not the same as safe."
