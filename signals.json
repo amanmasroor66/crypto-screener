@@ -1,14 +1,14 @@
 {
-  "generated_utc": "2026-12-21 06:01",
+  "generated_utc": "2026-12-21 07:01",
   "scanned": 47,
   "market": {
     "BTC": {
-      "price": 45773.15,
-      "chg24h": -1.579
+      "price": 45870.06,
+      "chg24h": -1.251
     },
     "ETH": {
-      "price": 1513.96,
-      "chg24h": -2.154
+      "price": 1519.25,
+      "chg24h": -1.628
     }
   },
   "signals": [],
@@ -636,50 +636,42 @@
     ],
     "trending": [
       {
-        "symbol": "STRK",
-        "name": "Starknet",
-        "rank": 101,
-        "ch24": 13.0,
+        "symbol": "ONDO",
+        "name": "Ondo",
+        "rank": 69,
+        "ch24": -15.4,
         "on_binance": true,
         "note": "Many people are searching for it on CoinGecko right now. That is attention, not quality, and attention often peaks near a top."
       },
       {
-        "symbol": "GEN",
-        "name": "GenLayer",
-        "rank": 716,
-        "ch24": 22.6,
+        "symbol": "STRK",
+        "name": "Starknet",
+        "rank": 101,
+        "ch24": 6.1,
+        "on_binance": true,
+        "note": "Many people are searching for it on CoinGecko right now. That is attention, not quality, and attention often peaks near a top."
+      },
+      {
+        "symbol": "VVV",
+        "name": "Venice Token",
+        "rank": 50,
+        "ch24": 3.3,
         "on_binance": false,
-        "note": "Many people are searching for it on CoinGecko right now. That is attention, not quality, and attention often peaks near a top. It is a small coin (rank 716), so moves both ways are violent. Not in this screener's Binance list, so none of the checks here apply."
+        "note": "Many people are searching for it on CoinGecko right now. That is attention, not quality, and attention often peaks near a top. Not in this screener's Binance list, so none of the checks here apply."
+      },
+      {
+        "symbol": "PI",
+        "name": "Pi Network",
+        "rank": 86,
+        "ch24": 1.1,
+        "on_binance": false,
+        "note": "Many people are searching for it on CoinGecko right now. That is attention, not quality, and attention often peaks near a top. Not in this screener's Binance list, so none of the checks here apply."
       },
       {
         "symbol": "BTC",
         "name": "Bitcoin",
         "rank": 1,
-        "ch24": -1.4,
-        "on_binance": true,
-        "note": "Many people are searching for it on CoinGecko right now. That is attention, not quality, and attention often peaks near a top."
-      },
-      {
-        "symbol": "AAVE",
-        "name": "Aave",
-        "rank": 53,
-        "ch24": -1.1,
-        "on_binance": true,
-        "note": "Many people are searching for it on CoinGecko right now. That is attention, not quality, and attention often peaks near a top."
-      },
-      {
-        "symbol": "HYPE",
-        "name": "Hyperliquid",
-        "rank": 10,
-        "ch24": 2.2,
-        "on_binance": true,
-        "note": "Many people are searching for it on CoinGecko right now. That is attention, not quality, and attention often peaks near a top."
-      },
-      {
-        "symbol": "PUMP",
-        "name": "Pump.fun",
-        "rank": 66,
-        "ch24": -3.6,
+        "ch24": -1.5,
         "on_binance": true,
         "note": "Many people are searching for it on CoinGecko right now. That is attention, not quality, and attention often peaks near a top."
       },
@@ -687,52 +679,20 @@
         "symbol": "TAO",
         "name": "Bittensor",
         "rank": 39,
-        "ch24": -3.1,
+        "ch24": -2.8,
         "on_binance": true,
         "note": "Many people are searching for it on CoinGecko right now. That is attention, not quality, and attention often peaks near a top."
+      },
+      {
+        "symbol": "GEN",
+        "name": "GenLayer",
+        "rank": 755,
+        "ch24": 9.3,
+        "on_binance": false,
+        "note": "Many people are searching for it on CoinGecko right now. That is attention, not quality, and attention often peaks near a top. It is a small coin (rank 755), so moves both ways are violent. Not in this screener's Binance list, so none of the checks here apply."
       }
     ],
     "bottoms": [
-      {
-        "drawdown_pct": 72,
-        "base_range_pct": 106,
-        "divergence": true,
-        "rsi_lows": [
-          15,
-          19
-        ],
-        "div_days_ago": 6,
-        "vol_pickup": 2.1,
-        "above20": true,
-        "base_low": 0.0606,
-        "base_high": 0.1247,
-        "score": 6.54,
-        "symbol": "EIGEN",
-        "price": 0.0799,
-        "note": "EIGEN is 72% below its 6 month high and has moved in a 106% range for 30 days. Bullish divergence: price made a lower low but RSI made a higher low (15 then 19), which means selling pressure is weakening. Volume is picking up (2.1x its recent average). A bottom is only confirmed once price breaks above the base (0.1247) on a daily close. Below the base low (0.0606) the idea is wrong.",
-        "label": "Still swinging, no base yet",
-        "plan": {
-          "atr_pct": 8.1,
-          "resistance": [
-            0.1448,
-            0.1887,
-            0.194
-          ],
-          "support": [
-            0.062,
-            0.0606
-          ],
-          "trigger": 0.1679,
-          "ma20": 0.07395,
-          "ma50": 0.11309200000000001,
-          "ma200": 0.18945599999999999,
-          "status": "No buy",
-          "entry_lo": null,
-          "entry_hi": null,
-          "stop": null,
-          "why": "Downtrend. No buy zone until price closes back above the 50 day average (0.113092) or breaks the 42 day high (0.1679)."
-        }
-      },
       {
         "drawdown_pct": 50,
         "base_range_pct": 45,
@@ -884,10 +844,53 @@
           "stop": null,
           "why": "Downtrend. No buy zone until price closes back above the 50 day average (0.00464818) or breaks the 42 day high (0.00537)."
         }
+      },
+      {
+        "drawdown_pct": 61,
+        "base_range_pct": 61,
+        "divergence": false,
+        "rsi_lows": null,
+        "div_days_ago": null,
+        "vol_pickup": 2.0,
+        "above20": true,
+        "base_low": 0.1699,
+        "base_high": 0.2734,
+        "score": 3.25,
+        "symbol": "WLD",
+        "price": 0.2436,
+        "note": "WLD is 61% below its 6 month high and has moved in a 61% range for 30 days. No bullish divergence yet. Volume is picking up (2.0x its recent average). A bottom is only confirmed once price breaks above the base (0.2734) on a daily close. Below the base low (0.1699) the idea is wrong.",
+        "label": "Still swinging, no base yet",
+        "plan": {
+          "atr_pct": 7.6,
+          "resistance": [
+            0.2532,
+            0.26,
+            0.3319
+          ],
+          "support": [
+            0.233,
+            0.2221,
+            0.2093
+          ],
+          "trigger": 0.3356,
+          "ma20": 0.21364999999999998,
+          "ma50": 0.257128,
+          "ma200": 0.39077649999999997,
+          "status": "No buy",
+          "entry_lo": null,
+          "entry_hi": null,
+          "stop": null,
+          "why": "Downtrend. No buy zone until price closes back above the 50 day average (0.257128) or breaks the 42 day high (0.3356)."
+        }
       }
     ],
     "bottoms_tested": "Tested on 2.7 years of these coins, 30 days later: the classic pattern (bullish divergence plus a tight base) averaged 5% down and rose only 32% of the time, worse than a random coin (up 44% of the time). Buying after the break above the base was worse still. Catching bottoms has no edge in this data.",
     "news": [
+      {
+        "source": "Cointelegraph",
+        "title": "Here\u2019s what happened in crypto today",
+        "link": "https://cointelegraph.com/news/what-happened-in-crypto-today?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound"
+      },
       {
         "source": "Cointelegraph",
         "title": "Michael Saylor sees \u2018no case\u2019 for forcing Bitcoin holders to migrate",
@@ -912,11 +915,6 @@
         "source": "Cointelegraph",
         "title": "Microsoft accelerates post-quantum encryption development: Reuters",
         "link": "https://cointelegraph.com/news/microsoft-speeds-up-post-quantum-encryption-overhaul-reuters?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound"
-      },
-      {
-        "source": "Cointelegraph",
-        "title": "Ethereum wallets should be quantum-safe without moving funds in 2027",
-        "link": "https://cointelegraph.com/news/ethereum-wallets-should-be-quantum-safe-without-moving-funds-in-2027?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound"
       }
     ],
     "regime": {
@@ -927,10 +925,10 @@
       "summary": "The market is weak. BTC is below its 50 day average and below its 200 day average, and 16% of coins are above their 50 day average. Most breakouts fail even in good markets, so in a weak market protecting cash matters more than finding a winner. There is no signal today, so by the rules there is nothing to buy. Use the lists below to learn the market and build your own watchlist, not as buy tips. Should you invest at all? Only money you can afford to lose completely, and only after a few weeks of paper trading these signals."
     },
     "global": {
-      "total_usd": 1706377186091.3896,
+      "total_usd": 1702854460160.0405,
       "btc_dom": 54.0,
       "eth_dom": 10.9,
-      "total3_usd": 599405007062.9066,
+      "total3_usd": 597146784609.802,
       "chg24h": -5.7
     },
     "fng": {
@@ -1265,7 +1263,7 @@
       {
         "id": "timefi",
         "name": "TimeFi",
-        "chg24h": 4.6,
+        "chg24h": 6.6,
         "mcap_busd": 1.0,
         "top": [
           "Pieverse"
@@ -1274,45 +1272,12 @@
       {
         "id": "ai-applications",
         "name": "AI Applications",
-        "chg24h": 3.3,
+        "chg24h": 3.5,
         "mcap_busd": 3.3,
         "top": [
           "Venice Token",
           "Pieverse",
           "Quack Ai"
-        ]
-      },
-      {
-        "id": "decentralized-derivatives",
-        "name": "Derivatives",
-        "chg24h": 1.5,
-        "mcap_busd": 17.6,
-        "top": [
-          "Hyperliquid",
-          "Lighter",
-          "Derive"
-        ]
-      },
-      {
-        "id": "ai-agents",
-        "name": "AI Agents",
-        "chg24h": 1.4,
-        "mcap_busd": 2.8,
-        "top": [
-          "Venice Token",
-          "Virtual Protocol",
-          "Fetch Ai"
-        ]
-      },
-      {
-        "id": "sidechain",
-        "name": "SideChain",
-        "chg24h": 1.4,
-        "mcap_busd": 1.1,
-        "top": [
-          "Starknet",
-          "Blockstack",
-          "Gnosis"
         ]
       },
       {
@@ -1327,34 +1292,62 @@
         ]
       },
       {
-        "id": "decentralized-perpetuals",
-        "name": "Perpetuals",
+        "id": "ai-agents",
+        "name": "AI Agents",
         "chg24h": 0.9,
-        "mcap_busd": 19.9,
+        "mcap_busd": 2.8,
         "top": [
-          "Hyperliquid",
-          "Aster 2",
-          "Jupiter Exchange Solana"
+          "Venice Token",
+          "Virtual Protocol",
+          "Fetch Ai"
         ]
       },
       {
-        "id": "privacy-blockchain",
-        "name": "Privacy Blockchain",
+        "id": "storage",
+        "name": "Storage",
         "chg24h": 0.4,
-        "mcap_busd": 5.8,
+        "mcap_busd": 1.3,
         "top": [
-          "Canton Network",
-          "Midnight 3",
-          "Beldex"
+          "Filecoin",
+          "Bittorrent",
+          "Arweave"
+        ]
+      },
+      {
+        "id": "decentralized-derivatives",
+        "name": "Derivatives",
+        "chg24h": 0.1,
+        "mcap_busd": 17.4,
+        "top": [
+          "Hyperliquid",
+          "Lighter",
+          "Derive"
+        ]
+      },
+      {
+        "id": "yield-bearing-tokens",
+        "name": "Yield-Bearing Tokens",
+        "chg24h": 0.1,
+        "mcap_busd": 2.8,
+        "top": [
+          "Ondo Us Dollar Yield",
+          "Susdai",
+          "Savings Usdd"
+        ]
+      },
+      {
+        "id": "wallets",
+        "name": "Wallets",
+        "chg24h": 0.1,
+        "mcap_busd": 1.9,
+        "top": [
+          "Kaspa",
+          "Beldex",
+          "Backpack"
         ]
       }
     ],
     "global_history": [
-      {
-        "t": 1797256874,
-        "btc_dom": 54.0,
-        "total3": 627474155545.8866
-      },
       {
         "t": 1797260480,
         "btc_dom": 53.9,
@@ -2249,88 +2242,22 @@
         "t": 1797832881,
         "btc_dom": 54.0,
         "total3": 599405007062.9066
+      },
+      {
+        "t": 1797836475,
+        "btc_dom": 54.0,
+        "total3": 597146784609.802
       }
     ],
     "rotation": {
       "state": "ALT ROTATION ACTIVE",
       "text": "Most altcoins beat BTC this week and are rising, while BTC dominance is flat or falling.",
       "btc_7d": -2.4,
-      "alt_median_7d": 4.9,
-      "btc_dom_7d_change": 0.0,
+      "alt_median_7d": 4.1,
+      "btc_dom_7d_change": 0.1,
       "how": "Compares the median 7 day move of all scanned altcoins with BTC, plus the 7 day change in BTC dominance once a week of history is stored."
     },
-    "sector_coins": [
-      {
-        "symbol": "HYPE",
-        "name": "Hyperliquid",
-        "sector": "Derivatives",
-        "mcap_musd": 15803,
-        "rank": 10,
-        "price": 67.17,
-        "binance_days": 88,
-        "binance_days_min": null,
-        "facts": [
-          "In Derivatives, a sector up 1.5% today.",
-          "+19% over 30 days, +10% over 7 days.",
-          "Daily trend: downtrend."
-        ],
-        "risks": [
-          "Only 24% of supply circulating, so unlocks can add selling.",
-          "Below its 50 day average: the trend is still down."
-        ]
-      },
-      {
-        "symbol": "LIT",
-        "name": "Lighter",
-        "sector": "Derivatives",
-        "mcap_musd": 622,
-        "rank": 83,
-        "price": 2.48,
-        "binance_days": null,
-        "binance_days_min": null,
-        "facts": [
-          "In Derivatives, a sector up 1.5% today.",
-          "+13% over 30 days, +18% over 7 days."
-        ],
-        "risks": [
-          "Only 25% of supply circulating, so unlocks can add selling."
-        ]
-      },
-      {
-        "symbol": "PENDLE",
-        "name": "Pendle",
-        "sector": "Derivatives",
-        "mcap_musd": 159,
-        "rank": 164,
-        "price": 0.910751,
-        "binance_days": null,
-        "binance_days_min": null,
-        "facts": [
-          "In Derivatives, a sector up 1.5% today.",
-          "-26% over 30 days, -4% over 7 days."
-        ],
-        "risks": [
-          "No standout risk in this data, which is not the same as safe."
-        ]
-      },
-      {
-        "symbol": "AWE",
-        "name": "AWE Network",
-        "sector": "Derivatives",
-        "mcap_musd": 79,
-        "rank": 273,
-        "price": 0.04059301,
-        "binance_days": null,
-        "binance_days_min": null,
-        "facts": [
-          "In Derivatives, a sector up 1.5% today.",
-          "-23% over 30 days, +0% over 7 days."
-        ],
-        "risks": [
-          "Small cap: thin order books and large swings."
-        ]
-      }
-    ]
+    "sector_coins": []
   },
   "scanned_symbols": [
     "AAVE",
@@ -2345,7 +2272,6 @@
     "DODO",
     "DOGE",
     "EDEN",
-    "EIGEN",
     "ENA",
     "ETH",
     "FET",
@@ -2353,6 +2279,7 @@
     "GRAM",
     "HBAR",
     "HYPE",
+    "ICP",
     "INIT",
     "INJ",
     "LINK",
@@ -2381,7 +2308,7 @@
     "ZEC"
   ],
   "universe": {
-    "top100_on_binance": 36,
+    "top100_on_binance": 37,
     "total": 46,
     "rule": "Top 100 coins by market cap with at least $2M daily volume on Binance, plus any pair over $5M"
   },
