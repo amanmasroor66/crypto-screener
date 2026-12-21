@@ -1,14 +1,14 @@
 {
-  "generated_utc": "2026-12-21 13:01",
-  "scanned": 52,
+  "generated_utc": "2026-12-21 14:01",
+  "scanned": 49,
   "market": {
     "BTC": {
-      "price": 45100.0,
-      "chg24h": -3.057
+      "price": 45209.33,
+      "chg24h": -2.432
     },
     "ETH": {
-      "price": 1488.46,
-      "chg24h": -4.313
+      "price": 1491.4,
+      "chg24h": -2.636
     }
   },
   "signals": [],
@@ -638,58 +638,58 @@
       {
         "symbol": "ONDO",
         "name": "Ondo",
-        "rank": 69,
-        "ch24": -19.9,
+        "rank": 70,
+        "ch24": -23.9,
         "on_binance": true,
         "note": "Many people are searching for it on CoinGecko right now. That is attention, not quality, and attention often peaks near a top."
       },
       {
         "symbol": "HOME",
         "name": "HOME",
-        "rank": 504,
-        "ch24": 119.4,
+        "rank": 483,
+        "ch24": 143.4,
         "on_binance": true,
-        "note": "Many people are searching for it on CoinGecko right now. That is attention, not quality, and attention often peaks near a top. It is a small coin (rank 504), so moves both ways are violent."
+        "note": "Many people are searching for it on CoinGecko right now. That is attention, not quality, and attention often peaks near a top. It is a small coin (rank 483), so moves both ways are violent."
       },
       {
         "symbol": "BTC",
         "name": "Bitcoin",
         "rank": 1,
-        "ch24": -3.1,
+        "ch24": -4.6,
         "on_binance": true,
         "note": "Many people are searching for it on CoinGecko right now. That is attention, not quality, and attention often peaks near a top."
+      },
+      {
+        "symbol": "KAT",
+        "name": "Katana",
+        "rank": 959,
+        "ch24": 43.7,
+        "on_binance": false,
+        "note": "Many people are searching for it on CoinGecko right now. That is attention, not quality, and attention often peaks near a top. It is a small coin (rank 959), so moves both ways are violent. Not in this screener's Binance list, so none of the checks here apply."
       },
       {
         "symbol": "ETH",
         "name": "Ethereum",
         "rank": 2,
-        "ch24": -4.3,
+        "ch24": -5.5,
         "on_binance": true,
         "note": "Many people are searching for it on CoinGecko right now. That is attention, not quality, and attention often peaks near a top."
-      },
-      {
-        "symbol": "TAO",
-        "name": "Bittensor",
-        "rank": 40,
-        "ch24": -3.6,
-        "on_binance": true,
-        "note": "Many people are searching for it on CoinGecko right now. That is attention, not quality, and attention often peaks near a top."
-      },
-      {
-        "symbol": "VVV",
-        "name": "Venice Token",
-        "rank": 51,
-        "ch24": 0.0,
-        "on_binance": false,
-        "note": "Many people are searching for it on CoinGecko right now. That is attention, not quality, and attention often peaks near a top. Not in this screener's Binance list, so none of the checks here apply."
       },
       {
         "symbol": "STRK",
         "name": "Starknet",
         "rank": 101,
-        "ch24": 1.8,
+        "ch24": -0.7,
         "on_binance": true,
         "note": "Many people are searching for it on CoinGecko right now. That is attention, not quality, and attention often peaks near a top."
+      },
+      {
+        "symbol": "INIT",
+        "name": "Initia",
+        "rank": 377,
+        "ch24": -30.1,
+        "on_binance": true,
+        "note": "Many people are searching for it on CoinGecko right now. That is attention, not quality, and attention often peaks near a top. It is a small coin (rank 377), so moves both ways are violent."
       }
     ],
     "bottoms": [
@@ -847,46 +847,56 @@
         }
       },
       {
-        "drawdown_pct": 53,
-        "base_range_pct": 52,
+        "drawdown_pct": 61,
+        "base_range_pct": 61,
         "divergence": false,
         "rsi_lows": null,
         "div_days_ago": null,
-        "vol_pickup": 2.3,
+        "vol_pickup": 2.0,
         "above20": true,
-        "base_low": 0.003402,
-        "base_high": 0.005171,
-        "score": 3.34,
-        "symbol": "VET",
-        "price": 0.004643,
-        "note": "VET is 53% below its 6 month high and has moved in a 52% range for 30 days. No bullish divergence yet. Volume is picking up (2.3x its recent average). A bottom is only confirmed once price breaks above the base (0.005171) on a daily close. Below the base low (0.003402) the idea is wrong.",
+        "base_low": 0.1699,
+        "base_high": 0.2734,
+        "score": 3.25,
+        "symbol": "WLD",
+        "price": 0.2436,
+        "note": "WLD is 61% below its 6 month high and has moved in a 61% range for 30 days. No bullish divergence yet. Volume is picking up (2.0x its recent average). A bottom is only confirmed once price breaks above the base (0.2734) on a daily close. Below the base low (0.1699) the idea is wrong.",
         "label": "Still swinging, no base yet",
         "plan": {
-          "atr_pct": 6.1,
+          "atr_pct": 7.6,
           "resistance": [
-            0.004839,
-            0.005014,
-            0.005995
+            0.2532,
+            0.26,
+            0.3319
           ],
           "support": [
-            0.004517,
-            0.004408,
-            0.004286
+            0.233,
+            0.2221,
+            0.2093
           ],
-          "trigger": 0.00537,
-          "ma20": 0.00408565,
-          "ma50": 0.00464818,
-          "ma200": 0.0056964550000000004,
+          "trigger": 0.3356,
+          "ma20": 0.21364999999999998,
+          "ma50": 0.257128,
+          "ma200": 0.39077649999999997,
           "status": "No buy",
           "entry_lo": null,
           "entry_hi": null,
           "stop": null,
-          "why": "Downtrend. No buy zone until price closes back above the 50 day average (0.00464818) or breaks the 42 day high (0.00537)."
+          "why": "Downtrend. No buy zone until price closes back above the 50 day average (0.257128) or breaks the 42 day high (0.3356)."
         }
       }
     ],
     "bottoms_tested": "Tested on 2.7 years of these coins, 30 days later: the classic pattern (bullish divergence plus a tight base) averaged 5% down and rose only 32% of the time, worse than a random coin (up 44% of the time). Buying after the break above the base was worse still. Catching bottoms has no edge in this data.",
     "news": [
+      {
+        "source": "Cointelegraph",
+        "title": "Aptos community approves post-quantum signatures with 100% support",
+        "link": "https://cointelegraph.com/news/aptos-approves-post-quantum-signatures-100-support?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound"
+      },
+      {
+        "source": "Cointelegraph",
+        "title": "Strategy triples Bitcoin buying to 1,500 BTC as stock sales raise $630M",
+        "link": "https://cointelegraph.com/news/strategy-500-btc-buy-stock-sales-raise-630-million?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound"
+      },
       {
         "source": "Cointelegraph",
         "title": "Hong Kong tells crypto brokers to halt withdrawals unless they meet safeguards",
@@ -906,31 +916,21 @@
         "source": "Cointelegraph",
         "title": "Late Ondo founder\u2019s mother wins key ruling in battle for control: Report",
         "link": "https://cointelegraph.com/news/ondo-founder-mother-win-battle-control?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound"
-      },
-      {
-        "source": "Cointelegraph",
-        "title": "Bitcoin slips below $46k after $900M in weekly ETF outflows",
-        "link": "https://cointelegraph.com/markets/bitcoin-slips-46k-900m-weekly-etf-outflows?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound"
-      },
-      {
-        "source": "Cointelegraph",
-        "title": "Bitget secures MiCA license in Austria, eyes European expansion",
-        "link": "https://cointelegraph.com/news/bitget-mica-austria-european-expansion?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound"
       }
     ],
     "regime": {
       "mood": "Downtrend",
-      "breadth_pct": 14,
+      "breadth_pct": 15,
       "btc_above_50d": false,
       "btc_above_200d": false,
-      "summary": "The market is weak. BTC is below its 50 day average and below its 200 day average, and 14% of coins are above their 50 day average. Most breakouts fail even in good markets, so in a weak market protecting cash matters more than finding a winner. There is no signal today, so by the rules there is nothing to buy. Use the lists below to learn the market and build your own watchlist, not as buy tips. Should you invest at all? Only money you can afford to lose completely, and only after a few weeks of paper trading these signals."
+      "summary": "The market is weak. BTC is below its 50 day average and below its 200 day average, and 15% of coins are above their 50 day average. Most breakouts fail even in good markets, so in a weak market protecting cash matters more than finding a winner. There is no signal today, so by the rules there is nothing to buy. Use the lists below to learn the market and build your own watchlist, not as buy tips. Should you invest at all? Only money you can afford to lose completely, and only after a few weeks of paper trading these signals."
     },
     "global": {
-      "total_usd": 1676762145212.8442,
-      "btc_dom": 53.9,
+      "total_usd": 1676428926900.517,
+      "btc_dom": 54.0,
       "eth_dom": 10.8,
-      "total3_usd": 591098894262.456,
-      "chg24h": -5.5
+      "total3_usd": 591094821849.9879,
+      "chg24h": -7.3
     },
     "fng": {
       "value": 14,
@@ -1106,37 +1106,6 @@
         "note": "LTC is 0.3% above support at 43.17, a recent swing low where buyers stepped in. Trend: downtrend. A daily close below 43.17 breaks it."
       },
       {
-        "symbol": "VET",
-        "price": 0.004643,
-        "support": 0.004611,
-        "gap_pct": 0.69,
-        "trend": "Downtrend",
-        "ch30": 3.5,
-        "plan": {
-          "atr_pct": 6.1,
-          "resistance": [
-            0.004839,
-            0.005014,
-            0.005995
-          ],
-          "support": [
-            0.004517,
-            0.004408,
-            0.004286
-          ],
-          "trigger": 0.00537,
-          "ma20": 0.00408565,
-          "ma50": 0.00464818,
-          "ma200": 0.0056964550000000004,
-          "status": "No buy",
-          "entry_lo": null,
-          "entry_hi": null,
-          "stop": null,
-          "why": "Downtrend. No buy zone until price closes back above the 50 day average (0.00464818) or breaks the 42 day high (0.00537)."
-        },
-        "note": "VET is 0.7% above support at 0.004611, a recent swing low where buyers stepped in. Trend: downtrend. A daily close below 0.004611 breaks it."
-      },
-      {
         "symbol": "ZEC",
         "price": 667.9,
         "support": 662.62,
@@ -1166,37 +1135,6 @@
           "why": "Downtrend. No buy zone until price closes back above the 50 day average (874.917) or breaks the 42 day high (1290)."
         },
         "note": "ZEC is 0.8% above support at 662.62, a recent swing low where buyers stepped in. Trend: downtrend. A daily close below 662.62 breaks it."
-      },
-      {
-        "symbol": "NIGHT",
-        "price": 0.04124,
-        "support": 0.04085,
-        "gap_pct": 0.95,
-        "trend": "Downtrend",
-        "ch30": -2.5,
-        "plan": {
-          "atr_pct": 7.6,
-          "resistance": [
-            0.0427,
-            0.04507,
-            0.05126
-          ],
-          "support": [
-            0.03896,
-            0.03807,
-            0.03721
-          ],
-          "trigger": 0.05862,
-          "ma20": 0.041503,
-          "ma50": 0.0439548,
-          "ma200": 0.03250125,
-          "status": "No buy",
-          "entry_lo": null,
-          "entry_hi": null,
-          "stop": null,
-          "why": "Downtrend. No buy zone until price closes back above the 50 day average (0.0439548) or breaks the 42 day high (0.05862)."
-        },
-        "note": "NIGHT is 1.0% above support at 0.04085, a recent swing low where buyers stepped in. Trend: downtrend. A daily close below 0.04085 breaks it."
       },
       {
         "symbol": "UNI",
@@ -1257,6 +1195,66 @@
           "why": "Downtrend. No buy zone until price closes back above the 50 day average (209.954) or breaks the 42 day high (249.7)."
         },
         "note": "BCH is 1.6% above support at 179.9, a recent swing low where buyers stepped in. Trend: downtrend. A daily close below 179.9 breaks it."
+      },
+      {
+        "symbol": "NEAR",
+        "price": 2.321,
+        "support": 2.265,
+        "gap_pct": 2.47,
+        "trend": "Downtrend",
+        "ch30": -18.6,
+        "plan": {
+          "atr_pct": 8.2,
+          "resistance": [
+            2.728,
+            3.043,
+            3.166
+          ],
+          "support": [
+            2.265,
+            2.119,
+            1.88
+          ],
+          "trigger": 3.815,
+          "ma20": 2.67565,
+          "ma50": 3.07996,
+          "ma200": 2.8616800000000002,
+          "status": "No buy",
+          "entry_lo": null,
+          "entry_hi": null,
+          "stop": null,
+          "why": "Downtrend. No buy zone until price closes back above the 50 day average (3.07996) or breaks the 42 day high (3.815)."
+        },
+        "note": "NEAR is 2.5% above support at 2.265, a recent swing low where buyers stepped in. Trend: downtrend. A daily close below 2.265 breaks it."
+      },
+      {
+        "symbol": "FET",
+        "price": 0.0803,
+        "support": 0.0783,
+        "gap_pct": 2.55,
+        "trend": "Downtrend",
+        "ch30": -29.7,
+        "plan": {
+          "atr_pct": 8.9,
+          "resistance": [
+            0.0939,
+            0.1316,
+            0.1383
+          ],
+          "support": [
+            0.0783
+          ],
+          "trigger": 0.1544,
+          "ma20": 0.092165,
+          "ma50": 0.116804,
+          "ma200": 0.1615775,
+          "status": "No buy",
+          "entry_lo": null,
+          "entry_hi": null,
+          "stop": null,
+          "why": "Downtrend. No buy zone until price closes back above the 50 day average (0.116804) or breaks the 42 day high (0.1544)."
+        },
+        "note": "FET is 2.6% above support at 0.0783, a recent swing low where buyers stepped in. Trend: downtrend. A daily close below 0.0783 breaks it."
       }
     ],
     "near_support_note": "Not a buy signal. In our backtests, buying bounces at support did no better than random entries, so this list is for watching only. A daily close below the support means it broke.",
@@ -1264,32 +1262,12 @@
       {
         "id": "synthetic-dollar",
         "name": "Synthetic Dollar",
-        "chg24h": 0.4,
+        "chg24h": 0.0,
         "mcap_busd": 6.7,
         "top": [
           "Ethena Usde",
           "Falcon Finance",
           "Unity Usd"
-        ]
-      },
-      {
-        "id": "timefi",
-        "name": "TimeFi",
-        "chg24h": 0.4,
-        "mcap_busd": 1.0,
-        "top": [
-          "Pieverse"
-        ]
-      },
-      {
-        "id": "gambling",
-        "name": "Gambling (GambleFi)",
-        "chg24h": 0.2,
-        "mcap_busd": 1.8,
-        "top": [
-          "Rain",
-          "Shuffle 2",
-          "Predict Fun"
         ]
       },
       {
@@ -1304,20 +1282,40 @@
         ]
       },
       {
-        "id": "ai-applications",
-        "name": "AI Applications",
+        "id": "timefi",
+        "name": "TimeFi",
         "chg24h": -0.2,
-        "mcap_busd": 3.3,
+        "mcap_busd": 1.1,
         "top": [
-          "Venice Token",
-          "Pieverse",
-          "Quack Ai"
+          "Pieverse"
+        ]
+      },
+      {
+        "id": "base-native",
+        "name": "Base Native",
+        "chg24h": -1.0,
+        "mcap_busd": 100.4,
+        "top": [
+          "Usd Coin",
+          "Usds",
+          "Chainlink"
+        ]
+      },
+      {
+        "id": "trump-affiliated-tokens",
+        "name": "Trump-Affiliated",
+        "chg24h": -1.5,
+        "mcap_busd": 2.5,
+        "top": [
+          "Usd1 Wlfi",
+          "Official Trump",
+          "World Liberty Financial"
         ]
       },
       {
         "id": "payment-solutions",
         "name": "Payment Solutions",
-        "chg24h": -0.5,
+        "chg24h": -1.9,
         "mcap_busd": 1.2,
         "top": [
           "Dash",
@@ -1326,34 +1324,29 @@
         ]
       },
       {
-        "id": "prediction-markets",
-        "name": "Prediction Markets",
-        "chg24h": -0.6,
-        "mcap_busd": 1.4,
+        "id": "decentralized-derivatives",
+        "name": "Derivatives",
+        "chg24h": -2.2,
+        "mcap_busd": 17.2,
         "top": [
-          "Rain",
-          "Predict Fun",
-          "Overtime"
+          "Hyperliquid",
+          "Lighter",
+          "Derive"
         ]
       },
       {
-        "id": "base-native",
-        "name": "Base Native",
-        "chg24h": -0.7,
-        "mcap_busd": 100.5,
+        "id": "privacy-blockchain",
+        "name": "Privacy Blockchain",
+        "chg24h": -2.4,
+        "mcap_busd": 5.7,
         "top": [
-          "Usd Coin",
-          "Usds",
-          "Chainlink"
+          "Canton Network",
+          "Midnight 3",
+          "Beldex"
         ]
       }
     ],
     "global_history": [
-      {
-        "t": 1797282074,
-        "btc_dom": 54.0,
-        "total3": 621393939616.7133
-      },
       {
         "t": 1797283231,
         "btc_dom": 54.0,
@@ -2248,6 +2241,11 @@
         "t": 1797858083,
         "btc_dom": 53.9,
         "total3": 591098894262.456
+      },
+      {
+        "t": 1797861686,
+        "btc_dom": 54.0,
+        "total3": 591094821849.9879
       }
     ],
     "rotation": {
@@ -2255,44 +2253,10 @@
       "text": "Most altcoins beat BTC this week and are rising, while BTC dominance is flat or falling.",
       "btc_7d": -2.4,
       "alt_median_7d": 4.1,
-      "btc_dom_7d_change": -0.1,
+      "btc_dom_7d_change": 0.0,
       "how": "Compares the median 7 day move of all scanned altcoins with BTC, plus the 7 day change in BTC dominance once a week of history is stored."
     },
-    "sector_coins": [
-      {
-        "symbol": "PREDICT",
-        "name": "Predict.fun",
-        "sector": "Gambling (GambleFi)",
-        "mcap_musd": 117,
-        "rank": 201,
-        "price": 0.733054,
-        "binance_days": null,
-        "binance_days_min": null,
-        "facts": [
-          "In Gambling (GambleFi), a sector up 0.2% today."
-        ],
-        "risks": [
-          "Only 16% of supply circulating, so unlocks can add selling."
-        ]
-      },
-      {
-        "symbol": "FUN",
-        "name": "FUNToken",
-        "sector": "Gambling (GambleFi)",
-        "mcap_musd": 26,
-        "rank": 576,
-        "price": 0.00237278,
-        "binance_days": null,
-        "binance_days_min": null,
-        "facts": [
-          "In Gambling (GambleFi), a sector up 0.2% today.",
-          "+15% over 30 days, +2% over 7 days."
-        ],
-        "risks": [
-          "Small cap: thin order books and large swings."
-        ]
-      }
-    ]
+    "sector_coins": []
   },
   "scanned_symbols": [
     "AAVE",
@@ -2323,7 +2287,6 @@
     "LUNA",
     "MMT",
     "NEAR",
-    "NIGHT",
     "ONDO",
     "PEPE",
     "PHA",
@@ -2337,10 +2300,8 @@
     "STRK",
     "SUI",
     "TAO",
-    "TRUMP",
     "TRX",
     "UNI",
-    "VET",
     "WLD",
     "XLM",
     "XRP",
@@ -2348,8 +2309,8 @@
     "ZK"
   ],
   "universe": {
-    "top100_on_binance": 39,
-    "total": 51,
+    "top100_on_binance": 37,
+    "total": 48,
     "rule": "Top 100 coins by market cap with at least $2M daily volume on Binance, plus any pair over $5M"
   },
   "last_brief_date": "2026-12-21"
