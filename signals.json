@@ -1,14 +1,14 @@
 {
-  "generated_utc": "2026-12-21 20:01",
+  "generated_utc": "2026-12-21 21:01",
   "scanned": 49,
   "market": {
     "BTC": {
-      "price": 44824.5,
-      "chg24h": -4.409
+      "price": 44690.59,
+      "chg24h": -4.087
     },
     "ETH": {
-      "price": 1478.12,
-      "chg24h": -5.009
+      "price": 1470.62,
+      "chg24h": -4.841
     }
   },
   "signals": [],
@@ -600,7 +600,7 @@
         "symbol": "ONDO",
         "name": "Ondo",
         "rank": 71,
-        "ch24": -20.7,
+        "ch24": -19.0,
         "on_binance": true,
         "note": "Many people are searching for it on CoinGecko right now. That is attention, not quality, and attention often peaks near a top."
       },
@@ -608,15 +608,7 @@
         "symbol": "BTC",
         "name": "Bitcoin",
         "rank": 1,
-        "ch24": -4.5,
-        "on_binance": true,
-        "note": "Many people are searching for it on CoinGecko right now. That is attention, not quality, and attention often peaks near a top."
-      },
-      {
-        "symbol": "HYPE",
-        "name": "Hyperliquid",
-        "rank": 10,
-        "ch24": -2.8,
+        "ch24": -4.3,
         "on_binance": true,
         "note": "Many people are searching for it on CoinGecko right now. That is attention, not quality, and attention often peaks near a top."
       },
@@ -624,7 +616,7 @@
         "symbol": "ZEC",
         "name": "Zcash",
         "rank": 11,
-        "ch24": -8.2,
+        "ch24": -9.0,
         "on_binance": true,
         "note": "Many people are searching for it on CoinGecko right now. That is attention, not quality, and attention often peaks near a top."
       },
@@ -632,7 +624,7 @@
         "symbol": "SOL",
         "name": "Solana",
         "rank": 7,
-        "ch24": -5.5,
+        "ch24": -5.4,
         "on_binance": true,
         "note": "Many people are searching for it on CoinGecko right now. That is attention, not quality, and attention often peaks near a top."
       },
@@ -640,17 +632,25 @@
         "symbol": "VVV",
         "name": "Venice Token",
         "rank": 52,
-        "ch24": -6.0,
+        "ch24": -8.0,
         "on_binance": false,
         "note": "Many people are searching for it on CoinGecko right now. That is attention, not quality, and attention often peaks near a top. Not in this screener's Binance list, so none of the checks here apply."
       },
       {
-        "symbol": "ETH",
-        "name": "Ethereum",
-        "rank": 2,
-        "ch24": -5.1,
+        "symbol": "STRK",
+        "name": "Starknet",
+        "rank": 102,
+        "ch24": -8.9,
         "on_binance": true,
         "note": "Many people are searching for it on CoinGecko right now. That is attention, not quality, and attention often peaks near a top."
+      },
+      {
+        "symbol": "AERO",
+        "name": "Aero",
+        "rank": 117,
+        "ch24": -6.7,
+        "on_binance": false,
+        "note": "Many people are searching for it on CoinGecko right now. That is attention, not quality, and attention often peaks near a top. Not in this screener's Binance list, so none of the checks here apply."
       }
     ],
     "bottoms": [
@@ -852,6 +852,11 @@
     "news": [
       {
         "source": "Cointelegraph",
+        "title": "JPMorgan extends blockchain deposit services to Japanese lenders",
+        "link": "https://cointelegraph.com/news/jpmorgan-extends-blockchain-deposit-services-japanese-lenders?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound"
+      },
+      {
+        "source": "Cointelegraph",
         "title": "BlackRock, VanEck funds rank highest in Solana token risk assessment",
         "link": "https://cointelegraph.com/news/blackrock-vaneck-funds-rank-highest-solana-token-risk-assessment?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound"
       },
@@ -874,11 +879,6 @@
         "source": "Cointelegraph",
         "title": "Here\u2019s what happened in crypto today",
         "link": "https://cointelegraph.com/news/what-happened-in-crypto-today?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound"
-      },
-      {
-        "source": "Cointelegraph",
-        "title": "Aptos community approves post-quantum signatures with 100% support",
-        "link": "https://cointelegraph.com/news/aptos-approves-post-quantum-signatures-100-support?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound"
       }
     ],
     "regime": {
@@ -889,11 +889,11 @@
       "summary": "The market is weak. BTC is below its 50 day average and below its 200 day average, and 15% of coins are above their 50 day average. Most breakouts fail even in good markets, so in a weak market protecting cash matters more than finding a winner. There is no signal today, so by the rules there is nothing to buy. Use the lists below to learn the market and build your own watchlist, not as buy tips. Should you invest at all? Only money you can afford to lose completely, and only after a few weeks of paper trading these signals."
     },
     "global": {
-      "total_usd": 1699607312232.3374,
-      "btc_dom": 52.9,
+      "total_usd": 1694201069112.7083,
+      "btc_dom": 53.0,
       "eth_dom": 10.6,
-      "total3_usd": 619375816124.6102,
-      "chg24h": -4.8
+      "total3_usd": 617041585551.4834,
+      "chg24h": -5.2
     },
     "fng": {
       "value": 14,
@@ -1238,7 +1238,7 @@
       {
         "id": "yield-bearing-tokens",
         "name": "Yield-Bearing Tokens",
-        "chg24h": -0.2,
+        "chg24h": -0.1,
         "mcap_busd": 2.8,
         "top": [
           "Ondo Us Dollar Yield",
@@ -1249,18 +1249,18 @@
       {
         "id": "storage",
         "name": "Storage",
-        "chg24h": -0.4,
+        "chg24h": -0.2,
         "mcap_busd": 1.3,
         "top": [
-          "Bittorrent",
           "Filecoin",
+          "Bittorrent",
           "Arweave"
         ]
       },
       {
         "id": "wallets",
         "name": "Wallets",
-        "chg24h": -0.7,
+        "chg24h": -0.8,
         "mcap_busd": 1.9,
         "top": [
           "Kaspa",
@@ -1271,8 +1271,8 @@
       {
         "id": "base-native",
         "name": "Base Native",
-        "chg24h": -1.0,
-        "mcap_busd": 100.3,
+        "chg24h": -1.1,
+        "mcap_busd": 100.1,
         "top": [
           "Usd Coin",
           "Usds",
@@ -1283,7 +1283,7 @@
         "id": "trump-affiliated-tokens",
         "name": "Trump-Affiliated",
         "chg24h": -1.3,
-        "mcap_busd": 2.5,
+        "mcap_busd": 2.4,
         "top": [
           "Usd1 Wlfi",
           "Official Trump",
@@ -1293,7 +1293,7 @@
       {
         "id": "privacy-blockchain",
         "name": "Privacy Blockchain",
-        "chg24h": -1.5,
+        "chg24h": -1.4,
         "mcap_busd": 5.7,
         "top": [
           "Canton Network",
@@ -1302,23 +1302,18 @@
         ]
       },
       {
-        "id": "gambling",
-        "name": "Gambling (GambleFi)",
-        "chg24h": -1.7,
-        "mcap_busd": 1.8,
+        "id": "gaming",
+        "name": "Gaming (GameFi)",
+        "chg24h": -1.8,
+        "mcap_busd": 2.4,
         "top": [
-          "Rain",
-          "Shuffle 2",
-          "Rollbit Coin"
+          "Beam 2",
+          "Floki",
+          "Geodnet"
         ]
       }
     ],
     "global_history": [
-      {
-        "t": 1797303679,
-        "btc_dom": 53.7,
-        "total3": 614168578677.9083
-      },
       {
         "t": 1797307279,
         "btc_dom": 53.7,
@@ -2213,6 +2208,11 @@
         "t": 1797883282,
         "btc_dom": 52.9,
         "total3": 619375816124.6102
+      },
+      {
+        "t": 1797886887,
+        "btc_dom": 53.0,
+        "total3": 617041585551.4834
       }
     ],
     "rotation": {
@@ -2220,21 +2220,38 @@
       "text": "Most altcoins beat BTC this week and are rising, while BTC dominance is flat or falling.",
       "btc_7d": -2.4,
       "alt_median_7d": 2.1,
-      "btc_dom_7d_change": -0.8,
+      "btc_dom_7d_change": -0.7,
       "how": "Compares the median 7 day move of all scanned altcoins with BTC, plus the 7 day change in BTC dominance once a week of history is stored."
     },
     "sector_coins": [
       {
-        "symbol": "BTT",
-        "name": "BitTorrent",
+        "symbol": "FIL",
+        "name": "Filecoin",
         "sector": "Storage",
-        "mcap_musd": 381,
+        "mcap_musd": 384,
         "rank": 103,
-        "price": 3.93349e-07,
+        "price": 0.446825,
         "binance_days": null,
         "binance_days_min": null,
         "facts": [
-          "In Storage, a sector down 0.4% today.",
+          "In Storage, a sector down 0.2% today.",
+          "-13% over 30 days, +13% over 7 days."
+        ],
+        "risks": [
+          "Only 44% of supply circulating, so unlocks can add selling."
+        ]
+      },
+      {
+        "symbol": "BTT",
+        "name": "BitTorrent",
+        "sector": "Storage",
+        "mcap_musd": 380,
+        "rank": 104,
+        "price": 3.92244e-07,
+        "binance_days": null,
+        "binance_days_min": null,
+        "facts": [
+          "In Storage, a sector down 0.2% today.",
           "+31% over 30 days, +4% over 7 days."
         ],
         "risks": [
@@ -2242,34 +2259,17 @@
         ]
       },
       {
-        "symbol": "FIL",
-        "name": "Filecoin",
-        "sector": "Storage",
-        "mcap_musd": 380,
-        "rank": 104,
-        "price": 0.441446,
-        "binance_days": null,
-        "binance_days_min": null,
-        "facts": [
-          "In Storage, a sector down 0.4% today.",
-          "-14% over 30 days, +12% over 7 days."
-        ],
-        "risks": [
-          "Only 44% of supply circulating, so unlocks can add selling."
-        ]
-      },
-      {
         "symbol": "AR",
         "name": "Arweave",
         "sector": "Storage",
         "mcap_musd": 131,
-        "rank": 183,
-        "price": 2.0,
+        "rank": 182,
+        "price": 1.99,
         "binance_days": null,
         "binance_days_min": null,
         "facts": [
-          "In Storage, a sector down 0.4% today.",
-          "-12% over 30 days, +6% over 7 days."
+          "In Storage, a sector down 0.2% today.",
+          "-11% over 30 days, +7% over 7 days."
         ],
         "risks": [
           "No standout risk in this data, which is not the same as safe."
@@ -2280,13 +2280,13 @@
         "name": "Walrus",
         "sector": "Storage",
         "mcap_musd": 52,
-        "rank": 353,
-        "price": 0.01919869,
+        "rank": 356,
+        "price": 0.01924778,
         "binance_days": null,
         "binance_days_min": null,
         "facts": [
-          "In Storage, a sector down 0.4% today.",
-          "-12% over 30 days, +2% over 7 days."
+          "In Storage, a sector down 0.2% today.",
+          "-12% over 30 days, +3% over 7 days."
         ],
         "risks": [
           "Small cap: thin order books and large swings.",
