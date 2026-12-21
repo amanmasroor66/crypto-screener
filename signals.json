@@ -1,14 +1,14 @@
 {
-  "generated_utc": "2026-12-21 05:01",
+  "generated_utc": "2026-12-21 05:58",
   "scanned": 47,
   "market": {
     "BTC": {
-      "price": 45681.65,
+      "price": 45751.4,
       "chg24h": -1.486
     },
     "ETH": {
-      "price": 1509.69,
-      "chg24h": -2.166
+      "price": 1513.96,
+      "chg24h": -2.099
     }
   },
   "signals": [],
@@ -639,39 +639,31 @@
         "symbol": "STRK",
         "name": "Starknet",
         "rank": 101,
-        "ch24": 20.0,
+        "ch24": 13.0,
         "on_binance": true,
         "note": "Many people are searching for it on CoinGecko right now. That is attention, not quality, and attention often peaks near a top."
+      },
+      {
+        "symbol": "GEN",
+        "name": "GenLayer",
+        "rank": 716,
+        "ch24": 22.6,
+        "on_binance": false,
+        "note": "Many people are searching for it on CoinGecko right now. That is attention, not quality, and attention often peaks near a top. It is a small coin (rank 716), so moves both ways are violent. Not in this screener's Binance list, so none of the checks here apply."
       },
       {
         "symbol": "BTC",
         "name": "Bitcoin",
         "rank": 1,
-        "ch24": -1.6,
+        "ch24": -1.4,
         "on_binance": true,
         "note": "Many people are searching for it on CoinGecko right now. That is attention, not quality, and attention often peaks near a top."
       },
       {
-        "symbol": "ONDO",
-        "name": "Ondo",
-        "rank": 69,
-        "ch24": -13.5,
-        "on_binance": true,
-        "note": "Many people are searching for it on CoinGecko right now. That is attention, not quality, and attention often peaks near a top."
-      },
-      {
-        "symbol": "TAO",
-        "name": "Bittensor",
-        "rank": 39,
-        "ch24": -2.8,
-        "on_binance": true,
-        "note": "Many people are searching for it on CoinGecko right now. That is attention, not quality, and attention often peaks near a top."
-      },
-      {
-        "symbol": "ETH",
-        "name": "Ethereum",
-        "rank": 2,
-        "ch24": -2.3,
+        "symbol": "AAVE",
+        "name": "Aave",
+        "rank": 53,
+        "ch24": -1.1,
         "on_binance": true,
         "note": "Many people are searching for it on CoinGecko right now. That is attention, not quality, and attention often peaks near a top."
       },
@@ -679,17 +671,25 @@
         "symbol": "HYPE",
         "name": "Hyperliquid",
         "rank": 10,
-        "ch24": 2.4,
+        "ch24": 2.2,
         "on_binance": true,
         "note": "Many people are searching for it on CoinGecko right now. That is attention, not quality, and attention often peaks near a top."
       },
       {
-        "symbol": "LIT",
-        "name": "Lighter",
-        "rank": 84,
-        "ch24": -5.0,
-        "on_binance": false,
-        "note": "Many people are searching for it on CoinGecko right now. That is attention, not quality, and attention often peaks near a top. Not in this screener's Binance list, so none of the checks here apply."
+        "symbol": "PUMP",
+        "name": "Pump.fun",
+        "rank": 66,
+        "ch24": -3.6,
+        "on_binance": true,
+        "note": "Many people are searching for it on CoinGecko right now. That is attention, not quality, and attention often peaks near a top."
+      },
+      {
+        "symbol": "TAO",
+        "name": "Bittensor",
+        "rank": 39,
+        "ch24": -3.1,
+        "on_binance": true,
+        "note": "Many people are searching for it on CoinGecko right now. That is attention, not quality, and attention often peaks near a top."
       }
     ],
     "bottoms": [
@@ -811,44 +811,6 @@
         }
       },
       {
-        "drawdown_pct": 52,
-        "base_range_pct": 101,
-        "divergence": false,
-        "rsi_lows": null,
-        "div_days_ago": null,
-        "vol_pickup": 13.9,
-        "above20": true,
-        "base_low": 1.59,
-        "base_high": 3.199,
-        "score": 3.55,
-        "symbol": "EGLD",
-        "price": 2.755,
-        "note": "EGLD is 52% below its 6 month high and has moved in a 101% range for 30 days. No bullish divergence yet. Volume is picking up (13.9x its recent average). A bottom is only confirmed once price breaks above the base (3.199) on a daily close. Below the base low (1.59) the idea is wrong.",
-        "label": "Still swinging, no base yet",
-        "plan": {
-          "atr_pct": 9.0,
-          "resistance": [
-            2.83,
-            3.23,
-            3.44
-          ],
-          "support": [
-            2.61,
-            2.55,
-            2.472
-          ],
-          "trigger": 3.129,
-          "ma20": 2.02435,
-          "ma50": 2.4271000000000003,
-          "ma200": 3.1591000000000005,
-          "status": "No buy",
-          "entry_lo": null,
-          "entry_hi": null,
-          "stop": null,
-          "why": "No clear trend. A daily close above 3.129 (the 42 day high) on strong volume would make it a breakout signal."
-        }
-      },
-      {
         "drawdown_pct": 56,
         "base_range_pct": 52,
         "divergence": false,
@@ -884,6 +846,44 @@
           "stop": null,
           "why": "Downtrend. No buy zone until price closes back above the 50 day average (0.0313336) or breaks the 42 day high (0.0377)."
         }
+      },
+      {
+        "drawdown_pct": 53,
+        "base_range_pct": 52,
+        "divergence": false,
+        "rsi_lows": null,
+        "div_days_ago": null,
+        "vol_pickup": 2.3,
+        "above20": true,
+        "base_low": 0.003402,
+        "base_high": 0.005171,
+        "score": 3.34,
+        "symbol": "VET",
+        "price": 0.004643,
+        "note": "VET is 53% below its 6 month high and has moved in a 52% range for 30 days. No bullish divergence yet. Volume is picking up (2.3x its recent average). A bottom is only confirmed once price breaks above the base (0.005171) on a daily close. Below the base low (0.003402) the idea is wrong.",
+        "label": "Still swinging, no base yet",
+        "plan": {
+          "atr_pct": 6.1,
+          "resistance": [
+            0.004839,
+            0.005014,
+            0.005995
+          ],
+          "support": [
+            0.004517,
+            0.004408,
+            0.004286
+          ],
+          "trigger": 0.00537,
+          "ma20": 0.00408565,
+          "ma50": 0.00464818,
+          "ma200": 0.0056964550000000004,
+          "status": "No buy",
+          "entry_lo": null,
+          "entry_hi": null,
+          "stop": null,
+          "why": "Downtrend. No buy zone until price closes back above the 50 day average (0.00464818) or breaks the 42 day high (0.00537)."
+        }
       }
     ],
     "bottoms_tested": "Tested on 2.7 years of these coins, 30 days later: the classic pattern (bullish divergence plus a tight base) averaged 5% down and rose only 32% of the time, worse than a random coin (up 44% of the time). Buying after the break above the base was worse still. Catching bottoms has no edge in this data.",
@@ -910,28 +910,28 @@
       },
       {
         "source": "Cointelegraph",
-        "title": "Here\u2019s what happened in crypto today",
-        "link": "https://cointelegraph.com/news/what-happened-in-crypto-today?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound"
+        "title": "Microsoft accelerates post-quantum encryption development: Reuters",
+        "link": "https://cointelegraph.com/news/microsoft-speeds-up-post-quantum-encryption-overhaul-reuters?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound"
       },
       {
         "source": "Cointelegraph",
-        "title": "Microsoft accelerates post-quantum encryption development: Reuters",
-        "link": "https://cointelegraph.com/news/microsoft-speeds-up-post-quantum-encryption-overhaul-reuters?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound"
+        "title": "Ethereum wallets should be quantum-safe without moving funds in 2027",
+        "link": "https://cointelegraph.com/news/ethereum-wallets-should-be-quantum-safe-without-moving-funds-in-2027?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound"
       }
     ],
     "regime": {
       "mood": "Downtrend",
-      "breadth_pct": 17,
+      "breadth_pct": 16,
       "btc_above_50d": false,
       "btc_above_200d": false,
-      "summary": "The market is weak. BTC is below its 50 day average and below its 200 day average, and 17% of coins are above their 50 day average. Most breakouts fail even in good markets, so in a weak market protecting cash matters more than finding a winner. There is no signal today, so by the rules there is nothing to buy. Use the lists below to learn the market and build your own watchlist, not as buy tips. Should you invest at all? Only money you can afford to lose completely, and only after a few weeks of paper trading these signals."
+      "summary": "The market is weak. BTC is below its 50 day average and below its 200 day average, and 16% of coins are above their 50 day average. Most breakouts fail even in good markets, so in a weak market protecting cash matters more than finding a winner. There is no signal today, so by the rules there is nothing to buy. Use the lists below to learn the market and build your own watchlist, not as buy tips. Should you invest at all? Only money you can afford to lose completely, and only after a few weeks of paper trading these signals."
     },
     "global": {
-      "total_usd": 1700167267389.4243,
+      "total_usd": 1706377186091.3896,
       "btc_dom": 54.0,
-      "eth_dom": 10.8,
-      "total3_usd": 598094211810.4888,
-      "chg24h": -5.9
+      "eth_dom": 10.9,
+      "total3_usd": 599405007062.9066,
+      "chg24h": -5.7
     },
     "fng": {
       "value": 14,
@@ -1265,7 +1265,7 @@
       {
         "id": "timefi",
         "name": "TimeFi",
-        "chg24h": 5.2,
+        "chg24h": 4.6,
         "mcap_busd": 1.0,
         "top": [
           "Pieverse"
@@ -1274,7 +1274,7 @@
       {
         "id": "ai-applications",
         "name": "AI Applications",
-        "chg24h": 3.9,
+        "chg24h": 3.3,
         "mcap_busd": 3.3,
         "top": [
           "Venice Token",
@@ -1283,31 +1283,9 @@
         ]
       },
       {
-        "id": "sidechain",
-        "name": "SideChain",
-        "chg24h": 3.6,
-        "mcap_busd": 1.1,
-        "top": [
-          "Starknet",
-          "Blockstack",
-          "Gnosis"
-        ]
-      },
-      {
-        "id": "rollup",
-        "name": "Rollup",
-        "chg24h": 2.0,
-        "mcap_busd": 1.7,
-        "top": [
-          "Arbitrum",
-          "Starknet",
-          "Optimism"
-        ]
-      },
-      {
         "id": "decentralized-derivatives",
         "name": "Derivatives",
-        "chg24h": 1.8,
+        "chg24h": 1.5,
         "mcap_busd": 17.6,
         "top": [
           "Hyperliquid",
@@ -1318,7 +1296,7 @@
       {
         "id": "ai-agents",
         "name": "AI Agents",
-        "chg24h": 1.8,
+        "chg24h": 1.4,
         "mcap_busd": 2.8,
         "top": [
           "Venice Token",
@@ -1327,14 +1305,14 @@
         ]
       },
       {
-        "id": "privacy-blockchain",
-        "name": "Privacy Blockchain",
-        "chg24h": 1.5,
-        "mcap_busd": 5.8,
+        "id": "sidechain",
+        "name": "SideChain",
+        "chg24h": 1.4,
+        "mcap_busd": 1.1,
         "top": [
-          "Canton Network",
-          "Midnight 3",
-          "Beldex"
+          "Starknet",
+          "Blockstack",
+          "Gnosis"
         ]
       },
       {
@@ -1347,14 +1325,31 @@
           "Falcon Finance",
           "Unity Usd"
         ]
+      },
+      {
+        "id": "decentralized-perpetuals",
+        "name": "Perpetuals",
+        "chg24h": 0.9,
+        "mcap_busd": 19.9,
+        "top": [
+          "Hyperliquid",
+          "Aster 2",
+          "Jupiter Exchange Solana"
+        ]
+      },
+      {
+        "id": "privacy-blockchain",
+        "name": "Privacy Blockchain",
+        "chg24h": 0.4,
+        "mcap_busd": 5.8,
+        "top": [
+          "Canton Network",
+          "Midnight 3",
+          "Beldex"
+        ]
       }
     ],
     "global_history": [
-      {
-        "t": 1797249682,
-        "btc_dom": 54.9,
-        "total3": 597625662184.6041
-      },
       {
         "t": 1797253274,
         "btc_dom": 54.9,
@@ -2249,6 +2244,11 @@
         "t": 1797829284,
         "btc_dom": 54.0,
         "total3": 598094211810.4888
+      },
+      {
+        "t": 1797832735,
+        "btc_dom": 54.0,
+        "total3": 599405007062.9066
       }
     ],
     "rotation": {
@@ -2261,55 +2261,73 @@
     },
     "sector_coins": [
       {
-        "symbol": "STRK",
-        "name": "Starknet",
-        "sector": "SideChain",
-        "mcap_musd": 449,
-        "rank": 101,
-        "price": 0.055612,
-        "binance_days": null,
-        "binance_days_min": 220,
+        "symbol": "HYPE",
+        "name": "Hyperliquid",
+        "sector": "Derivatives",
+        "mcap_musd": 15804,
+        "rank": 10,
+        "price": 67.17,
+        "binance_days": 88,
+        "binance_days_min": null,
         "facts": [
-          "In SideChain, a sector up 3.6% today.",
-          "+95% over 30 days, +41% over 7 days.",
-          "Daily trend: uptrend."
+          "In Derivatives, a sector up 1.5% today.",
+          "+18% over 30 days, +11% over 7 days.",
+          "Daily trend: downtrend."
+        ],
+        "risks": [
+          "Only 24% of supply circulating, so unlocks can add selling.",
+          "Below its 50 day average: the trend is still down."
+        ]
+      },
+      {
+        "symbol": "LIT",
+        "name": "Lighter",
+        "sector": "Derivatives",
+        "mcap_musd": 622,
+        "rank": 83,
+        "price": 2.49,
+        "binance_days": null,
+        "binance_days_min": null,
+        "facts": [
+          "In Derivatives, a sector up 1.5% today.",
+          "+12% over 30 days, +16% over 7 days."
+        ],
+        "risks": [
+          "Only 25% of supply circulating, so unlocks can add selling."
+        ]
+      },
+      {
+        "symbol": "PENDLE",
+        "name": "Pendle",
+        "sector": "Derivatives",
+        "mcap_musd": 159,
+        "rank": 164,
+        "price": 0.912745,
+        "binance_days": null,
+        "binance_days_min": null,
+        "facts": [
+          "In Derivatives, a sector up 1.5% today.",
+          "-26% over 30 days, -4% over 7 days."
         ],
         "risks": [
           "No standout risk in this data, which is not the same as safe."
         ]
       },
       {
-        "symbol": "STX",
-        "name": "Stacks",
-        "sector": "SideChain",
-        "mcap_musd": 365,
-        "rank": 108,
-        "price": 0.193068,
+        "symbol": "AWE",
+        "name": "AWE Network",
+        "sector": "Derivatives",
+        "mcap_musd": 79,
+        "rank": 273,
+        "price": 0.04057678,
         "binance_days": null,
         "binance_days_min": null,
         "facts": [
-          "In SideChain, a sector up 3.6% today.",
-          "-17% over 30 days, -3% over 7 days."
+          "In Derivatives, a sector up 1.5% today.",
+          "-23% over 30 days, +1% over 7 days."
         ],
         "risks": [
-          "No standout risk in this data, which is not the same as safe."
-        ]
-      },
-      {
-        "symbol": "GNO",
-        "name": "Gnosis",
-        "sector": "SideChain",
-        "mcap_musd": 178,
-        "rank": 153,
-        "price": 67.38,
-        "binance_days": null,
-        "binance_days_min": null,
-        "facts": [
-          "In SideChain, a sector up 3.6% today.",
-          "-23% over 30 days, -6% over 7 days."
-        ],
-        "risks": [
-          "No standout risk in this data, which is not the same as safe."
+          "Small cap: thin order books and large swings."
         ]
       }
     ]
@@ -2327,7 +2345,6 @@
     "DODO",
     "DOGE",
     "EDEN",
-    "EGLD",
     "EIGEN",
     "ENA",
     "ETH",
@@ -2365,7 +2382,7 @@
   ],
   "universe": {
     "top100_on_binance": 36,
-    "total": 47,
+    "total": 46,
     "rule": "Top 100 coins by market cap with at least $2M daily volume on Binance, plus any pair over $5M"
   },
   "last_brief_date": "2026-12-21"
