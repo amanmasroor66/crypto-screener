@@ -1,14 +1,14 @@
 {
-  "generated_utc": "2026-12-22 00:01",
-  "scanned": 48,
+  "generated_utc": "2026-12-22 01:01",
+  "scanned": 47,
   "market": {
     "BTC": {
-      "price": 45045.33,
-      "chg24h": -3.041
+      "price": 44969.19,
+      "chg24h": -2.223
     },
     "ETH": {
-      "price": 1486.94,
-      "chg24h": -3.578
+      "price": 1482.66,
+      "chg24h": -2.663
     }
   },
   "signals": [],
@@ -642,8 +642,8 @@
       {
         "symbol": "ONDO",
         "name": "Ondo",
-        "rank": 75,
-        "ch24": -21.6,
+        "rank": 71,
+        "ch24": -15.2,
         "on_binance": true,
         "note": "Many people are searching for it on CoinGecko right now. That is attention, not quality, and attention often peaks near a top."
       },
@@ -651,23 +651,39 @@
         "symbol": "BTC",
         "name": "Bitcoin",
         "rank": 1,
-        "ch24": -3.0,
+        "ch24": -2.0,
         "on_binance": true,
         "note": "Many people are searching for it on CoinGecko right now. That is attention, not quality, and attention often peaks near a top."
-      },
-      {
-        "symbol": "AERO",
-        "name": "Aero",
-        "rank": 117,
-        "ch24": -5.9,
-        "on_binance": false,
-        "note": "Many people are searching for it on CoinGecko right now. That is attention, not quality, and attention often peaks near a top. Not in this screener's Binance list, so none of the checks here apply."
       },
       {
         "symbol": "SOL",
         "name": "Solana",
         "rank": 7,
-        "ch24": -2.4,
+        "ch24": -1.5,
+        "on_binance": true,
+        "note": "Many people are searching for it on CoinGecko right now. That is attention, not quality, and attention often peaks near a top."
+      },
+      {
+        "symbol": "STRK",
+        "name": "Starknet",
+        "rank": 102,
+        "ch24": -10.3,
+        "on_binance": true,
+        "note": "Many people are searching for it on CoinGecko right now. That is attention, not quality, and attention often peaks near a top."
+      },
+      {
+        "symbol": "GEN",
+        "name": "GenLayer",
+        "rank": 646,
+        "ch24": 25.5,
+        "on_binance": false,
+        "note": "Many people are searching for it on CoinGecko right now. That is attention, not quality, and attention often peaks near a top. It is a small coin (rank 646), so moves both ways are violent. Not in this screener's Binance list, so none of the checks here apply."
+      },
+      {
+        "symbol": "HYPE",
+        "name": "Hyperliquid",
+        "rank": 10,
+        "ch24": -2.7,
         "on_binance": true,
         "note": "Many people are searching for it on CoinGecko right now. That is attention, not quality, and attention often peaks near a top."
       },
@@ -675,23 +691,7 @@
         "symbol": "VVV",
         "name": "Venice Token",
         "rank": 52,
-        "ch24": -6.7,
-        "on_binance": false,
-        "note": "Many people are searching for it on CoinGecko right now. That is attention, not quality, and attention often peaks near a top. Not in this screener's Binance list, so none of the checks here apply."
-      },
-      {
-        "symbol": "UNI",
-        "name": "Uniswap",
-        "rank": 29,
-        "ch24": -2.8,
-        "on_binance": true,
-        "note": "Many people are searching for it on CoinGecko right now. That is attention, not quality, and attention often peaks near a top."
-      },
-      {
-        "symbol": "PENDLE",
-        "name": "Pendle",
-        "rank": 164,
-        "ch24": -0.2,
+        "ch24": -5.9,
         "on_binance": false,
         "note": "Many people are searching for it on CoinGecko right now. That is attention, not quality, and attention often peaks near a top. Not in this screener's Binance list, so none of the checks here apply."
       }
@@ -899,6 +899,16 @@
     "news": [
       {
         "source": "Cointelegraph",
+        "title": "Bitcoin wallet provider Casa warns of phishing after customer data breach",
+        "link": "https://cointelegraph.com/news/bitcoin-wallet-provider-casa-warns-of-phishing-after-customer-data-breach?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound"
+      },
+      {
+        "source": "Cointelegraph",
+        "title": "Bangladesh banks begin restoring online services after cyberattack fears",
+        "link": "https://cointelegraph.com/news/bangladesh-banks-begin-restoring-online-services-after-cyberattack-fears?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound"
+      },
+      {
+        "source": "Cointelegraph",
         "title": "Bank cyber incidents double in Europe as ECB flags AI, crypto risks",
         "link": "https://cointelegraph.com/news/bank-cyber-incidents-double-europe-ecb-flags-ai-crypto-risks?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound"
       },
@@ -916,31 +926,21 @@
         "source": "Cointelegraph",
         "title": "AI models cast doubt on agentic payments gaining traction in 2027",
         "link": "https://cointelegraph.com/news/ai-models-cast-doubt-agentic-payments-traction-2027?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound"
-      },
-      {
-        "source": "Cointelegraph",
-        "title": "JPMorgan extends blockchain deposit services to Japanese lenders: Report",
-        "link": "https://cointelegraph.com/news/jpmorgan-extends-blockchain-deposit-services-japanese-lenders?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound"
-      },
-      {
-        "source": "Cointelegraph",
-        "title": "BlackRock, VanEck funds rank highest in Solana token risk assessment",
-        "link": "https://cointelegraph.com/news/blackrock-vaneck-funds-rank-highest-solana-token-risk-assessment?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound"
       }
     ],
     "regime": {
       "mood": "Downtrend",
-      "breadth_pct": 17,
+      "breadth_pct": 18,
       "btc_above_50d": false,
       "btc_above_200d": false,
-      "summary": "The market is weak. BTC is below its 50 day average and below its 200 day average, and 17% of coins are above their 50 day average. Most breakouts fail even in good markets, so in a weak market protecting cash matters more than finding a winner. There is no signal today, so by the rules there is nothing to buy. Use the lists below to learn the market and build your own watchlist, not as buy tips. Should you invest at all? Only money you can afford to lose completely, and only after a few weeks of paper trading these signals."
+      "summary": "The market is weak. BTC is below its 50 day average and below its 200 day average, and 18% of coins are above their 50 day average. Most breakouts fail even in good markets, so in a weak market protecting cash matters more than finding a winner. There is no signal today, so by the rules there is nothing to buy. Use the lists below to learn the market and build your own watchlist, not as buy tips. Should you invest at all? Only money you can afford to lose completely, and only after a few weeks of paper trading these signals."
     },
     "global": {
-      "total_usd": 1706108182131.4329,
-      "btc_dom": 53.0,
+      "total_usd": 1705580326244.572,
+      "btc_dom": 53.1,
       "eth_dom": 10.6,
-      "total3_usd": 619678365229.8734,
-      "chg24h": -3.0
+      "total3_usd": 618757312145.6663,
+      "chg24h": -3.8
     },
     "fng": {
       "value": 12,
@@ -1271,19 +1271,10 @@
     "near_support_note": "Not a buy signal. In our backtests, buying bounces at support did no better than random entries, so this list is for watching only. A daily close below the support means it broke.",
     "sectors": [
       {
-        "id": "timefi",
-        "name": "TimeFi",
-        "chg24h": 1.9,
-        "mcap_busd": 1.1,
-        "top": [
-          "Pieverse"
-        ]
-      },
-      {
         "id": "privacy-blockchain",
         "name": "Privacy Blockchain",
-        "chg24h": 1.5,
-        "mcap_busd": 5.9,
+        "chg24h": 1.1,
+        "mcap_busd": 5.8,
         "top": [
           "Canton Network",
           "Midnight 3",
@@ -1302,6 +1293,37 @@
         ]
       },
       {
+        "id": "timefi",
+        "name": "TimeFi",
+        "chg24h": 0.5,
+        "mcap_busd": 1.0,
+        "top": [
+          "Pieverse"
+        ]
+      },
+      {
+        "id": "yield-bearing-tokens",
+        "name": "Yield-Bearing Tokens",
+        "chg24h": 0.2,
+        "mcap_busd": 2.8,
+        "top": [
+          "Ondo Us Dollar Yield",
+          "Susdai",
+          "Savings Usdd"
+        ]
+      },
+      {
+        "id": "wallets",
+        "name": "Wallets",
+        "chg24h": 0.1,
+        "mcap_busd": 1.9,
+        "top": [
+          "Kaspa",
+          "Beldex",
+          "Backpack"
+        ]
+      },
+      {
         "id": "synthetic-dollar",
         "name": "Synthetic Dollar",
         "chg24h": -0.1,
@@ -1313,56 +1335,29 @@
         ]
       },
       {
-        "id": "yield-bearing-tokens",
-        "name": "Yield-Bearing Tokens",
-        "chg24h": -0.1,
-        "mcap_busd": 2.8,
+        "id": "crypto-card-issuer",
+        "name": "Crypto Card Issuer",
+        "chg24h": -0.3,
+        "mcap_busd": 2.2,
         "top": [
-          "Ondo Us Dollar Yield",
-          "Susdai",
-          "Savings Usdd"
-        ]
-      },
-      {
-        "id": "wallets",
-        "name": "Wallets",
-        "chg24h": -0.1,
-        "mcap_busd": 1.9,
-        "top": [
-          "Kaspa",
-          "Beldex",
-          "Backpack"
+          "Crypto Com Chain",
+          "Nexo",
+          "Wirex"
         ]
       },
       {
         "id": "base-native",
         "name": "Base Native",
-        "chg24h": -0.8,
-        "mcap_busd": 100.2,
+        "chg24h": -0.7,
+        "mcap_busd": 100.1,
         "top": [
           "Usd Coin",
           "Usds",
           "Chainlink"
         ]
-      },
-      {
-        "id": "payment-solutions",
-        "name": "Payment Solutions",
-        "chg24h": -0.9,
-        "mcap_busd": 1.2,
-        "top": [
-          "Dash",
-          "Stable 2",
-          "Zebec Network"
-        ]
       }
     ],
     "global_history": [
-      {
-        "t": 1797318079,
-        "btc_dom": 53.1,
-        "total3": 608713636154.3671
-      },
       {
         "t": 1797321677,
         "btc_dom": 53.3,
@@ -2257,14 +2252,19 @@
         "t": 1797897684,
         "btc_dom": 53.0,
         "total3": 619678365229.8734
+      },
+      {
+        "t": 1797901283,
+        "btc_dom": 53.1,
+        "total3": 618757312145.6663
       }
     ],
     "rotation": {
       "state": "ALT ROTATION ACTIVE",
       "text": "Most altcoins beat BTC this week and are rising, while BTC dominance is flat or falling.",
       "btc_7d": -1.5,
-      "alt_median_7d": 4.3,
-      "btc_dom_7d_change": -0.1,
+      "alt_median_7d": 5.2,
+      "btc_dom_7d_change": -0.2,
       "how": "Compares the median 7 day move of all scanned altcoins with BTC, plus the 7 day change in BTC dominance once a week of history is stored."
     },
     "sector_coins": [
@@ -2272,14 +2272,14 @@
         "symbol": "NIGHT",
         "name": "Midnight",
         "sector": "Privacy Blockchain",
-        "mcap_musd": 665,
+        "mcap_musd": 657,
         "rank": 79,
-        "price": 0.04006321,
+        "price": 0.03956935,
         "binance_days": null,
         "binance_days_min": null,
         "facts": [
-          "In Privacy Blockchain, a sector up 1.5% today.",
-          "-10% over 30 days, +15% over 7 days."
+          "In Privacy Blockchain, a sector up 1.1% today.",
+          "-11% over 30 days, +15% over 7 days."
         ],
         "risks": [
           "No standout risk in this data, which is not the same as safe."
@@ -2290,13 +2290,13 @@
         "name": "Injective",
         "sector": "Privacy Blockchain",
         "mcap_musd": 491,
-        "rank": 96,
+        "rank": 95,
         "price": 4.91,
         "binance_days": null,
         "binance_days_min": 220,
         "facts": [
-          "In Privacy Blockchain, a sector up 1.5% today.",
-          "-18% over 30 days, +7% over 7 days.",
+          "In Privacy Blockchain, a sector up 1.1% today.",
+          "-18% over 30 days, +6% over 7 days.",
           "Daily trend: downtrend."
         ],
         "risks": [
@@ -2307,14 +2307,14 @@
         "symbol": "STRK",
         "name": "Starknet",
         "sector": "Privacy Blockchain",
-        "mcap_musd": 394,
+        "mcap_musd": 389,
         "rank": 102,
-        "price": 0.04873672,
+        "price": 0.048143,
         "binance_days": null,
         "binance_days_min": 220,
         "facts": [
-          "In Privacy Blockchain, a sector up 1.5% today.",
-          "+62% over 30 days, +18% over 7 days.",
+          "In Privacy Blockchain, a sector up 1.1% today.",
+          "+60% over 30 days, +14% over 7 days.",
           "Daily trend: uptrend."
         ],
         "risks": [
@@ -2327,11 +2327,11 @@
         "sector": "Privacy Blockchain",
         "mcap_musd": 202,
         "rank": 138,
-        "price": 0.183076,
+        "price": 0.183099,
         "binance_days": null,
         "binance_days_min": null,
         "facts": [
-          "In Privacy Blockchain, a sector up 1.5% today.",
+          "In Privacy Blockchain, a sector up 1.1% today.",
           "-9% over 30 days, +4% over 7 days."
         ],
         "risks": [
@@ -2342,14 +2342,14 @@
         "symbol": "FIL",
         "name": "Filecoin",
         "sector": "Storage",
-        "mcap_musd": 386,
+        "mcap_musd": 384,
         "rank": 103,
-        "price": 0.448631,
+        "price": 0.446785,
         "binance_days": null,
         "binance_days_min": null,
         "facts": [
           "In Storage, a sector up 1.1% today.",
-          "-13% over 30 days, +18% over 7 days."
+          "-14% over 30 days, +19% over 7 days."
         ],
         "risks": [
           "Only 44% of supply circulating, so unlocks can add selling."
@@ -2361,7 +2361,7 @@
         "sector": "Storage",
         "mcap_musd": 381,
         "rank": 104,
-        "price": 3.93986e-07,
+        "price": 3.93885e-07,
         "binance_days": null,
         "binance_days_min": null,
         "facts": [
@@ -2376,14 +2376,14 @@
         "symbol": "AR",
         "name": "Arweave",
         "sector": "Storage",
-        "mcap_musd": 132,
-        "rank": 182,
-        "price": 2.01,
+        "mcap_musd": 131,
+        "rank": 183,
+        "price": 2.0,
         "binance_days": null,
         "binance_days_min": null,
         "facts": [
           "In Storage, a sector up 1.1% today.",
-          "-11% over 30 days, +10% over 7 days."
+          "-12% over 30 days, +10% over 7 days."
         ],
         "risks": [
           "No standout risk in this data, which is not the same as safe."
@@ -2395,12 +2395,12 @@
         "sector": "Storage",
         "mcap_musd": 53,
         "rank": 350,
-        "price": 0.01943593,
+        "price": 0.01938374,
         "binance_days": null,
         "binance_days_min": null,
         "facts": [
           "In Storage, a sector up 1.1% today.",
-          "-11% over 30 days, +8% over 7 days."
+          "-11% over 30 days, +7% over 7 days."
         ],
         "risks": [
           "Small cap: thin order books and large swings.",
@@ -2442,7 +2442,6 @@
     "PNUT",
     "PUMP",
     "QNT",
-    "RESOLV",
     "SHIB",
     "SKY",
     "SOL",
@@ -2460,7 +2459,7 @@
   ],
   "universe": {
     "top100_on_binance": 37,
-    "total": 47,
+    "total": 46,
     "rule": "Top 100 coins by market cap with at least $2M daily volume on Binance, plus any pair over $5M"
   },
   "last_brief_date": "2026-12-21"
