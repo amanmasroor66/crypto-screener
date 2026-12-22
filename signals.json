@@ -1,14 +1,14 @@
 {
-  "generated_utc": "2026-12-22 01:01",
+  "generated_utc": "2026-12-22 02:01",
   "scanned": 47,
   "market": {
     "BTC": {
-      "price": 44969.19,
-      "chg24h": -2.223
+      "price": 45071.78,
+      "chg24h": -2.199
     },
     "ETH": {
-      "price": 1482.66,
-      "chg24h": -2.663
+      "price": 1488.25,
+      "chg24h": -2.015
     }
   },
   "signals": [],
@@ -642,24 +642,8 @@
       {
         "symbol": "ONDO",
         "name": "Ondo",
-        "rank": 71,
-        "ch24": -15.2,
-        "on_binance": true,
-        "note": "Many people are searching for it on CoinGecko right now. That is attention, not quality, and attention often peaks near a top."
-      },
-      {
-        "symbol": "BTC",
-        "name": "Bitcoin",
-        "rank": 1,
-        "ch24": -2.0,
-        "on_binance": true,
-        "note": "Many people are searching for it on CoinGecko right now. That is attention, not quality, and attention often peaks near a top."
-      },
-      {
-        "symbol": "SOL",
-        "name": "Solana",
-        "rank": 7,
-        "ch24": -1.5,
+        "rank": 74,
+        "ch24": -17.0,
         "on_binance": true,
         "note": "Many people are searching for it on CoinGecko right now. That is attention, not quality, and attention often peaks near a top."
       },
@@ -667,33 +651,49 @@
         "symbol": "STRK",
         "name": "Starknet",
         "rank": 102,
-        "ch24": -10.3,
+        "ch24": -10.6,
+        "on_binance": true,
+        "note": "Many people are searching for it on CoinGecko right now. That is attention, not quality, and attention often peaks near a top."
+      },
+      {
+        "symbol": "SOL",
+        "name": "Solana",
+        "rank": 7,
+        "ch24": -2.3,
         "on_binance": true,
         "note": "Many people are searching for it on CoinGecko right now. That is attention, not quality, and attention often peaks near a top."
       },
       {
         "symbol": "GEN",
         "name": "GenLayer",
-        "rank": 646,
-        "ch24": 25.5,
+        "rank": 594,
+        "ch24": 37.0,
         "on_binance": false,
-        "note": "Many people are searching for it on CoinGecko right now. That is attention, not quality, and attention often peaks near a top. It is a small coin (rank 646), so moves both ways are violent. Not in this screener's Binance list, so none of the checks here apply."
+        "note": "Many people are searching for it on CoinGecko right now. That is attention, not quality, and attention often peaks near a top. It is a small coin (rank 594), so moves both ways are violent. Not in this screener's Binance list, so none of the checks here apply."
       },
       {
         "symbol": "HYPE",
         "name": "Hyperliquid",
         "rank": 10,
-        "ch24": -2.7,
+        "ch24": -3.2,
         "on_binance": true,
         "note": "Many people are searching for it on CoinGecko right now. That is attention, not quality, and attention often peaks near a top."
       },
       {
-        "symbol": "VVV",
-        "name": "Venice Token",
-        "rank": 52,
-        "ch24": -5.9,
-        "on_binance": false,
-        "note": "Many people are searching for it on CoinGecko right now. That is attention, not quality, and attention often peaks near a top. Not in this screener's Binance list, so none of the checks here apply."
+        "symbol": "BTC",
+        "name": "Bitcoin",
+        "rank": 1,
+        "ch24": -2.2,
+        "on_binance": true,
+        "note": "Many people are searching for it on CoinGecko right now. That is attention, not quality, and attention often peaks near a top."
+      },
+      {
+        "symbol": "ZEC",
+        "name": "Zcash",
+        "rank": 11,
+        "ch24": -7.9,
+        "on_binance": true,
+        "note": "Many people are searching for it on CoinGecko right now. That is attention, not quality, and attention often peaks near a top."
       }
     ],
     "bottoms": [
@@ -936,11 +936,11 @@
       "summary": "The market is weak. BTC is below its 50 day average and below its 200 day average, and 18% of coins are above their 50 day average. Most breakouts fail even in good markets, so in a weak market protecting cash matters more than finding a winner. There is no signal today, so by the rules there is nothing to buy. Use the lists below to learn the market and build your own watchlist, not as buy tips. Should you invest at all? Only money you can afford to lose completely, and only after a few weeks of paper trading these signals."
     },
     "global": {
-      "total_usd": 1705580326244.572,
+      "total_usd": 1705553106698.7866,
       "btc_dom": 53.1,
-      "eth_dom": 10.6,
-      "total3_usd": 618757312145.6663,
-      "chg24h": -3.8
+      "eth_dom": 10.7,
+      "total3_usd": 618739713322.3875,
+      "chg24h": -3.1
     },
     "fng": {
       "value": 12,
@@ -1271,14 +1271,12 @@
     "near_support_note": "Not a buy signal. In our backtests, buying bounces at support did no better than random entries, so this list is for watching only. A daily close below the support means it broke.",
     "sectors": [
       {
-        "id": "privacy-blockchain",
-        "name": "Privacy Blockchain",
-        "chg24h": 1.1,
-        "mcap_busd": 5.8,
+        "id": "timefi",
+        "name": "TimeFi",
+        "chg24h": 1.7,
+        "mcap_busd": 1.1,
         "top": [
-          "Canton Network",
-          "Midnight 3",
-          "Beldex"
+          "Pieverse"
         ]
       },
       {
@@ -1293,18 +1291,31 @@
         ]
       },
       {
-        "id": "timefi",
-        "name": "TimeFi",
-        "chg24h": 0.5,
-        "mcap_busd": 1.0,
+        "id": "privacy-blockchain",
+        "name": "Privacy Blockchain",
+        "chg24h": 0.9,
+        "mcap_busd": 5.9,
         "top": [
-          "Pieverse"
+          "Canton Network",
+          "Midnight 3",
+          "Beldex"
+        ]
+      },
+      {
+        "id": "bitcoin-fork",
+        "name": "Bitcoin Fork",
+        "chg24h": 0.2,
+        "mcap_busd": 4.0,
+        "top": [
+          "Bitcoin Cash",
+          "Bitcoin Cash Sv",
+          "Ecash"
         ]
       },
       {
         "id": "yield-bearing-tokens",
         "name": "Yield-Bearing Tokens",
-        "chg24h": 0.2,
+        "chg24h": 0.1,
         "mcap_busd": 2.8,
         "top": [
           "Ondo Us Dollar Yield",
@@ -1335,21 +1346,10 @@
         ]
       },
       {
-        "id": "crypto-card-issuer",
-        "name": "Crypto Card Issuer",
-        "chg24h": -0.3,
-        "mcap_busd": 2.2,
-        "top": [
-          "Crypto Com Chain",
-          "Nexo",
-          "Wirex"
-        ]
-      },
-      {
         "id": "base-native",
         "name": "Base Native",
         "chg24h": -0.7,
-        "mcap_busd": 100.1,
+        "mcap_busd": 100.2,
         "top": [
           "Usd Coin",
           "Usds",
@@ -1358,11 +1358,6 @@
       }
     ],
     "global_history": [
-      {
-        "t": 1797321677,
-        "btc_dom": 53.3,
-        "total3": 610194562584.6119
-      },
       {
         "t": 1797325275,
         "btc_dom": 53.5,
@@ -2257,6 +2252,11 @@
         "t": 1797901283,
         "btc_dom": 53.1,
         "total3": 618757312145.6663
+      },
+      {
+        "t": 1797904882,
+        "btc_dom": 53.1,
+        "total3": 618739713322.3875
       }
     ],
     "rotation": {
@@ -2264,87 +2264,17 @@
       "text": "Most altcoins beat BTC this week and are rising, while BTC dominance is flat or falling.",
       "btc_7d": -1.5,
       "alt_median_7d": 5.2,
-      "btc_dom_7d_change": -0.2,
+      "btc_dom_7d_change": -0.4,
       "how": "Compares the median 7 day move of all scanned altcoins with BTC, plus the 7 day change in BTC dominance once a week of history is stored."
     },
     "sector_coins": [
       {
-        "symbol": "NIGHT",
-        "name": "Midnight",
-        "sector": "Privacy Blockchain",
-        "mcap_musd": 657,
-        "rank": 79,
-        "price": 0.03956935,
-        "binance_days": null,
-        "binance_days_min": null,
-        "facts": [
-          "In Privacy Blockchain, a sector up 1.1% today.",
-          "-11% over 30 days, +15% over 7 days."
-        ],
-        "risks": [
-          "No standout risk in this data, which is not the same as safe."
-        ]
-      },
-      {
-        "symbol": "INJ",
-        "name": "Injective",
-        "sector": "Privacy Blockchain",
-        "mcap_musd": 491,
-        "rank": 95,
-        "price": 4.91,
-        "binance_days": null,
-        "binance_days_min": 220,
-        "facts": [
-          "In Privacy Blockchain, a sector up 1.1% today.",
-          "-18% over 30 days, +6% over 7 days.",
-          "Daily trend: downtrend."
-        ],
-        "risks": [
-          "Below its 50 day average: the trend is still down."
-        ]
-      },
-      {
-        "symbol": "STRK",
-        "name": "Starknet",
-        "sector": "Privacy Blockchain",
-        "mcap_musd": 389,
-        "rank": 102,
-        "price": 0.048143,
-        "binance_days": null,
-        "binance_days_min": 220,
-        "facts": [
-          "In Privacy Blockchain, a sector up 1.1% today.",
-          "+60% over 30 days, +14% over 7 days.",
-          "Daily trend: uptrend."
-        ],
-        "risks": [
-          "No standout risk in this data, which is not the same as safe."
-        ]
-      },
-      {
-        "symbol": "XTZ",
-        "name": "Tezos",
-        "sector": "Privacy Blockchain",
-        "mcap_musd": 202,
-        "rank": 138,
-        "price": 0.183099,
-        "binance_days": null,
-        "binance_days_min": null,
-        "facts": [
-          "In Privacy Blockchain, a sector up 1.1% today.",
-          "-9% over 30 days, +4% over 7 days."
-        ],
-        "risks": [
-          "No standout risk in this data, which is not the same as safe."
-        ]
-      },
-      {
         "symbol": "FIL",
         "name": "Filecoin",
         "sector": "Storage",
-        "mcap_musd": 384,
+        "mcap_musd": 383,
         "rank": 103,
-        "price": 0.446785,
+        "price": 0.445512,
         "binance_days": null,
         "binance_days_min": null,
         "facts": [
@@ -2361,7 +2291,7 @@
         "sector": "Storage",
         "mcap_musd": 381,
         "rank": 104,
-        "price": 3.93885e-07,
+        "price": 3.92864e-07,
         "binance_days": null,
         "binance_days_min": null,
         "facts": [
@@ -2394,8 +2324,8 @@
         "name": "Walrus",
         "sector": "Storage",
         "mcap_musd": 53,
-        "rank": 350,
-        "price": 0.01938374,
+        "rank": 351,
+        "price": 0.01934617,
         "binance_days": null,
         "binance_days_min": null,
         "facts": [
@@ -2405,6 +2335,76 @@
         "risks": [
           "Small cap: thin order books and large swings.",
           "Only 54% of supply circulating, so unlocks can add selling."
+        ]
+      },
+      {
+        "symbol": "NIGHT",
+        "name": "Midnight",
+        "sector": "Privacy Blockchain",
+        "mcap_musd": 654,
+        "rank": 79,
+        "price": 0.03940503,
+        "binance_days": null,
+        "binance_days_min": null,
+        "facts": [
+          "In Privacy Blockchain, a sector up 0.9% today.",
+          "-11% over 30 days, +15% over 7 days."
+        ],
+        "risks": [
+          "No standout risk in this data, which is not the same as safe."
+        ]
+      },
+      {
+        "symbol": "INJ",
+        "name": "Injective",
+        "sector": "Privacy Blockchain",
+        "mcap_musd": 491,
+        "rank": 95,
+        "price": 4.91,
+        "binance_days": null,
+        "binance_days_min": 220,
+        "facts": [
+          "In Privacy Blockchain, a sector up 0.9% today.",
+          "-18% over 30 days, +6% over 7 days.",
+          "Daily trend: downtrend."
+        ],
+        "risks": [
+          "Below its 50 day average: the trend is still down."
+        ]
+      },
+      {
+        "symbol": "STRK",
+        "name": "Starknet",
+        "sector": "Privacy Blockchain",
+        "mcap_musd": 388,
+        "rank": 102,
+        "price": 0.04809094,
+        "binance_days": null,
+        "binance_days_min": 220,
+        "facts": [
+          "In Privacy Blockchain, a sector up 0.9% today.",
+          "+60% over 30 days, +12% over 7 days.",
+          "Daily trend: uptrend."
+        ],
+        "risks": [
+          "No standout risk in this data, which is not the same as safe."
+        ]
+      },
+      {
+        "symbol": "XTZ",
+        "name": "Tezos",
+        "sector": "Privacy Blockchain",
+        "mcap_musd": 200,
+        "rank": 139,
+        "price": 0.181515,
+        "binance_days": null,
+        "binance_days_min": null,
+        "facts": [
+          "In Privacy Blockchain, a sector up 0.9% today.",
+          "-10% over 30 days, +4% over 7 days."
+        ],
+        "risks": [
+          "No standout risk in this data, which is not the same as safe."
         ]
       }
     ]
