@@ -1,14 +1,14 @@
 {
-  "generated_utc": "2026-12-23 22:01",
-  "scanned": 53,
+  "generated_utc": "2026-12-23 23:01",
+  "scanned": 48,
   "market": {
     "BTC": {
-      "price": 46986.91,
-      "chg24h": -2.066
+      "price": 47013.07,
+      "chg24h": -3.46
     },
     "ETH": {
-      "price": 1520.39,
-      "chg24h": -1.815
+      "price": 1517.58,
+      "chg24h": -3.022
     }
   },
   "signals": [],
@@ -21,12 +21,12 @@
       "why": "Needs a daily close above 0.5186 on strong volume to trigger.",
       "symbol": "\u5e01\u5b89\u4eba\u751f",
       "pair": "\u5e01\u5b89\u4eba\u751fUSDT",
-      "qvol_musd": 2.3,
-      "chg24h": 2.2,
+      "qvol_musd": 2.2,
+      "chg24h": 1.6,
       "research": {
         "source": "CoinGecko + news RSS",
         "verified": true,
-        "mcap_musd": 537.1,
+        "mcap_musd": 535.4,
         "rank": 90,
         "ath_drop_pct": 40.0,
         "circulating_pct": 100.0,
@@ -572,42 +572,18 @@
     "new_listings": [],
     "trending": [
       {
-        "symbol": "TRUMP",
-        "name": "Official Trump",
-        "rank": 121,
-        "ch24": 0.5,
-        "on_binance": true,
-        "note": "Many people are searching for it on CoinGecko right now. That is attention, not quality, and attention often peaks near a top."
-      },
-      {
-        "symbol": "BTC",
-        "name": "Bitcoin",
-        "rank": 1,
-        "ch24": -2.3,
-        "on_binance": true,
-        "note": "Many people are searching for it on CoinGecko right now. That is attention, not quality, and attention often peaks near a top."
-      },
-      {
-        "symbol": "ONDO",
-        "name": "Ondo",
-        "rank": 71,
-        "ch24": 2.7,
-        "on_binance": true,
-        "note": "Many people are searching for it on CoinGecko right now. That is attention, not quality, and attention often peaks near a top."
-      },
-      {
         "symbol": "ZEC",
         "name": "Zcash",
         "rank": 11,
-        "ch24": -8.4,
+        "ch24": -12.2,
         "on_binance": true,
         "note": "Many people are searching for it on CoinGecko right now. That is attention, not quality, and attention often peaks near a top."
       },
       {
-        "symbol": "SOL",
-        "name": "Solana",
-        "rank": 7,
-        "ch24": -4.0,
+        "symbol": "HYPE",
+        "name": "Hyperliquid",
+        "rank": 10,
+        "ch24": -2.3,
         "on_binance": true,
         "note": "Many people are searching for it on CoinGecko right now. That is attention, not quality, and attention often peaks near a top."
       },
@@ -615,15 +591,39 @@
         "symbol": "VVV",
         "name": "Venice Token",
         "rank": 49,
-        "ch24": 5.4,
+        "ch24": 6.7,
         "on_binance": false,
         "note": "Many people are searching for it on CoinGecko right now. That is attention, not quality, and attention often peaks near a top. Not in this screener's Binance list, so none of the checks here apply."
       },
       {
-        "symbol": "TAO",
-        "name": "Bittensor",
-        "rank": 40,
-        "ch24": -2.3,
+        "symbol": "BTC",
+        "name": "Bitcoin",
+        "rank": 1,
+        "ch24": -3.7,
+        "on_binance": true,
+        "note": "Many people are searching for it on CoinGecko right now. That is attention, not quality, and attention often peaks near a top."
+      },
+      {
+        "symbol": "SOL",
+        "name": "Solana",
+        "rank": 7,
+        "ch24": -4.7,
+        "on_binance": true,
+        "note": "Many people are searching for it on CoinGecko right now. That is attention, not quality, and attention often peaks near a top."
+      },
+      {
+        "symbol": "XRP",
+        "name": "XRP",
+        "rank": 6,
+        "ch24": -2.2,
+        "on_binance": true,
+        "note": "Many people are searching for it on CoinGecko right now. That is attention, not quality, and attention often peaks near a top."
+      },
+      {
+        "symbol": "STRK",
+        "name": "Starknet",
+        "rank": 100,
+        "ch24": -0.9,
         "on_binance": true,
         "note": "Many people are searching for it on CoinGecko right now. That is attention, not quality, and attention often peaks near a top."
       }
@@ -865,17 +865,17 @@
     ],
     "regime": {
       "mood": "Downtrend",
-      "breadth_pct": 13,
+      "breadth_pct": 15,
       "btc_above_50d": false,
       "btc_above_200d": false,
-      "summary": "The market is weak. BTC is below its 50 day average and below its 200 day average, and 13% of coins are above their 50 day average. Most breakouts fail even in good markets, so in a weak market protecting cash matters more than finding a winner. There is no signal today, so by the rules there is nothing to buy. Use the lists below to learn the market and build your own watchlist, not as buy tips. Should you invest at all? Only money you can afford to lose completely, and only after a few weeks of paper trading these signals."
+      "summary": "The market is weak. BTC is below its 50 day average and below its 200 day average, and 15% of coins are above their 50 day average. Most breakouts fail even in good markets, so in a weak market protecting cash matters more than finding a winner. There is no signal today, so by the rules there is nothing to buy. Use the lists below to learn the market and build your own watchlist, not as buy tips. Should you invest at all? Only money you can afford to lose completely, and only after a few weeks of paper trading these signals."
     },
     "global": {
-      "total_usd": 1754619654850.6658,
+      "total_usd": 1752614968544.7708,
       "btc_dom": 53.7,
-      "eth_dom": 10.6,
-      "total3_usd": 626797658299.0515,
-      "chg24h": -3.0
+      "eth_dom": 10.5,
+      "total3_usd": 626073797700.2773,
+      "chg24h": -4.6
     },
     "fng": {
       "value": 10,
@@ -1019,35 +1019,6 @@
         "note": "DOGE is 0.9% above support at 0.05077, a recent swing low where buyers stepped in. Trend: downtrend. A daily close below 0.05077 breaks it."
       },
       {
-        "symbol": "POL",
-        "price": 0.0571,
-        "support": 0.05648,
-        "gap_pct": 1.1,
-        "trend": "Downtrend",
-        "ch30": -25.0,
-        "plan": {
-          "atr_pct": 5.3,
-          "resistance": [
-            0.06137,
-            0.06531,
-            0.0752
-          ],
-          "support": [
-            0.05532
-          ],
-          "trigger": 0.09016,
-          "ma20": 0.060277000000000004,
-          "ma50": 0.0733542,
-          "ma200": 0.08465674999999999,
-          "status": "No buy",
-          "entry_lo": null,
-          "entry_hi": null,
-          "stop": null,
-          "why": "Downtrend. No buy zone until price closes back above the 50 day average (0.0733542) or breaks the 42 day high (0.09016)."
-        },
-        "note": "POL is 1.1% above support at 0.05648, a recent swing low where buyers stepped in. Trend: downtrend. A daily close below 0.05648 breaks it."
-      },
-      {
         "symbol": "DASH",
         "price": 29.87,
         "support": 29.5,
@@ -1106,37 +1077,6 @@
           "why": "Downtrend. No buy zone until price closes back above the 50 day average (181.58) or breaks the 42 day high (226.5)."
         },
         "note": "TAO is 1.4% above support at 165.4, a recent swing low where buyers stepped in. Trend: downtrend. A daily close below 165.4 breaks it."
-      },
-      {
-        "symbol": "MMT",
-        "price": 0.1408,
-        "support": 0.1387,
-        "gap_pct": 1.51,
-        "trend": "Downtrend",
-        "ch30": -35.4,
-        "plan": {
-          "atr_pct": 17.1,
-          "resistance": [
-            0.1438,
-            0.156,
-            0.1691
-          ],
-          "support": [
-            0.1341,
-            0.1254,
-            0.1134
-          ],
-          "trigger": 0.3281,
-          "ma20": 0.11691,
-          "ma50": 0.141118,
-          "ma200": 0.157407,
-          "status": "No buy",
-          "entry_lo": null,
-          "entry_hi": null,
-          "stop": null,
-          "why": "Downtrend. No buy zone until price closes back above the 50 day average (0.141118) or breaks the 42 day high (0.3281)."
-        },
-        "note": "MMT is 1.5% above support at 0.1387, a recent swing low where buyers stepped in. Trend: downtrend. A daily close below 0.1387 breaks it."
       },
       {
         "symbol": "GRAM",
@@ -1198,6 +1138,68 @@
           "why": "Downtrend. No buy zone until price closes back above the 50 day average (100.884) or breaks the 42 day high (132.51)."
         },
         "note": "AAVE is 1.9% above support at 91.09, a recent swing low where buyers stepped in. Trend: downtrend. A daily close below 91.09 breaks it."
+      },
+      {
+        "symbol": "ARB",
+        "price": 0.1081,
+        "support": 0.1059,
+        "gap_pct": 2.08,
+        "trend": "Downtrend",
+        "ch30": -5.4,
+        "plan": {
+          "atr_pct": 7.1,
+          "resistance": [
+            0.1202,
+            0.1235,
+            0.1725
+          ],
+          "support": [
+            0.1059,
+            0.0943,
+            0.0892
+          ],
+          "trigger": 0.1759,
+          "ma20": 0.10395000000000001,
+          "ma50": 0.12187799999999999,
+          "ma200": 0.1237115,
+          "status": "No buy",
+          "entry_lo": null,
+          "entry_hi": null,
+          "stop": null,
+          "why": "Downtrend. No buy zone until price closes back above the 50 day average (0.121878) or breaks the 42 day high (0.1759)."
+        },
+        "note": "ARB is 2.1% above support at 0.1059, a recent swing low where buyers stepped in. Trend: downtrend. A daily close below 0.1059 breaks it."
+      },
+      {
+        "symbol": "WLD",
+        "price": 0.249,
+        "support": 0.243,
+        "gap_pct": 2.47,
+        "trend": "Downtrend",
+        "ch30": 5.0,
+        "plan": {
+          "atr_pct": 8.4,
+          "resistance": [
+            0.258,
+            0.2734,
+            0.3319
+          ],
+          "support": [
+            0.243,
+            0.233,
+            0.2221
+          ],
+          "trigger": 0.3247,
+          "ma20": 0.21394000000000002,
+          "ma50": 0.251498,
+          "ma200": 0.38787950000000004,
+          "status": "No buy",
+          "entry_lo": null,
+          "entry_hi": null,
+          "stop": null,
+          "why": "Downtrend. No buy zone until price closes back above the 50 day average (0.251498) or breaks the 42 day high (0.3247)."
+        },
+        "note": "WLD is 2.5% above support at 0.243, a recent swing low where buyers stepped in. Trend: downtrend. A daily close below 0.243 breaks it."
       }
     ],
     "near_support_note": "Not a buy signal. In our backtests, buying bounces at support did no better than random entries, so this list is for watching only. A daily close below the support means it broke.",
@@ -1205,7 +1207,7 @@
       {
         "id": "ai-applications",
         "name": "AI Applications",
-        "chg24h": 5.2,
+        "chg24h": 6.0,
         "mcap_busd": 3.5,
         "top": [
           "Venice Token",
@@ -1216,7 +1218,7 @@
       {
         "id": "ai-agents",
         "name": "AI Agents",
-        "chg24h": 4.7,
+        "chg24h": 4.9,
         "mcap_busd": 2.9,
         "top": [
           "Venice Token",
@@ -1227,21 +1229,10 @@
       {
         "id": "timefi",
         "name": "TimeFi",
-        "chg24h": 2.1,
+        "chg24h": 4.4,
         "mcap_busd": 1.1,
         "top": [
           "Pieverse"
-        ]
-      },
-      {
-        "id": "real-world-assets-rwa",
-        "name": "Real World Assets (RWA)",
-        "chg24h": 1.2,
-        "mcap_busd": 70.4,
-        "top": [
-          "Figure Heloc",
-          "Chainlink",
-          "Stellar"
         ]
       },
       {
@@ -1253,6 +1244,17 @@
           "Usd1 Wlfi",
           "Official Trump",
           "World Liberty Financial"
+        ]
+      },
+      {
+        "id": "wallets",
+        "name": "Wallets",
+        "chg24h": 0.2,
+        "mcap_busd": 1.9,
+        "top": [
+          "Kaspa",
+          "Beldex",
+          "Backpack"
         ]
       },
       {
@@ -1278,23 +1280,18 @@
         ]
       },
       {
-        "id": "wallets",
-        "name": "Wallets",
-        "chg24h": 0.0,
-        "mcap_busd": 1.9,
+        "id": "real-world-assets-rwa",
+        "name": "Real World Assets (RWA)",
+        "chg24h": -0.4,
+        "mcap_busd": 70.3,
         "top": [
-          "Kaspa",
-          "Beldex",
-          "Backpack"
+          "Figure Heloc",
+          "Chainlink",
+          "Stellar"
         ]
       }
     ],
     "global_history": [
-      {
-        "t": 1797490880,
-        "btc_dom": 53.4,
-        "total3": 620523964670.4822
-      },
       {
         "t": 1797494467,
         "btc_dom": 53.4,
@@ -2189,6 +2186,11 @@
         "t": 1798063288,
         "btc_dom": 53.7,
         "total3": 626797658299.0515
+      },
+      {
+        "t": 1798066878,
+        "btc_dom": 53.7,
+        "total3": 626073797700.2773
       }
     ],
     "rotation": {
@@ -2204,17 +2206,34 @@
         "symbol": "VIRTUAL",
         "name": "Virtuals Protocol",
         "sector": "AI Agents",
-        "mcap_musd": 204,
+        "mcap_musd": 203,
         "rank": 141,
-        "price": 0.309239,
+        "price": 0.30874,
         "binance_days": null,
         "binance_days_min": null,
         "facts": [
-          "In AI Agents, a sector up 4.7% today.",
-          "-18% over 30 days, +22% over 7 days."
+          "In AI Agents, a sector up 4.9% today.",
+          "-18% over 30 days, +23% over 7 days."
         ],
         "risks": [
           "No standout risk in this data, which is not the same as safe."
+        ]
+      },
+      {
+        "symbol": "KITE",
+        "name": "Kite",
+        "sector": "AI Agents",
+        "mcap_musd": 184,
+        "rank": 149,
+        "price": 0.061716,
+        "binance_days": null,
+        "binance_days_min": null,
+        "facts": [
+          "In AI Agents, a sector up 4.9% today.",
+          "-56% over 30 days, +7% over 7 days."
+        ],
+        "risks": [
+          "Only 30% of supply circulating, so unlocks can add selling."
         ]
       },
       {
@@ -2222,34 +2241,16 @@
         "name": "Artificial Superintelligence Alliance",
         "sector": "AI Agents",
         "mcap_musd": 184,
-        "rank": 149,
-        "price": 0.079484,
-        "binance_days": null,
-        "binance_days_min": 220,
-        "facts": [
-          "In AI Agents, a sector up 4.7% today.",
-          "-27% over 30 days, -0% over 7 days.",
-          "Daily trend: downtrend."
-        ],
-        "risks": [
-          "Below its 50 day average: the trend is still down."
-        ]
-      },
-      {
-        "symbol": "KITE",
-        "name": "Kite",
-        "sector": "AI Agents",
-        "mcap_musd": 182,
         "rank": 150,
-        "price": 0.060941,
+        "price": 0.079645,
         "binance_days": null,
         "binance_days_min": null,
         "facts": [
-          "In AI Agents, a sector up 4.7% today.",
-          "-56% over 30 days, +6% over 7 days."
+          "In AI Agents, a sector up 4.9% today.",
+          "-27% over 30 days, +0% over 7 days."
         ],
         "risks": [
-          "Only 30% of supply circulating, so unlocks can add selling."
+          "No standout risk in this data, which is not the same as safe."
         ]
       },
       {
@@ -2258,11 +2259,11 @@
         "sector": "AI Agents",
         "mcap_musd": 82,
         "rank": 259,
-        "price": 0.04219653,
+        "price": 0.04225513,
         "binance_days": null,
         "binance_days_min": null,
         "facts": [
-          "In AI Agents, a sector up 4.7% today.",
+          "In AI Agents, a sector up 4.9% today.",
           "-21% over 30 days, +1% over 7 days."
         ],
         "risks": [
@@ -2288,8 +2289,6 @@
     "ENA",
     "ETH",
     "ETHFI",
-    "FET",
-    "FIL",
     "GRAM",
     "HBAR",
     "HOME",
@@ -2298,12 +2297,10 @@
     "INJ",
     "LINK",
     "LTC",
-    "MMT",
     "NEAR",
     "ONDO",
     "PEPE",
     "PNUT",
-    "POL",
     "PUMP",
     "QNT",
     "RENDER",
@@ -2313,7 +2310,6 @@
     "SUI",
     "TAO",
     "TOWNS",
-    "TRUMP",
     "TRX",
     "UNI",
     "WLD",
@@ -2326,8 +2322,8 @@
     "\u5e01\u5b89\u4eba\u751f"
   ],
   "universe": {
-    "top100_on_binance": 43,
-    "total": 52,
+    "top100_on_binance": 41,
+    "total": 47,
     "rule": "Top 100 coins by market cap with at least $2M daily volume on Binance, plus any pair over $5M"
   },
   "last_brief_date": "2026-12-23"
