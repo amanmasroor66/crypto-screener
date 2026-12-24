@@ -1,14 +1,14 @@
 {
-  "generated_utc": "2026-12-24 07:01",
+  "generated_utc": "2026-12-24 08:01",
   "scanned": 43,
   "market": {
     "BTC": {
-      "price": 47635.63,
-      "chg24h": 0.663
+      "price": 47812.2,
+      "chg24h": 0.771
     },
     "ETH": {
-      "price": 1541.06,
-      "chg24h": 1.005
+      "price": 1554.01,
+      "chg24h": 1.675
     }
   },
   "signals": [
@@ -25,14 +25,14 @@
       "symbol": "SKY",
       "pair": "SKYUSDT",
       "qvol_musd": 6.3,
-      "chg24h": -0.5,
+      "chg24h": 1.5,
       "score": 3.8,
       "research": {
         "source": "CoinGecko + news RSS",
         "verified": true,
-        "mcap_musd": 1034.0,
+        "mcap_musd": 1044.2,
         "rank": 62,
-        "ath_drop_pct": 56.0,
+        "ath_drop_pct": 55.0,
         "circulating_pct": 99.0,
         "news": [],
         "flags": [],
@@ -599,34 +599,42 @@
     "new_listings": [],
     "trending": [
       {
-        "symbol": "BTC",
-        "name": "Bitcoin",
-        "rank": 1,
-        "ch24": 0.9,
-        "on_binance": true,
-        "note": "Many people are searching for it on CoinGecko right now. That is attention, not quality, and attention often peaks near a top."
+        "symbol": "VVV",
+        "name": "Venice Token",
+        "rank": 47,
+        "ch24": 10.8,
+        "on_binance": false,
+        "note": "Many people are searching for it on CoinGecko right now. That is attention, not quality, and attention often peaks near a top. Not in this screener's Binance list, so none of the checks here apply."
       },
       {
         "symbol": "HYPE",
         "name": "Hyperliquid",
         "rank": 10,
-        "ch24": 4.0,
+        "ch24": 3.6,
         "on_binance": true,
         "note": "Many people are searching for it on CoinGecko right now. That is attention, not quality, and attention often peaks near a top."
       },
       {
-        "symbol": "SOL",
-        "name": "Solana",
-        "rank": 7,
-        "ch24": 1.5,
+        "symbol": "BTC",
+        "name": "Bitcoin",
+        "rank": 1,
+        "ch24": 1.0,
         "on_binance": true,
         "note": "Many people are searching for it on CoinGecko right now. That is attention, not quality, and attention often peaks near a top."
       },
       {
-        "symbol": "ONDO",
-        "name": "Ondo",
-        "rank": 69,
-        "ch24": 7.0,
+        "symbol": "INIT",
+        "name": "Initia",
+        "rank": 335,
+        "ch24": 3.0,
+        "on_binance": false,
+        "note": "Many people are searching for it on CoinGecko right now. That is attention, not quality, and attention often peaks near a top. It is a small coin (rank 335), so moves both ways are violent. Not in this screener's Binance list, so none of the checks here apply."
+      },
+      {
+        "symbol": "HBAR",
+        "name": "Hedera",
+        "rank": 38,
+        "ch24": 1.6,
         "on_binance": true,
         "note": "Many people are searching for it on CoinGecko right now. That is attention, not quality, and attention often peaks near a top."
       },
@@ -634,25 +642,17 @@
         "symbol": "ETH",
         "name": "Ethereum",
         "rank": 2,
-        "ch24": 1.2,
+        "ch24": 1.6,
         "on_binance": true,
         "note": "Many people are searching for it on CoinGecko right now. That is attention, not quality, and attention often peaks near a top."
       },
       {
-        "symbol": "STRK",
-        "name": "Starknet",
-        "rank": 100,
-        "ch24": 1.3,
+        "symbol": "PEPE",
+        "name": "Pepe",
+        "rank": 48,
+        "ch24": 1.1,
         "on_binance": true,
         "note": "Many people are searching for it on CoinGecko right now. That is attention, not quality, and attention often peaks near a top."
-      },
-      {
-        "symbol": "PONS",
-        "name": "Pons",
-        "rank": 246,
-        "ch24": 4.2,
-        "on_binance": false,
-        "note": "Many people are searching for it on CoinGecko right now. That is attention, not quality, and attention often peaks near a top. Not in this screener's Binance list, so none of the checks here apply."
       }
     ],
     "bottoms": [
@@ -892,11 +892,11 @@
       "summary": "The market is weak. BTC is below its 50 day average and below its 200 day average, and 26% of coins are above their 50 day average. Most breakouts fail even in good markets, so in a weak market protecting cash matters more than finding a winner. Today there is 1 signal. If you act, act only on those: read the caution flags, size so a stop out costs about 1% of your capital, and note the sell level. Should you invest at all? Only money you can afford to lose completely, and only after a few weeks of paper trading these signals."
     },
     "global": {
-      "total_usd": 1772577827420.326,
+      "total_usd": 1781306557717.6628,
       "btc_dom": 53.9,
       "eth_dom": 10.6,
-      "total3_usd": 629504427281.2833,
-      "chg24h": -1.9
+      "total3_usd": 631449456693.8763,
+      "chg24h": -1.7
     },
     "fng": {
       "value": 13,
@@ -1232,7 +1232,7 @@
         "id": "ai-agents",
         "name": "AI Agents",
         "chg24h": 7.0,
-        "mcap_busd": 2.9,
+        "mcap_busd": 3.0,
         "top": [
           "Venice Token",
           "Virtual Protocol",
@@ -1240,9 +1240,20 @@
         ]
       },
       {
+        "id": "socialfi",
+        "name": "SocialFi",
+        "chg24h": 6.1,
+        "mcap_busd": 1.3,
+        "top": [
+          "Pump Fun",
+          "Swop 2",
+          "Project Galaxy"
+        ]
+      },
+      {
         "id": "ai-applications",
         "name": "AI Applications",
-        "chg24h": 5.7,
+        "chg24h": 5.9,
         "mcap_busd": 3.5,
         "top": [
           "Venice Token",
@@ -1251,21 +1262,10 @@
         ]
       },
       {
-        "id": "socialfi",
-        "name": "SocialFi",
-        "chg24h": 5.6,
-        "mcap_busd": 1.2,
-        "top": [
-          "Pump Fun",
-          "Swop 2",
-          "Project Galaxy"
-        ]
-      },
-      {
         "id": "automated-market-maker-amm",
         "name": "Automated Market Maker (AMM)",
-        "chg24h": 5.4,
-        "mcap_busd": 5.3,
+        "chg24h": 5.8,
+        "mcap_busd": 5.4,
         "top": [
           "Uniswap",
           "Pump Fun",
@@ -1275,7 +1275,7 @@
       {
         "id": "wallets",
         "name": "Wallets",
-        "chg24h": 4.0,
+        "chg24h": 3.8,
         "mcap_busd": 1.9,
         "top": [
           "Kaspa",
@@ -1286,8 +1286,8 @@
       {
         "id": "decentralized-derivatives",
         "name": "Derivatives",
-        "chg24h": 3.8,
-        "mcap_busd": 17.9,
+        "chg24h": 3.5,
+        "mcap_busd": 18.0,
         "top": [
           "Hyperliquid",
           "Lighter",
@@ -1297,8 +1297,8 @@
       {
         "id": "decentralized-perpetuals",
         "name": "Perpetuals",
-        "chg24h": 3.6,
-        "mcap_busd": 20.2,
+        "chg24h": 3.4,
+        "mcap_busd": 20.3,
         "top": [
           "Hyperliquid",
           "Aster 2",
@@ -1308,8 +1308,8 @@
       {
         "id": "artificial-intelligence",
         "name": "Artificial Intelligence (AI)",
-        "chg24h": 3.4,
-        "mcap_busd": 15.0,
+        "chg24h": 3.3,
+        "mcap_busd": 15.1,
         "top": [
           "Near",
           "Bittensor",
@@ -1318,11 +1318,6 @@
       }
     ],
     "global_history": [
-      {
-        "t": 1797523293,
-        "btc_dom": 53.2,
-        "total3": 623715254893.2264
-      },
       {
         "t": 1797526884,
         "btc_dom": 53.2,
@@ -2217,6 +2212,11 @@
         "t": 1798095678,
         "btc_dom": 53.9,
         "total3": 629504427281.2833
+      },
+      {
+        "t": 1798099276,
+        "btc_dom": 53.9,
+        "total3": 631449456693.8763
       }
     ],
     "rotation": {
@@ -2232,14 +2232,14 @@
         "symbol": "VIRTUAL",
         "name": "Virtuals Protocol",
         "sector": "AI Agents",
-        "mcap_musd": 206,
+        "mcap_musd": 207,
         "rank": 139,
-        "price": 0.312975,
+        "price": 0.314252,
         "binance_days": null,
         "binance_days_min": null,
         "facts": [
           "In AI Agents, a sector up 7.0% today.",
-          "-17% over 30 days, +19% over 7 days."
+          "-15% over 30 days, +19% over 7 days."
         ],
         "risks": [
           "No standout risk in this data, which is not the same as safe."
@@ -2251,12 +2251,12 @@
         "sector": "AI Agents",
         "mcap_musd": 186,
         "rank": 148,
-        "price": 0.080386,
+        "price": 0.080464,
         "binance_days": null,
         "binance_days_min": null,
         "facts": [
           "In AI Agents, a sector up 7.0% today.",
-          "-27% over 30 days, -5% over 7 days."
+          "-26% over 30 days, -5% over 7 days."
         ],
         "risks": [
           "No standout risk in this data, which is not the same as safe."
@@ -2266,14 +2266,14 @@
         "symbol": "KITE",
         "name": "Kite",
         "sector": "AI Agents",
-        "mcap_musd": 185,
+        "mcap_musd": 184,
         "rank": 150,
-        "price": 0.061928,
+        "price": 0.061609,
         "binance_days": null,
         "binance_days_min": null,
         "facts": [
           "In AI Agents, a sector up 7.0% today.",
-          "-56% over 30 days, +4% over 7 days."
+          "-57% over 30 days, +2% over 7 days."
         ],
         "risks": [
           "Only 30% of supply circulating, so unlocks can add selling."
@@ -2283,14 +2283,14 @@
         "symbol": "AWE",
         "name": "AWE Network",
         "sector": "AI Agents",
-        "mcap_musd": 82,
+        "mcap_musd": 81,
         "rank": 262,
-        "price": 0.04199222,
+        "price": 0.04166741,
         "binance_days": null,
         "binance_days_min": null,
         "facts": [
           "In AI Agents, a sector up 7.0% today.",
-          "-22% over 30 days, -2% over 7 days."
+          "-22% over 30 days, -3% over 7 days."
         ],
         "risks": [
           "Small cap: thin order books and large swings."
@@ -2300,14 +2300,14 @@
         "symbol": "PUMP",
         "name": "Pump.fun",
         "sector": "SocialFi",
-        "mcap_musd": 985,
-        "rank": 66,
-        "price": 0.00283197,
+        "mcap_musd": 1009,
+        "rank": 64,
+        "price": 0.00290278,
         "binance_days": null,
         "binance_days_min": 220,
         "facts": [
-          "In SocialFi, a sector up 5.6% today.",
-          "+11% over 30 days, +12% over 7 days.",
+          "In SocialFi, a sector up 6.1% today.",
+          "+14% over 30 days, +15% over 7 days.",
           "Daily trend: sideways."
         ],
         "risks": [
@@ -2319,12 +2319,12 @@
         "name": "GAL (migrated to Gravity - G)",
         "sector": "SocialFi",
         "mcap_musd": 32,
-        "rank": 495,
+        "rank": 494,
         "price": 0.252224,
         "binance_days": null,
         "binance_days_min": null,
         "facts": [
-          "In SocialFi, a sector up 5.6% today.",
+          "In SocialFi, a sector up 6.1% today.",
           "-29% over 30 days, +3% over 7 days."
         ],
         "risks": [
@@ -2335,14 +2335,14 @@
         "symbol": "SNT",
         "name": "Status",
         "sector": "SocialFi",
-        "mcap_musd": 25,
-        "rank": 615,
-        "price": 0.00511652,
+        "mcap_musd": 24,
+        "rank": 622,
+        "price": 0.00502554,
         "binance_days": null,
         "binance_days_min": null,
         "facts": [
-          "In SocialFi, a sector up 5.6% today.",
-          "-6% over 30 days, +4% over 7 days."
+          "In SocialFi, a sector up 6.1% today.",
+          "-8% over 30 days, +2% over 7 days."
         ],
         "risks": [
           "Small cap: thin order books and large swings."
@@ -2353,12 +2353,12 @@
         "name": "Steem",
         "sector": "SocialFi",
         "mcap_musd": 22,
-        "rank": 659,
-        "price": 0.0395308,
+        "rank": 660,
+        "price": 0.03947517,
         "binance_days": null,
         "binance_days_min": null,
         "facts": [
-          "In SocialFi, a sector up 5.6% today.",
+          "In SocialFi, a sector up 6.1% today.",
           "-11% over 30 days, +4% over 7 days."
         ],
         "risks": [
