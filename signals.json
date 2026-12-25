@@ -1,14 +1,14 @@
 {
-  "generated_utc": "2026-12-25 07:01",
-  "scanned": 50,
+  "generated_utc": "2026-12-25 08:01",
+  "scanned": 51,
   "market": {
     "BTC": {
-      "price": 49732.6,
-      "chg24h": 4.402
+      "price": 49753.86,
+      "chg24h": 4.061
     },
     "ETH": {
-      "price": 1573.65,
-      "chg24h": 2.107
+      "price": 1575.72,
+      "chg24h": 1.397
     }
   },
   "signals": [
@@ -24,13 +24,13 @@
       "why": "Down 54% from the 90 day high, now above its 20 day average with a higher low and 1.9x volume. Experimental: reversals lost money in the backtest.",
       "symbol": "ARB",
       "pair": "ARBUSDT",
-      "qvol_musd": 9.0,
-      "chg24h": 0.7,
+      "qvol_musd": 7.4,
+      "chg24h": -2.9,
       "score": 2.9,
       "research": {
         "source": "CoinGecko + news RSS",
         "verified": true,
-        "mcap_musd": 777.4,
+        "mcap_musd": 784.3,
         "rank": 72,
         "ath_drop_pct": 95.0,
         "circulating_pct": 72.0,
@@ -563,52 +563,44 @@
     "new_listings": [],
     "trending": [
       {
-        "symbol": "GALA",
-        "name": "GALA",
-        "rank": 388,
-        "ch24": 9.7,
-        "on_binance": true,
-        "note": "Many people are searching for it on CoinGecko right now. That is attention, not quality, and attention often peaks near a top. It is a small coin (rank 388), so moves both ways are violent."
-      },
-      {
         "symbol": "SOL",
         "name": "Solana",
         "rank": 7,
-        "ch24": 3.8,
+        "ch24": 3.7,
         "on_binance": true,
         "note": "Many people are searching for it on CoinGecko right now. That is attention, not quality, and attention often peaks near a top."
       },
       {
-        "symbol": "BTC",
-        "name": "Bitcoin",
-        "rank": 1,
-        "ch24": 4.6,
+        "symbol": "ETH",
+        "name": "Ethereum",
+        "rank": 2,
+        "ch24": 2.0,
         "on_binance": true,
         "note": "Many people are searching for it on CoinGecko right now. That is attention, not quality, and attention often peaks near a top."
-      },
-      {
-        "symbol": "VVV",
-        "name": "Venice Token",
-        "rank": 49,
-        "ch24": -0.1,
-        "on_binance": false,
-        "note": "Many people are searching for it on CoinGecko right now. That is attention, not quality, and attention often peaks near a top. Not in this screener's Binance list, so none of the checks here apply."
-      },
-      {
-        "symbol": "PI",
-        "name": "Pi Network",
-        "rank": 79,
-        "ch24": 7.8,
-        "on_binance": false,
-        "note": "Many people are searching for it on CoinGecko right now. That is attention, not quality, and attention often peaks near a top. Not in this screener's Binance list, so none of the checks here apply."
       },
       {
         "symbol": "LIT",
         "name": "Lighter",
         "rank": 85,
-        "ch24": 8.1,
+        "ch24": 5.1,
         "on_binance": false,
         "note": "Many people are searching for it on CoinGecko right now. That is attention, not quality, and attention often peaks near a top. Not in this screener's Binance list, so none of the checks here apply."
+      },
+      {
+        "symbol": "GALA",
+        "name": "GALA",
+        "rank": 387,
+        "ch24": 8.7,
+        "on_binance": true,
+        "note": "Many people are searching for it on CoinGecko right now. That is attention, not quality, and attention often peaks near a top. It is a small coin (rank 387), so moves both ways are violent."
+      },
+      {
+        "symbol": "HYPE",
+        "name": "Hyperliquid",
+        "rank": 10,
+        "ch24": 1.7,
+        "on_binance": true,
+        "note": "Many people are searching for it on CoinGecko right now. That is attention, not quality, and attention often peaks near a top."
       },
       {
         "symbol": "ZEC",
@@ -617,9 +609,54 @@
         "ch24": 12.7,
         "on_binance": true,
         "note": "Many people are searching for it on CoinGecko right now. That is attention, not quality, and attention often peaks near a top."
+      },
+      {
+        "symbol": "VVV",
+        "name": "Venice Token",
+        "rank": 48,
+        "ch24": -2.2,
+        "on_binance": false,
+        "note": "Many people are searching for it on CoinGecko right now. That is attention, not quality, and attention often peaks near a top. Not in this screener's Binance list, so none of the checks here apply."
       }
     ],
     "bottoms": [
+      {
+        "drawdown_pct": 64,
+        "base_range_pct": 97,
+        "divergence": true,
+        "rsi_lows": [
+          26,
+          32
+        ],
+        "div_days_ago": 19,
+        "vol_pickup": 2.1,
+        "above20": false,
+        "base_low": 0.000738,
+        "base_high": 0.001455,
+        "score": 5.39,
+        "symbol": "GALA",
+        "price": 0.000993,
+        "note": "GALA is 64% below its 6 month high and has moved in a 97% range for 30 days. Bullish divergence: price made a lower low but RSI made a higher low (26 then 32), which means selling pressure is weakening. Volume is picking up (2.1x its recent average). A bottom is only confirmed once price breaks above the base (0.001455) on a daily close. Below the base low (0.000738) the idea is wrong.",
+        "label": "Still swinging, no base yet",
+        "plan": {
+          "atr_pct": 10.4,
+          "resistance": [
+            0.001153,
+            0.001398,
+            0.001455
+          ],
+          "support": [],
+          "trigger": 0.001495,
+          "ma20": 0.0010517,
+          "ma50": 0.00125034,
+          "ma200": 0.001838035,
+          "status": "No buy",
+          "entry_lo": null,
+          "entry_hi": null,
+          "stop": null,
+          "why": "Downtrend. No buy zone until price closes back above the 50 day average (0.00125034) or breaks the 42 day high (0.001495)."
+        }
+      },
       {
         "drawdown_pct": 66,
         "base_range_pct": 152,
@@ -657,43 +694,6 @@
           "entry_hi": null,
           "stop": null,
           "why": "Downtrend. No buy zone until price closes back above the 50 day average (0.0073662) or breaks the 42 day high (0.01069)."
-        }
-      },
-      {
-        "drawdown_pct": 64,
-        "base_range_pct": 97,
-        "divergence": true,
-        "rsi_lows": [
-          26,
-          32
-        ],
-        "div_days_ago": 19,
-        "vol_pickup": 2.1,
-        "above20": false,
-        "base_low": 0.000738,
-        "base_high": 0.001455,
-        "score": 5.39,
-        "symbol": "GALA",
-        "price": 0.000993,
-        "note": "GALA is 64% below its 6 month high and has moved in a 97% range for 30 days. Bullish divergence: price made a lower low but RSI made a higher low (26 then 32), which means selling pressure is weakening. Volume is picking up (2.1x its recent average). A bottom is only confirmed once price breaks above the base (0.001455) on a daily close. Below the base low (0.000738) the idea is wrong.",
-        "label": "Still swinging, no base yet",
-        "plan": {
-          "atr_pct": 10.4,
-          "resistance": [
-            0.001153,
-            0.001398,
-            0.001455
-          ],
-          "support": [],
-          "trigger": 0.001495,
-          "ma20": 0.0010517,
-          "ma50": 0.00125034,
-          "ma200": 0.001838035,
-          "status": "No buy",
-          "entry_lo": null,
-          "entry_hi": null,
-          "stop": null,
-          "why": "Downtrend. No buy zone until price closes back above the 50 day average (0.00125034) or breaks the 42 day high (0.001495)."
         }
       },
       {
@@ -778,41 +778,44 @@
         }
       },
       {
-        "drawdown_pct": 77,
-        "base_range_pct": 133,
-        "divergence": false,
-        "rsi_lows": null,
-        "div_days_ago": null,
-        "vol_pickup": 4.7,
-        "above20": true,
-        "base_low": 0.000605,
-        "base_high": 0.001411,
-        "score": 4.04,
-        "symbol": "ZIL",
-        "price": 0.00107,
-        "note": "ZIL is 77% below its 6 month high and has moved in a 133% range for 30 days. No bullish divergence yet. Volume is picking up (4.7x its recent average). A bottom is only confirmed once price breaks above the base (0.001411) on a daily close. Below the base low (0.000605) the idea is wrong.",
+        "drawdown_pct": 68,
+        "base_range_pct": 47,
+        "divergence": true,
+        "rsi_lows": [
+          22,
+          26
+        ],
+        "div_days_ago": 9,
+        "vol_pickup": 0.5,
+        "above20": false,
+        "base_low": 0.0824,
+        "base_high": 0.1212,
+        "score": 4.47,
+        "symbol": "SUPER",
+        "price": 0.0921,
+        "note": "SUPER is 68% below its 6 month high and has moved in a 47% range for 30 days. Bullish divergence: price made a lower low but RSI made a higher low (22 then 26), which means selling pressure is weakening. A bottom is only confirmed once price breaks above the base (0.1212) on a daily close. Below the base low (0.0824) the idea is wrong.",
         "label": "Still swinging, no base yet",
         "plan": {
-          "atr_pct": 11.6,
+          "atr_pct": 5.7,
           "resistance": [
-            0.002083,
-            0.002193,
-            0.00267
+            0.0963,
+            0.1212,
+            0.1288
           ],
           "support": [
-            0.000788,
-            0.000744,
-            0.000631
+            0.0848,
+            0.0831,
+            0.0797
           ],
-          "trigger": 0.001572,
-          "ma20": 0.00079255,
-          "ma50": 0.0009794600000000001,
-          "ma200": 0.0023627400000000003,
+          "trigger": 0.1599,
+          "ma20": 0.09258999999999999,
+          "ma50": 0.11539400000000001,
+          "ma200": 0.123661,
           "status": "No buy",
           "entry_lo": null,
           "entry_hi": null,
           "stop": null,
-          "why": "No clear trend. A daily close above 0.001572 (the 42 day high) on strong volume would make it a breakout signal."
+          "why": "Downtrend. No buy zone until price closes back above the 50 day average (0.115394) or breaks the 42 day high (0.1599)."
         }
       }
     ],
@@ -857,11 +860,11 @@
       "summary": "The market is weak. BTC is below its 50 day average and below its 200 day average, and 18% of coins are above their 50 day average. Most breakouts fail even in good markets, so in a weak market protecting cash matters more than finding a winner. Today there is 1 signal. If you act, act only on those: read the caution flags, size so a stop out costs about 1% of your capital, and note the sell level. Should you invest at all? Only money you can afford to lose completely, and only after a few weeks of paper trading these signals."
     },
     "global": {
-      "total_usd": 1834268159479.4534,
-      "btc_dom": 54.5,
+      "total_usd": 1842055852348.8909,
+      "btc_dom": 54.6,
       "eth_dom": 10.5,
-      "total3_usd": 641261919864.2169,
-      "chg24h": 0.1
+      "total3_usd": 642242712471.0316,
+      "chg24h": 0.7
     },
     "fng": {
       "value": 15,
@@ -1183,8 +1186,8 @@
       {
         "id": "zero-knowledge-zk",
         "name": "Zero Knowledge (ZK)",
-        "chg24h": 11.3,
-        "mcap_busd": 16.9,
+        "chg24h": 11.0,
+        "mcap_busd": 17.0,
         "top": [
           "Zcash",
           "Midnight 3",
@@ -1194,7 +1197,7 @@
       {
         "id": "socialfi",
         "name": "SocialFi",
-        "chg24h": 10.5,
+        "chg24h": 9.5,
         "mcap_busd": 1.4,
         "top": [
           "Pump Fun",
@@ -1205,8 +1208,8 @@
       {
         "id": "privacy-coins",
         "name": "Privacy Coins",
-        "chg24h": 9.1,
-        "mcap_busd": 21.6,
+        "chg24h": 9.4,
+        "mcap_busd": 21.7,
         "top": [
           "Zcash",
           "Monero",
@@ -1216,8 +1219,8 @@
       {
         "id": "quantum-resistant",
         "name": "Quantum-Resistant",
-        "chg24h": 8.4,
-        "mcap_busd": 21.5,
+        "chg24h": 8.3,
+        "mcap_busd": 21.6,
         "top": [
           "Zcash",
           "Near",
@@ -1227,7 +1230,7 @@
       {
         "id": "sidechain",
         "name": "SideChain",
-        "chg24h": 7.5,
+        "chg24h": 8.1,
         "mcap_busd": 1.2,
         "top": [
           "Starknet",
@@ -1238,8 +1241,8 @@
       {
         "id": "privacy",
         "name": "Privacy",
-        "chg24h": 6.2,
-        "mcap_busd": 36.8,
+        "chg24h": 6.3,
+        "mcap_busd": 37.0,
         "top": [
           "Zcash",
           "Monero",
@@ -1258,23 +1261,18 @@
         ]
       },
       {
-        "id": "rollup",
-        "name": "Rollup",
-        "chg24h": 5.0,
-        "mcap_busd": 1.8,
+        "id": "identity",
+        "name": "Decentralized Identifier (DID)",
+        "chg24h": 5.1,
+        "mcap_busd": 1.4,
         "top": [
-          "Arbitrum",
-          "Starknet",
-          "Optimism"
+          "Worldcoin Wld",
+          "Ethereum Name Service",
+          "Swop 2"
         ]
       }
     ],
     "global_history": [
-      {
-        "t": 1797606658,
-        "btc_dom": 52.9,
-        "total3": 624269665321.0546
-      },
       {
         "t": 1797609684,
         "btc_dom": 53.0,
@@ -2169,6 +2167,11 @@
         "t": 1798182076,
         "btc_dom": 54.5,
         "total3": 641261919864.2169
+      },
+      {
+        "t": 1798185684,
+        "btc_dom": 54.6,
+        "total3": 642242712471.0316
       }
     ],
     "rotation": {
@@ -2184,13 +2187,13 @@
         "symbol": "ZEC",
         "name": "Zcash",
         "sector": "Zero Knowledge (ZK)",
-        "mcap_musd": 13902,
+        "mcap_musd": 13970,
         "rank": 11,
-        "price": 814.07,
+        "price": 815.73,
         "binance_days": null,
         "binance_days_min": 220,
         "facts": [
-          "In Zero Knowledge (ZK), a sector up 11.3% today.",
+          "In Zero Knowledge (ZK), a sector up 11.0% today.",
           "+11% over 30 days, +26% over 7 days.",
           "Daily trend: downtrend."
         ],
@@ -2202,14 +2205,14 @@
         "symbol": "NIGHT",
         "name": "Midnight",
         "sector": "Zero Knowledge (ZK)",
-        "mcap_musd": 643,
+        "mcap_musd": 647,
         "rank": 84,
-        "price": 0.03869124,
+        "price": 0.03889572,
         "binance_days": null,
         "binance_days_min": 220,
         "facts": [
-          "In Zero Knowledge (ZK), a sector up 11.3% today.",
-          "-18% over 30 days, +10% over 7 days.",
+          "In Zero Knowledge (ZK), a sector up 11.0% today.",
+          "-17% over 30 days, +10% over 7 days.",
           "Daily trend: downtrend."
         ],
         "risks": [
@@ -2220,14 +2223,14 @@
         "symbol": "POL",
         "name": "POL (ex-MATIC)",
         "sector": "Zero Knowledge (ZK)",
-        "mcap_musd": 607,
+        "mcap_musd": 610,
         "rank": 86,
-        "price": 0.057292,
+        "price": 0.057593,
         "binance_days": null,
         "binance_days_min": 220,
         "facts": [
-          "In Zero Knowledge (ZK), a sector up 11.3% today.",
-          "-24% over 30 days, -3% over 7 days.",
+          "In Zero Knowledge (ZK), a sector up 11.0% today.",
+          "-23% over 30 days, -3% over 7 days.",
           "Daily trend: downtrend."
         ],
         "risks": [
@@ -2238,14 +2241,14 @@
         "symbol": "STRK",
         "name": "Starknet",
         "sector": "Zero Knowledge (ZK)",
-        "mcap_musd": 514,
+        "mcap_musd": 522,
         "rank": 97,
-        "price": 0.063585,
+        "price": 0.064605,
         "binance_days": null,
         "binance_days_min": 220,
         "facts": [
-          "In Zero Knowledge (ZK), a sector up 11.3% today.",
-          "+117% over 30 days, +48% over 7 days.",
+          "In Zero Knowledge (ZK), a sector up 11.0% today.",
+          "+118% over 30 days, +52% over 7 days.",
           "Daily trend: uptrend."
         ],
         "risks": [
@@ -2256,13 +2259,13 @@
         "symbol": "PUMP",
         "name": "Pump.fun",
         "sector": "SocialFi",
-        "mcap_musd": 1082,
-        "rank": 61,
-        "price": 0.00311259,
+        "mcap_musd": 1089,
+        "rank": 62,
+        "price": 0.00313414,
         "binance_days": null,
         "binance_days_min": 220,
         "facts": [
-          "In SocialFi, a sector up 10.5% today.",
+          "In SocialFi, a sector up 9.5% today.",
           "+30% over 30 days, +21% over 7 days.",
           "Daily trend: sideways."
         ],
@@ -2280,7 +2283,7 @@
         "binance_days": null,
         "binance_days_min": null,
         "facts": [
-          "In SocialFi, a sector up 10.5% today.",
+          "In SocialFi, a sector up 9.5% today.",
           "-24% over 30 days, +7% over 7 days."
         ],
         "risks": [
@@ -2292,13 +2295,13 @@
         "name": "Status",
         "sector": "SocialFi",
         "mcap_musd": 25,
-        "rank": 613,
-        "price": 0.00521154,
+        "rank": 612,
+        "price": 0.00520683,
         "binance_days": null,
         "binance_days_min": null,
         "facts": [
-          "In SocialFi, a sector up 10.5% today.",
-          "-3% over 30 days, +6% over 7 days."
+          "In SocialFi, a sector up 9.5% today.",
+          "-4% over 30 days, +6% over 7 days."
         ],
         "risks": [
           "Small cap: thin order books and large swings."
@@ -2309,13 +2312,13 @@
         "name": "Steem",
         "sector": "SocialFi",
         "mcap_musd": 23,
-        "rank": 650,
-        "price": 0.04026943,
+        "rank": 655,
+        "price": 0.04012085,
         "binance_days": null,
         "binance_days_min": null,
         "facts": [
-          "In SocialFi, a sector up 10.5% today.",
-          "-6% over 30 days, +5% over 7 days."
+          "In SocialFi, a sector up 9.5% today.",
+          "-7% over 30 days, +4% over 7 days."
         ],
         "risks": [
           "Small cap: thin order books and large swings."
@@ -2325,14 +2328,14 @@
         "symbol": "XMR",
         "name": "Monero",
         "sector": "Privacy Coins",
-        "mcap_musd": 7312,
+        "mcap_musd": 7411,
         "rank": 15,
-        "price": 387.9,
+        "price": 393.2,
         "binance_days": null,
         "binance_days_min": null,
         "facts": [
-          "In Privacy Coins, a sector up 9.1% today.",
-          "-24% over 30 days, +8% over 7 days."
+          "In Privacy Coins, a sector up 9.4% today.",
+          "-23% over 30 days, +10% over 7 days."
         ],
         "risks": [
           "No standout risk in this data, which is not the same as safe."
@@ -2344,12 +2347,12 @@
         "sector": "Privacy Coins",
         "mcap_musd": 135,
         "rank": 181,
-        "price": 7.61,
+        "price": 7.62,
         "binance_days": null,
         "binance_days_min": null,
         "facts": [
-          "In Privacy Coins, a sector up 9.1% today.",
-          "-26% over 30 days, -8% over 7 days."
+          "In Privacy Coins, a sector up 9.4% today.",
+          "-26% over 30 days, -9% over 7 days."
         ],
         "risks": [
           "No standout risk in this data, which is not the same as safe."
@@ -2359,13 +2362,13 @@
         "symbol": "XVG",
         "name": "Verge",
         "sector": "Privacy Coins",
-        "mcap_musd": 24,
-        "rank": 623,
-        "price": 0.0014805,
+        "mcap_musd": 25,
+        "rank": 622,
+        "price": 0.001489,
         "binance_days": null,
         "binance_days_min": null,
         "facts": [
-          "In Privacy Coins, a sector up 9.1% today.",
+          "In Privacy Coins, a sector up 9.4% today.",
           "+6% over 30 days, -9% over 7 days."
         ],
         "risks": [
@@ -2376,14 +2379,14 @@
         "symbol": "EPIC",
         "name": "Epic Private Internet Cash",
         "sector": "Privacy Coins",
-        "mcap_musd": 16,
-        "rank": 799,
-        "price": 0.852223,
+        "mcap_musd": 17,
+        "rank": 798,
+        "price": 0.85613,
         "binance_days": null,
         "binance_days_min": null,
         "facts": [
-          "In Privacy Coins, a sector up 9.1% today.",
-          "-6% over 30 days, +22% over 7 days."
+          "In Privacy Coins, a sector up 9.4% today.",
+          "-4% over 30 days, +23% over 7 days."
         ],
         "risks": [
           "Small cap: thin order books and large swings."
@@ -2432,6 +2435,7 @@
     "SOL",
     "STRK",
     "SUI",
+    "SUPER",
     "TAO",
     "TRX",
     "UNI",
@@ -2444,7 +2448,7 @@
   ],
   "universe": {
     "top100_on_binance": 43,
-    "total": 49,
+    "total": 50,
     "rule": "Top 100 coins by market cap with at least $2M daily volume on Binance, plus any pair over $5M"
   },
   "last_brief_date": "2026-12-25"
