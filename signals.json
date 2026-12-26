@@ -1,14 +1,14 @@
 {
-  "generated_utc": "2026-12-26 06:01",
+  "generated_utc": "2026-12-26 06:24",
   "scanned": 42,
   "market": {
     "BTC": {
-      "price": 49055.72,
-      "chg24h": -1.338
+      "price": 48959.07,
+      "chg24h": -1.522
     },
     "ETH": {
-      "price": 1562.43,
-      "chg24h": -0.798
+      "price": 1559.72,
+      "chg24h": -0.799
     }
   },
   "signals": [],
@@ -556,16 +556,24 @@
       {
         "symbol": "MOVE",
         "name": "Movement",
-        "rank": 574,
-        "ch24": 41.8,
+        "rank": 593,
+        "ch24": 40.2,
         "on_binance": false,
-        "note": "Many people are searching for it on CoinGecko right now. That is attention, not quality, and attention often peaks near a top. It is a small coin (rank 574), so moves both ways are violent. Not in this screener's Binance list, so none of the checks here apply."
+        "note": "Many people are searching for it on CoinGecko right now. That is attention, not quality, and attention often peaks near a top. It is a small coin (rank 593), so moves both ways are violent. Not in this screener's Binance list, so none of the checks here apply."
       },
       {
         "symbol": "SOL",
         "name": "Solana",
         "rank": 7,
-        "ch24": -2.9,
+        "ch24": -3.0,
+        "on_binance": true,
+        "note": "Many people are searching for it on CoinGecko right now. That is attention, not quality, and attention often peaks near a top."
+      },
+      {
+        "symbol": "ONDO",
+        "name": "Ondo",
+        "rank": 73,
+        "ch24": -5.7,
         "on_binance": true,
         "note": "Many people are searching for it on CoinGecko right now. That is attention, not quality, and attention often peaks near a top."
       },
@@ -573,7 +581,7 @@
         "symbol": "BTC",
         "name": "Bitcoin",
         "rank": 1,
-        "ch24": -1.4,
+        "ch24": -1.6,
         "on_binance": true,
         "note": "Many people are searching for it on CoinGecko right now. That is attention, not quality, and attention often peaks near a top."
       },
@@ -581,23 +589,15 @@
         "symbol": "PONS",
         "name": "Pons",
         "rank": 244,
-        "ch24": -7.3,
+        "ch24": -8.6,
         "on_binance": false,
         "note": "Many people are searching for it on CoinGecko right now. That is attention, not quality, and attention often peaks near a top. Not in this screener's Binance list, so none of the checks here apply."
-      },
-      {
-        "symbol": "ONDO",
-        "name": "Ondo",
-        "rank": 73,
-        "ch24": -6.1,
-        "on_binance": true,
-        "note": "Many people are searching for it on CoinGecko right now. That is attention, not quality, and attention often peaks near a top."
       },
       {
         "symbol": "ZEC",
         "name": "Zcash",
         "rank": 11,
-        "ch24": -2.4,
+        "ch24": -2.7,
         "on_binance": true,
         "note": "Many people are searching for it on CoinGecko right now. That is attention, not quality, and attention often peaks near a top."
       },
@@ -605,7 +605,7 @@
         "symbol": "LIT",
         "name": "Lighter",
         "rank": 80,
-        "ch24": 3.5,
+        "ch24": 3.6,
         "on_binance": false,
         "note": "Many people are searching for it on CoinGecko right now. That is attention, not quality, and attention often peaks near a top. Not in this screener's Binance list, so none of the checks here apply."
       }
@@ -850,11 +850,11 @@
       "summary": "The market is weak. BTC is below its 50 day average and below its 200 day average, and 24% of coins are above their 50 day average. Most breakouts fail even in good markets, so in a weak market protecting cash matters more than finding a winner. There is no signal today, so by the rules there is nothing to buy. Use the lists below to learn the market and build your own watchlist, not as buy tips. Should you invest at all? Only money you can afford to lose completely, and only after a few weeks of paper trading these signals."
     },
     "global": {
-      "total_usd": 1782565745589.681,
+      "total_usd": 1782814688541.7356,
       "btc_dom": 55.2,
       "eth_dom": 10.7,
-      "total3_usd": 607115657161.7324,
-      "chg24h": -4.9
+      "total3_usd": 607583067937.275,
+      "chg24h": -5.5
     },
     "fng": {
       "value": 15,
@@ -1181,7 +1181,7 @@
       {
         "id": "socialfi",
         "name": "SocialFi",
-        "chg24h": 5.9,
+        "chg24h": 5.8,
         "mcap_busd": 1.4,
         "top": [
           "Pump Fun",
@@ -1203,7 +1203,7 @@
       {
         "id": "timefi",
         "name": "TimeFi",
-        "chg24h": 5.1,
+        "chg24h": 4.8,
         "mcap_busd": 1.1,
         "top": [
           "Pieverse"
@@ -1212,7 +1212,7 @@
       {
         "id": "payment-solutions",
         "name": "Payment Solutions",
-        "chg24h": 3.0,
+        "chg24h": 3.1,
         "mcap_busd": 1.3,
         "top": [
           "Dash",
@@ -1221,20 +1221,9 @@
         ]
       },
       {
-        "id": "ai-applications",
-        "name": "AI Applications",
-        "chg24h": 2.3,
-        "mcap_busd": 3.5,
-        "top": [
-          "Venice Token",
-          "Pieverse",
-          "Quack Ai"
-        ]
-      },
-      {
         "id": "privacy-blockchain",
         "name": "Privacy Blockchain",
-        "chg24h": 1.9,
+        "chg24h": 2.6,
         "mcap_busd": 6.4,
         "top": [
           "Canton Network",
@@ -1243,34 +1232,40 @@
         ]
       },
       {
+        "id": "analytics",
+        "name": "Analytics",
+        "chg24h": 2.3,
+        "mcap_busd": 1.1,
+        "top": [
+          "Pyth Network",
+          "The Graph",
+          "Sosovalue"
+        ]
+      },
+      {
+        "id": "ai-applications",
+        "name": "AI Applications",
+        "chg24h": 2.1,
+        "mcap_busd": 3.5,
+        "top": [
+          "Venice Token",
+          "Pieverse",
+          "Quack Ai"
+        ]
+      },
+      {
         "id": "artificial-intelligence",
         "name": "Artificial Intelligence (AI)",
-        "chg24h": 0.8,
+        "chg24h": 0.7,
         "mcap_busd": 15.2,
         "top": [
           "Near",
           "Bittensor",
           "Venice Token"
         ]
-      },
-      {
-        "id": "real-world-assets-rwa",
-        "name": "Real World Assets (RWA)",
-        "chg24h": 0.4,
-        "mcap_busd": 71.4,
-        "top": [
-          "Figure Heloc",
-          "Chainlink",
-          "Stellar"
-        ]
       }
     ],
     "global_history": [
-      {
-        "t": 1797690405,
-        "btc_dom": 53.5,
-        "total3": 634430380442.678
-      },
       {
         "t": 1797692515,
         "btc_dom": 53.5,
@@ -2165,6 +2160,11 @@
         "t": 1798264875,
         "btc_dom": 55.2,
         "total3": 607115657161.7324
+      },
+      {
+        "t": 1798266281,
+        "btc_dom": 55.2,
+        "total3": 607583067937.275
       }
     ],
     "rotation": {
@@ -2180,13 +2180,13 @@
         "symbol": "PUMP",
         "name": "Pump.fun",
         "sector": "SocialFi",
-        "mcap_musd": 1082,
+        "mcap_musd": 1085,
         "rank": 62,
-        "price": 0.00311493,
+        "price": 0.00312611,
         "binance_days": null,
         "binance_days_min": 220,
         "facts": [
-          "In SocialFi, a sector up 5.9% today.",
+          "In SocialFi, a sector up 5.8% today.",
           "+19% over 30 days, +9% over 7 days.",
           "Daily trend: sideways."
         ],
@@ -2199,12 +2199,12 @@
         "name": "GAL (migrated to Gravity - G)",
         "sector": "SocialFi",
         "mcap_musd": 33,
-        "rank": 490,
-        "price": 0.258759,
+        "rank": 492,
+        "price": 0.258571,
         "binance_days": null,
         "binance_days_min": null,
         "facts": [
-          "In SocialFi, a sector up 5.9% today.",
+          "In SocialFi, a sector up 5.8% today.",
           "-27% over 30 days, +1% over 7 days."
         ],
         "risks": [
@@ -2216,12 +2216,12 @@
         "name": "Status",
         "sector": "SocialFi",
         "mcap_musd": 25,
-        "rank": 613,
-        "price": 0.0051947,
+        "rank": 617,
+        "price": 0.00517973,
         "binance_days": null,
         "binance_days_min": null,
         "facts": [
-          "In SocialFi, a sector up 5.9% today.",
+          "In SocialFi, a sector up 5.8% today.",
           "-4% over 30 days, +5% over 7 days."
         ],
         "risks": [
@@ -2232,13 +2232,13 @@
         "symbol": "STEEM",
         "name": "Steem",
         "sector": "SocialFi",
-        "mcap_musd": 24,
-        "rank": 639,
-        "price": 0.04189086,
+        "mcap_musd": 23,
+        "rank": 643,
+        "price": 0.0414643,
         "binance_days": null,
         "binance_days_min": null,
         "facts": [
-          "In SocialFi, a sector up 5.9% today.",
+          "In SocialFi, a sector up 5.8% today.",
           "-4% over 30 days, +6% over 7 days."
         ],
         "risks": [
@@ -2249,9 +2249,9 @@
         "symbol": "WLD",
         "name": "Worldcoin",
         "sector": "Decentralized Identifier (DID)",
-        "mcap_musd": 997,
-        "rank": 65,
-        "price": 0.258598,
+        "mcap_musd": 1005,
+        "rank": 64,
+        "price": 0.260863,
         "binance_days": null,
         "binance_days_min": 220,
         "facts": [
@@ -2285,8 +2285,8 @@
         "name": "Gravity (by Galxe)",
         "sector": "Decentralized Identifier (DID)",
         "mcap_musd": 19,
-        "rank": 726,
-        "price": 0.00265427,
+        "rank": 728,
+        "price": 0.00266005,
         "binance_days": null,
         "binance_days_min": null,
         "facts": [
@@ -2302,8 +2302,8 @@
         "name": "CYBER",
         "sector": "Decentralized Identifier (DID)",
         "mcap_musd": 10,
-        "rank": 1057,
-        "price": 0.162336,
+        "rank": 1056,
+        "price": 0.162507,
         "binance_days": null,
         "binance_days_min": null,
         "facts": [
