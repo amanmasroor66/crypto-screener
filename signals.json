@@ -1,14 +1,14 @@
 {
-  "generated_utc": "2026-12-26 05:01",
+  "generated_utc": "2026-12-26 06:01",
   "scanned": 42,
   "market": {
     "BTC": {
-      "price": 49084.13,
-      "chg24h": -0.504
+      "price": 49055.72,
+      "chg24h": -1.338
     },
     "ETH": {
-      "price": 1561.24,
-      "chg24h": -0.136
+      "price": 1562.43,
+      "chg24h": -0.798
     }
   },
   "signals": [],
@@ -556,58 +556,58 @@
       {
         "symbol": "MOVE",
         "name": "Movement",
-        "rank": 572,
-        "ch24": 47.2,
+        "rank": 574,
+        "ch24": 41.8,
         "on_binance": false,
-        "note": "Many people are searching for it on CoinGecko right now. That is attention, not quality, and attention often peaks near a top. It is a small coin (rank 572), so moves both ways are violent. Not in this screener's Binance list, so none of the checks here apply."
-      },
-      {
-        "symbol": "BTC",
-        "name": "Bitcoin",
-        "rank": 1,
-        "ch24": -0.8,
-        "on_binance": true,
-        "note": "Many people are searching for it on CoinGecko right now. That is attention, not quality, and attention often peaks near a top."
+        "note": "Many people are searching for it on CoinGecko right now. That is attention, not quality, and attention often peaks near a top. It is a small coin (rank 574), so moves both ways are violent. Not in this screener's Binance list, so none of the checks here apply."
       },
       {
         "symbol": "SOL",
         "name": "Solana",
         "rank": 7,
-        "ch24": -2.6,
+        "ch24": -2.9,
         "on_binance": true,
         "note": "Many people are searching for it on CoinGecko right now. That is attention, not quality, and attention often peaks near a top."
       },
       {
-        "symbol": "CC",
-        "name": "Canton",
-        "rank": 23,
-        "ch24": 6.2,
+        "symbol": "BTC",
+        "name": "Bitcoin",
+        "rank": 1,
+        "ch24": -1.4,
+        "on_binance": true,
+        "note": "Many people are searching for it on CoinGecko right now. That is attention, not quality, and attention often peaks near a top."
+      },
+      {
+        "symbol": "PONS",
+        "name": "Pons",
+        "rank": 244,
+        "ch24": -7.3,
         "on_binance": false,
         "note": "Many people are searching for it on CoinGecko right now. That is attention, not quality, and attention often peaks near a top. Not in this screener's Binance list, so none of the checks here apply."
       },
       {
-        "symbol": "PEPE",
-        "name": "Pepe",
-        "rank": 47,
-        "ch24": 0.3,
+        "symbol": "ONDO",
+        "name": "Ondo",
+        "rank": 73,
+        "ch24": -6.1,
         "on_binance": true,
         "note": "Many people are searching for it on CoinGecko right now. That is attention, not quality, and attention often peaks near a top."
       },
       {
-        "symbol": "VVV",
-        "name": "Venice Token",
-        "rank": 49,
-        "ch24": -1.7,
+        "symbol": "ZEC",
+        "name": "Zcash",
+        "rank": 11,
+        "ch24": -2.4,
+        "on_binance": true,
+        "note": "Many people are searching for it on CoinGecko right now. That is attention, not quality, and attention often peaks near a top."
+      },
+      {
+        "symbol": "LIT",
+        "name": "Lighter",
+        "rank": 80,
+        "ch24": 3.5,
         "on_binance": false,
         "note": "Many people are searching for it on CoinGecko right now. That is attention, not quality, and attention often peaks near a top. Not in this screener's Binance list, so none of the checks here apply."
-      },
-      {
-        "symbol": "HYPE",
-        "name": "Hyperliquid",
-        "rank": 10,
-        "ch24": -2.6,
-        "on_binance": true,
-        "note": "Many people are searching for it on CoinGecko right now. That is attention, not quality, and attention often peaks near a top."
       }
     ],
     "bottoms": [
@@ -850,11 +850,11 @@
       "summary": "The market is weak. BTC is below its 50 day average and below its 200 day average, and 24% of coins are above their 50 day average. Most breakouts fail even in good markets, so in a weak market protecting cash matters more than finding a winner. There is no signal today, so by the rules there is nothing to buy. Use the lists below to learn the market and build your own watchlist, not as buy tips. Should you invest at all? Only money you can afford to lose completely, and only after a few weeks of paper trading these signals."
     },
     "global": {
-      "total_usd": 1811181068556.9534,
-      "btc_dom": 54.3,
-      "eth_dom": 10.5,
-      "total3_usd": 636722023829.2334,
-      "chg24h": -3.5
+      "total_usd": 1782565745589.681,
+      "btc_dom": 55.2,
+      "eth_dom": 10.7,
+      "total3_usd": 607115657161.7324,
+      "chg24h": -4.9
     },
     "fng": {
       "value": 15,
@@ -1179,20 +1179,9 @@
     "near_support_note": "Not a buy signal. In our backtests, buying bounces at support did no better than random entries, so this list is for watching only. A daily close below the support means it broke.",
     "sectors": [
       {
-        "id": "identity",
-        "name": "Decentralized Identifier (DID)",
-        "chg24h": 6.0,
-        "mcap_busd": 1.4,
-        "top": [
-          "Worldcoin Wld",
-          "Ethereum Name Service",
-          "Swop 2"
-        ]
-      },
-      {
         "id": "socialfi",
         "name": "SocialFi",
-        "chg24h": 5.8,
+        "chg24h": 5.9,
         "mcap_busd": 1.4,
         "top": [
           "Pump Fun",
@@ -1201,9 +1190,20 @@
         ]
       },
       {
+        "id": "identity",
+        "name": "Decentralized Identifier (DID)",
+        "chg24h": 5.4,
+        "mcap_busd": 1.4,
+        "top": [
+          "Worldcoin Wld",
+          "Ethereum Name Service",
+          "Swop 2"
+        ]
+      },
+      {
         "id": "timefi",
         "name": "TimeFi",
-        "chg24h": 4.4,
+        "chg24h": 5.1,
         "mcap_busd": 1.1,
         "top": [
           "Pieverse"
@@ -1212,7 +1212,7 @@
       {
         "id": "payment-solutions",
         "name": "Payment Solutions",
-        "chg24h": 3.2,
+        "chg24h": 3.0,
         "mcap_busd": 1.3,
         "top": [
           "Dash",
@@ -1221,25 +1221,25 @@
         ]
       },
       {
-        "id": "privacy-blockchain",
-        "name": "Privacy Blockchain",
-        "chg24h": 2.2,
-        "mcap_busd": 6.4,
-        "top": [
-          "Canton Network",
-          "Midnight 3",
-          "Beldex"
-        ]
-      },
-      {
         "id": "ai-applications",
         "name": "AI Applications",
-        "chg24h": 1.3,
+        "chg24h": 2.3,
         "mcap_busd": 3.5,
         "top": [
           "Venice Token",
           "Pieverse",
           "Quack Ai"
+        ]
+      },
+      {
+        "id": "privacy-blockchain",
+        "name": "Privacy Blockchain",
+        "chg24h": 1.9,
+        "mcap_busd": 6.4,
+        "top": [
+          "Canton Network",
+          "Midnight 3",
+          "Beldex"
         ]
       },
       {
@@ -1254,23 +1254,18 @@
         ]
       },
       {
-        "id": "non-fungible-tokens-nft",
-        "name": "NFT",
-        "chg24h": 0.8,
-        "mcap_busd": 3.1,
+        "id": "real-world-assets-rwa",
+        "name": "Real World Assets (RWA)",
+        "chg24h": 0.4,
+        "mcap_busd": 71.4,
         "top": [
-          "Render Token",
-          "Beam 2",
-          "Fetch Ai"
+          "Figure Heloc",
+          "Chainlink",
+          "Stellar"
         ]
       }
     ],
     "global_history": [
-      {
-        "t": 1797688876,
-        "btc_dom": 53.5,
-        "total3": 634524227247.3562
-      },
       {
         "t": 1797690405,
         "btc_dom": 53.5,
@@ -2165,6 +2160,11 @@
         "t": 1798261277,
         "btc_dom": 54.3,
         "total3": 636722023829.2334
+      },
+      {
+        "t": 1798264875,
+        "btc_dom": 55.2,
+        "total3": 607115657161.7324
       }
     ],
     "rotation": {
@@ -2172,90 +2172,21 @@
       "text": "Money is hiding in BTC: altcoins lag BTC this week. Alt breakouts tend to fail in this phase.",
       "btc_7d": 9.1,
       "alt_median_7d": 3.9,
-      "btc_dom_7d_change": 0.8,
+      "btc_dom_7d_change": 1.7,
       "how": "Compares the median 7 day move of all scanned altcoins with BTC, plus the 7 day change in BTC dominance once a week of history is stored."
     },
     "sector_coins": [
       {
-        "symbol": "WLD",
-        "name": "Worldcoin",
-        "sector": "Decentralized Identifier (DID)",
-        "mcap_musd": 996,
-        "rank": 65,
-        "price": 0.258197,
-        "binance_days": null,
-        "binance_days_min": 220,
-        "facts": [
-          "In Decentralized Identifier (DID), a sector up 6.0% today.",
-          "+6% over 30 days, +4% over 7 days.",
-          "Daily trend: sideways."
-        ],
-        "risks": [
-          "Only 39% of supply circulating, so unlocks can add selling."
-        ]
-      },
-      {
-        "symbol": "ENS",
-        "name": "Ethereum Name Service",
-        "sector": "Decentralized Identifier (DID)",
-        "mcap_musd": 124,
-        "rank": 191,
-        "price": 2.94,
-        "binance_days": null,
-        "binance_days_min": null,
-        "facts": [
-          "In Decentralized Identifier (DID), a sector up 6.0% today.",
-          "-16% over 30 days, -4% over 7 days."
-        ],
-        "risks": [
-          "Only 42% of supply circulating, so unlocks can add selling."
-        ]
-      },
-      {
-        "symbol": "GAL",
-        "name": "GAL (migrated to Gravity - G)",
-        "sector": "Decentralized Identifier (DID)",
-        "mcap_musd": 33,
-        "rank": 492,
-        "price": 0.258431,
-        "binance_days": null,
-        "binance_days_min": null,
-        "facts": [
-          "In Decentralized Identifier (DID), a sector up 6.0% today.",
-          "-27% over 30 days, +1% over 7 days."
-        ],
-        "risks": [
-          "Small cap: thin order books and large swings."
-        ]
-      },
-      {
-        "symbol": "G",
-        "name": "Gravity (by Galxe)",
-        "sector": "Decentralized Identifier (DID)",
-        "mcap_musd": 19,
-        "rank": 736,
-        "price": 0.0025902,
-        "binance_days": null,
-        "binance_days_min": null,
-        "facts": [
-          "In Decentralized Identifier (DID), a sector up 6.0% today.",
-          "-6% over 30 days, +12% over 7 days."
-        ],
-        "risks": [
-          "Small cap: thin order books and large swings."
-        ]
-      },
-      {
         "symbol": "PUMP",
         "name": "Pump.fun",
         "sector": "SocialFi",
-        "mcap_musd": 1083,
+        "mcap_musd": 1082,
         "rank": 62,
-        "price": 0.00311948,
+        "price": 0.00311493,
         "binance_days": null,
         "binance_days_min": 220,
         "facts": [
-          "In SocialFi, a sector up 5.8% today.",
+          "In SocialFi, a sector up 5.9% today.",
           "+19% over 30 days, +9% over 7 days.",
           "Daily trend: sideways."
         ],
@@ -2264,17 +2195,34 @@
         ]
       },
       {
+        "symbol": "GAL",
+        "name": "GAL (migrated to Gravity - G)",
+        "sector": "SocialFi",
+        "mcap_musd": 33,
+        "rank": 490,
+        "price": 0.258759,
+        "binance_days": null,
+        "binance_days_min": null,
+        "facts": [
+          "In SocialFi, a sector up 5.9% today.",
+          "-27% over 30 days, +1% over 7 days."
+        ],
+        "risks": [
+          "Small cap: thin order books and large swings."
+        ]
+      },
+      {
         "symbol": "SNT",
         "name": "Status",
         "sector": "SocialFi",
         "mcap_musd": 25,
-        "rank": 614,
-        "price": 0.00518046,
+        "rank": 613,
+        "price": 0.0051947,
         "binance_days": null,
         "binance_days_min": null,
         "facts": [
-          "In SocialFi, a sector up 5.8% today.",
-          "-4% over 30 days, +4% over 7 days."
+          "In SocialFi, a sector up 5.9% today.",
+          "-4% over 30 days, +5% over 7 days."
         ],
         "risks": [
           "Small cap: thin order books and large swings."
@@ -2285,34 +2233,85 @@
         "name": "Steem",
         "sector": "SocialFi",
         "mcap_musd": 24,
-        "rank": 642,
-        "price": 0.04179252,
+        "rank": 639,
+        "price": 0.04189086,
         "binance_days": null,
         "binance_days_min": null,
         "facts": [
-          "In SocialFi, a sector up 5.8% today.",
-          "-6% over 30 days, +4% over 7 days."
+          "In SocialFi, a sector up 5.9% today.",
+          "-4% over 30 days, +6% over 7 days."
         ],
         "risks": [
           "Small cap: thin order books and large swings."
         ]
       },
       {
-        "symbol": "HIVE",
-        "name": "Hive",
-        "sector": "SocialFi",
-        "mcap_musd": 16,
-        "rank": 820,
-        "price": 0.0289116,
+        "symbol": "WLD",
+        "name": "Worldcoin",
+        "sector": "Decentralized Identifier (DID)",
+        "mcap_musd": 997,
+        "rank": 65,
+        "price": 0.258598,
+        "binance_days": null,
+        "binance_days_min": 220,
+        "facts": [
+          "In Decentralized Identifier (DID), a sector up 5.4% today.",
+          "+6% over 30 days, +1% over 7 days.",
+          "Daily trend: sideways."
+        ],
+        "risks": [
+          "Only 39% of supply circulating, so unlocks can add selling."
+        ]
+      },
+      {
+        "symbol": "ENS",
+        "name": "Ethereum Name Service",
+        "sector": "Decentralized Identifier (DID)",
+        "mcap_musd": 125,
+        "rank": 191,
+        "price": 2.95,
         "binance_days": null,
         "binance_days_min": null,
         "facts": [
-          "In SocialFi, a sector up 5.8% today.",
-          "-19% over 30 days, -5% over 7 days."
+          "In Decentralized Identifier (DID), a sector up 5.4% today.",
+          "-16% over 30 days, -4% over 7 days."
         ],
         "risks": [
-          "Small cap: thin order books and large swings.",
-          "Only 49% of supply circulating, so unlocks can add selling."
+          "Only 42% of supply circulating, so unlocks can add selling."
+        ]
+      },
+      {
+        "symbol": "G",
+        "name": "Gravity (by Galxe)",
+        "sector": "Decentralized Identifier (DID)",
+        "mcap_musd": 19,
+        "rank": 726,
+        "price": 0.00265427,
+        "binance_days": null,
+        "binance_days_min": null,
+        "facts": [
+          "In Decentralized Identifier (DID), a sector up 5.4% today.",
+          "-3% over 30 days, +15% over 7 days."
+        ],
+        "risks": [
+          "Small cap: thin order books and large swings."
+        ]
+      },
+      {
+        "symbol": "CYBER",
+        "name": "CYBER",
+        "sector": "Decentralized Identifier (DID)",
+        "mcap_musd": 10,
+        "rank": 1057,
+        "price": 0.162336,
+        "binance_days": null,
+        "binance_days_min": null,
+        "facts": [
+          "In Decentralized Identifier (DID), a sector up 5.4% today.",
+          "-23% over 30 days, -2% over 7 days."
+        ],
+        "risks": [
+          "Small cap: thin order books and large swings."
         ]
       }
     ]
