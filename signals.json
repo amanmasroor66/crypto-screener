@@ -1,14 +1,14 @@
 {
-  "generated_utc": "2026-12-27 22:00",
+  "generated_utc": "2026-12-27 23:00",
   "scanned": 35,
   "market": {
     "BTC": {
-      "price": 49662.62,
-      "chg24h": 0.837
+      "price": 49587.06,
+      "chg24h": 0.636
     },
     "ETH": {
-      "price": 1585.7,
-      "chg24h": 0.709
+      "price": 1587.34,
+      "chg24h": 0.666
     }
   },
   "signals": [],
@@ -556,32 +556,48 @@
       {
         "symbol": "CHONK",
         "name": "Le Chonk",
-        "rank": 679,
-        "ch24": 508989.8,
+        "rank": 469,
+        "ch24": 536542.7,
         "on_binance": false,
-        "note": "Many people are searching for it on CoinGecko right now. That is attention, not quality, and attention often peaks near a top. It is a small coin (rank 679), so moves both ways are violent. Not in this screener's Binance list, so none of the checks here apply."
+        "note": "Many people are searching for it on CoinGecko right now. That is attention, not quality, and attention often peaks near a top. It is a small coin (rank 469), so moves both ways are violent. Not in this screener's Binance list, so none of the checks here apply."
+      },
+      {
+        "symbol": "HYPE",
+        "name": "Hyperliquid",
+        "rank": 10,
+        "ch24": -0.0,
+        "on_binance": true,
+        "note": "Many people are searching for it on CoinGecko right now. That is attention, not quality, and attention often peaks near a top."
+      },
+      {
+        "symbol": "ONDO",
+        "name": "Ondo",
+        "rank": 73,
+        "ch24": -0.7,
+        "on_binance": true,
+        "note": "Many people are searching for it on CoinGecko right now. That is attention, not quality, and attention often peaks near a top."
+      },
+      {
+        "symbol": "CC",
+        "name": "Canton",
+        "rank": 23,
+        "ch24": -0.1,
+        "on_binance": false,
+        "note": "Many people are searching for it on CoinGecko right now. That is attention, not quality, and attention often peaks near a top. Not in this screener's Binance list, so none of the checks here apply."
       },
       {
         "symbol": "ZEC",
         "name": "Zcash",
         "rank": 11,
-        "ch24": 0.1,
+        "ch24": -0.1,
         "on_binance": true,
         "note": "Many people are searching for it on CoinGecko right now. That is attention, not quality, and attention often peaks near a top."
       },
       {
-        "symbol": "PUMP",
-        "name": "Pump.fun",
-        "rank": 58,
-        "ch24": 7.9,
-        "on_binance": true,
-        "note": "Many people are searching for it on CoinGecko right now. That is attention, not quality, and attention often peaks near a top."
-      },
-      {
-        "symbol": "BTC",
-        "name": "Bitcoin",
-        "rank": 1,
-        "ch24": 0.8,
+        "symbol": "ETH",
+        "name": "Ethereum",
+        "rank": 2,
+        "ch24": 0.6,
         "on_binance": true,
         "note": "Many people are searching for it on CoinGecko right now. That is attention, not quality, and attention often peaks near a top."
       },
@@ -589,23 +605,7 @@
         "symbol": "SOL",
         "name": "Solana",
         "rank": 7,
-        "ch24": 0.5,
-        "on_binance": true,
-        "note": "Many people are searching for it on CoinGecko right now. That is attention, not quality, and attention often peaks near a top."
-      },
-      {
-        "symbol": "STRK",
-        "name": "Starknet",
-        "rank": 98,
-        "ch24": -0.8,
-        "on_binance": true,
-        "note": "Many people are searching for it on CoinGecko right now. That is attention, not quality, and attention often peaks near a top."
-      },
-      {
-        "symbol": "XLM",
-        "name": "Stellar",
-        "rank": 21,
-        "ch24": -1.0,
+        "ch24": 0.2,
         "on_binance": true,
         "note": "Many people are searching for it on CoinGecko right now. That is attention, not quality, and attention often peaks near a top."
       }
@@ -857,11 +857,11 @@
       "summary": "The market is weak. BTC is below its 50 day average and below its 200 day average, and 26% of coins are above their 50 day average. Most breakouts fail even in good markets, so in a weak market protecting cash matters more than finding a winner. There is no signal today, so by the rules there is nothing to buy. Use the lists below to learn the market and build your own watchlist, not as buy tips. Should you invest at all? Only money you can afford to lose completely, and only after a few weeks of paper trading these signals."
     },
     "global": {
-      "total_usd": 1801020531779.7798,
-      "btc_dom": 55.5,
+      "total_usd": 1796602495631.527,
+      "btc_dom": 55.4,
       "eth_dom": 10.8,
-      "total3_usd": 608242920568.4419,
-      "chg24h": -2.5
+      "total3_usd": 607125882757.5864,
+      "chg24h": -2.4
     },
     "fng": {
       "value": 16,
@@ -1197,7 +1197,7 @@
       {
         "id": "prediction-markets",
         "name": "Prediction Markets",
-        "chg24h": 17.3,
+        "chg24h": 15.8,
         "mcap_busd": 1.5,
         "top": [
           "Rain",
@@ -1208,7 +1208,7 @@
       {
         "id": "decentralized-options",
         "name": "Options",
-        "chg24h": 15.5,
+        "chg24h": 14.3,
         "mcap_busd": 1.7,
         "top": [
           "Rain",
@@ -1219,7 +1219,7 @@
       {
         "id": "gambling",
         "name": "Gambling (GambleFi)",
-        "chg24h": 14.4,
+        "chg24h": 13.2,
         "mcap_busd": 1.8,
         "top": [
           "Rain",
@@ -1230,7 +1230,7 @@
       {
         "id": "socialfi",
         "name": "SocialFi",
-        "chg24h": 6.4,
+        "chg24h": 6.8,
         "mcap_busd": 1.4,
         "top": [
           "Pump Fun",
@@ -1241,7 +1241,7 @@
       {
         "id": "automated-market-maker-amm",
         "name": "Automated Market Maker (AMM)",
-        "chg24h": 3.3,
+        "chg24h": 2.7,
         "mcap_busd": 5.7,
         "top": [
           "Uniswap",
@@ -1252,28 +1252,28 @@
       {
         "id": "timefi",
         "name": "TimeFi",
-        "chg24h": 3.1,
+        "chg24h": 2.1,
         "mcap_busd": 1.3,
         "top": [
           "Pieverse"
         ]
       },
       {
-        "id": "bitcoin-fork",
-        "name": "Bitcoin Fork",
+        "id": "solana-meme-coins",
+        "name": "Solana Meme",
         "chg24h": 1.0,
-        "mcap_busd": 4.1,
+        "mcap_busd": 1.7,
         "top": [
-          "Bitcoin Cash",
-          "Bitcoin Cash Sv",
-          "Ecash"
+          "Official Trump",
+          "Pudgy Penguins",
+          "Bonk"
         ]
       },
       {
         "id": "privacy-coins",
         "name": "Privacy Coins",
-        "chg24h": 0.6,
-        "mcap_busd": 21.6,
+        "chg24h": 0.7,
+        "mcap_busd": 21.7,
         "top": [
           "Zcash",
           "Monero",
@@ -1282,11 +1282,6 @@
       }
     ],
     "global_history": [
-      {
-        "t": 1797832735,
-        "btc_dom": 54.0,
-        "total3": 599405007062.9066
-      },
       {
         "t": 1797832881,
         "btc_dom": 54.0,
@@ -2181,6 +2176,11 @@
         "t": 1798408868,
         "btc_dom": 55.5,
         "total3": 608242920568.4419
+      },
+      {
+        "t": 1798412465,
+        "btc_dom": 55.4,
+        "total3": 607125882757.5864
       }
     ],
     "rotation": {
@@ -2188,7 +2188,7 @@
       "text": "Money is hiding in BTC: altcoins lag BTC this week. Alt breakouts tend to fail in this phase.",
       "btc_7d": 4.8,
       "alt_median_7d": -1.6,
-      "btc_dom_7d_change": 1.5,
+      "btc_dom_7d_change": 1.4,
       "how": "Compares the median 7 day move of all scanned altcoins with BTC, plus the 7 day change in BTC dominance once a week of history is stored."
     },
     "sector_coins": [
@@ -2197,12 +2197,12 @@
         "name": "Predict.fun",
         "sector": "Prediction Markets",
         "mcap_musd": 111,
-        "rank": 208,
-        "price": 0.69652,
+        "rank": 209,
+        "price": 0.694433,
         "binance_days": null,
         "binance_days_min": null,
         "facts": [
-          "In Prediction Markets, a sector up 17.3% today."
+          "In Prediction Markets, a sector up 15.8% today."
         ],
         "risks": [
           "Only 16% of supply circulating, so unlocks can add selling."
@@ -2218,7 +2218,7 @@
         "binance_days": null,
         "binance_days_min": null,
         "facts": [
-          "In Prediction Markets, a sector up 17.3% today.",
+          "In Prediction Markets, a sector up 15.8% today.",
           "-19% over 30 days, -14% over 7 days."
         ],
         "risks": [
@@ -2230,13 +2230,13 @@
         "name": "Opinion",
         "sector": "Prediction Markets",
         "mcap_musd": 4,
-        "rank": 1555,
-        "price": 0.02201236,
+        "rank": 1561,
+        "price": 0.0218181,
         "binance_days": null,
         "binance_days_min": null,
         "facts": [
-          "In Prediction Markets, a sector up 17.3% today.",
-          "-34% over 30 days, -3% over 7 days."
+          "In Prediction Markets, a sector up 15.8% today.",
+          "-35% over 30 days, -4% over 7 days."
         ],
         "risks": [
           "Small cap: thin order books and large swings.",
@@ -2248,12 +2248,12 @@
         "name": "Sport.fun",
         "sector": "Prediction Markets",
         "mcap_musd": 2,
-        "rank": 2278,
-        "price": 0.00874462,
+        "rank": 2280,
+        "price": 0.00870761,
         "binance_days": null,
         "binance_days_min": null,
         "facts": [
-          "In Prediction Markets, a sector up 17.3% today.",
+          "In Prediction Markets, a sector up 15.8% today.",
           "-22% over 30 days, +8% over 7 days."
         ],
         "risks": [
@@ -2266,12 +2266,12 @@
         "name": "A.T.M. by BaseVol",
         "sector": "Options",
         "mcap_musd": 0,
-        "rank": 6135,
+        "rank": 6133,
         "price": 0.00015057,
         "binance_days": null,
         "binance_days_min": null,
         "facts": [
-          "In Options, a sector up 15.5% today.",
+          "In Options, a sector up 14.3% today.",
           "-38% over 30 days, +14% over 7 days."
         ],
         "risks": [
