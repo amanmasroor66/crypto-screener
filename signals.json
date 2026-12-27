@@ -1,14 +1,14 @@
 {
-  "generated_utc": "2026-12-27 11:01",
-  "scanned": 36,
+  "generated_utc": "2026-12-27 12:01",
+  "scanned": 38,
   "market": {
     "BTC": {
-      "price": 49762.14,
-      "chg24h": 0.832
+      "price": 49990.72,
+      "chg24h": 1.445
     },
     "ETH": {
-      "price": 1592.31,
-      "chg24h": 1.154
+      "price": 1597.93,
+      "chg24h": 1.525
     }
   },
   "signals": [],
@@ -508,15 +508,64 @@
           "profit_plan": "Sell about a third at each target. After target 1, move your stop to your entry price so the rest cannot turn into a loss. If price closes a day below the 20 day average before the targets, sell the rest: that exit beat fixed holding in the backtest.",
           "cancel": "Plan is wrong if price closes below 0.00323143. Sell there, no exceptions."
         }
+      },
+      {
+        "symbol": "ALGO",
+        "trend": "Uptrend",
+        "price": 0.1064,
+        "ch7": 1.7,
+        "ch30": 29.8,
+        "from_high_pct": -25.9,
+        "note": "ALGO is +30% over 30 days and +2% this week, above its 50 day average. It sits 26% under its recent high. Strength can continue, but buying after a run means a deeper fall if it turns.",
+        "plan": {
+          "atr_pct": 8.5,
+          "resistance": [
+            0.1163,
+            0.1337,
+            0.1405
+          ],
+          "support": [
+            0.103,
+            0.1008,
+            0.0941
+          ],
+          "trigger": 0.1405,
+          "ma20": 0.10173000000000001,
+          "ma50": 0.092264,
+          "ma200": 0.094756,
+          "status": "Wait for a dip",
+          "entry_lo": 0.09270142857142859,
+          "entry_hi": 0.10173000000000001,
+          "stop": 0.08367285714285716,
+          "why": "Uptrend, but price is stretched above its 20 day average. Buying the dip to the zone gives a closer stop than buying now.",
+          "tested": "Tested on the last 2.7 years of these coins: dip buys like this won 60% of the time but broke even on average, because the losses were bigger than the wins. Treat the zone as a better price, not an edge. Breakout signals tested better.",
+          "targets": [
+            0.1163,
+            0.1337,
+            0.1405
+          ],
+          "risk_pct": 13.9,
+          "size_for_1pct_loss": 7.2,
+          "profit_plan": "Sell about a third at each target. After target 1, move your stop to your entry price so the rest cannot turn into a loss. If price closes a day below the 20 day average before the targets, sell the rest: that exit beat fixed holding in the backtest.",
+          "cancel": "Plan is wrong if price closes below 0.0836729. Sell there, no exceptions."
+        }
       }
     ],
     "new_listings": [],
     "trending": [
       {
-        "symbol": "MAGMA",
-        "name": "Magma Finance",
-        "rank": 263,
-        "ch24": 97.9,
+        "symbol": "TAUFA",
+        "name": "TAU FA",
+        "rank": 569,
+        "ch24": 6.7,
+        "on_binance": false,
+        "note": "Many people are searching for it on CoinGecko right now. That is attention, not quality, and attention often peaks near a top. It is a small coin (rank 569), so moves both ways are violent. Not in this screener's Binance list, so none of the checks here apply."
+      },
+      {
+        "symbol": "TRUMP",
+        "name": "Official Trump",
+        "rank": 122,
+        "ch24": 0.4,
         "on_binance": false,
         "note": "Many people are searching for it on CoinGecko right now. That is attention, not quality, and attention often peaks near a top. Not in this screener's Binance list, so none of the checks here apply."
       },
@@ -524,23 +573,23 @@
         "symbol": "TAO",
         "name": "Bittensor",
         "rank": 37,
-        "ch24": 7.0,
+        "ch24": 6.0,
         "on_binance": true,
         "note": "Many people are searching for it on CoinGecko right now. That is attention, not quality, and attention often peaks near a top."
       },
       {
-        "symbol": "ZEC",
-        "name": "Zcash",
-        "rank": 11,
-        "ch24": -0.5,
+        "symbol": "BTC",
+        "name": "Bitcoin",
+        "rank": 1,
+        "ch24": 1.4,
         "on_binance": true,
         "note": "Many people are searching for it on CoinGecko right now. That is attention, not quality, and attention often peaks near a top."
       },
       {
-        "symbol": "VVV",
-        "name": "Venice Token",
-        "rank": 47,
-        "ch24": -0.8,
+        "symbol": "MAGMA",
+        "name": "Magma Finance",
+        "rank": 265,
+        "ch24": 97.3,
         "on_binance": false,
         "note": "Many people are searching for it on CoinGecko right now. That is attention, not quality, and attention often peaks near a top. Not in this screener's Binance list, so none of the checks here apply."
       },
@@ -548,25 +597,17 @@
         "symbol": "SOL",
         "name": "Solana",
         "rank": 7,
-        "ch24": 0.3,
+        "ch24": 0.8,
         "on_binance": true,
         "note": "Many people are searching for it on CoinGecko right now. That is attention, not quality, and attention often peaks near a top."
       },
       {
-        "symbol": "STRK",
-        "name": "Starknet",
-        "rank": 97,
-        "ch24": 4.3,
+        "symbol": "ZEC",
+        "name": "Zcash",
+        "rank": 11,
+        "ch24": 0.1,
         "on_binance": true,
         "note": "Many people are searching for it on CoinGecko right now. That is attention, not quality, and attention often peaks near a top."
-      },
-      {
-        "symbol": "RENDER",
-        "name": "Render",
-        "rank": 87,
-        "ch24": 0.2,
-        "on_binance": false,
-        "note": "Many people are searching for it on CoinGecko right now. That is attention, not quality, and attention often peaks near a top. Not in this screener's Binance list, so none of the checks here apply."
       }
     ],
     "bottoms": [
@@ -808,17 +849,17 @@
     ],
     "regime": {
       "mood": "Downtrend",
-      "breadth_pct": 22,
+      "breadth_pct": 24,
       "btc_above_50d": false,
       "btc_above_200d": false,
-      "summary": "The market is weak. BTC is below its 50 day average and below its 200 day average, and 22% of coins are above their 50 day average. Most breakouts fail even in good markets, so in a weak market protecting cash matters more than finding a winner. There is no signal today, so by the rules there is nothing to buy. Use the lists below to learn the market and build your own watchlist, not as buy tips. Should you invest at all? Only money you can afford to lose completely, and only after a few weeks of paper trading these signals."
+      "summary": "The market is weak. BTC is below its 50 day average and below its 200 day average, and 24% of coins are above their 50 day average. Most breakouts fail even in good markets, so in a weak market protecting cash matters more than finding a winner. There is no signal today, so by the rules there is nothing to buy. Use the lists below to learn the market and build your own watchlist, not as buy tips. Should you invest at all? Only money you can afford to lose completely, and only after a few weeks of paper trading these signals."
     },
     "global": {
-      "total_usd": 1803976307443.3572,
+      "total_usd": 1814933754390.9775,
       "btc_dom": 55.5,
       "eth_dom": 10.8,
-      "total3_usd": 609027690922.8348,
-      "chg24h": -1.4
+      "total3_usd": 611181289286.8181,
+      "chg24h": -1.8
     },
     "fng": {
       "value": 16,
@@ -861,35 +902,45 @@
         "note": "ZEC is 0.4% above support at 801.52, a recent swing low where buyers stepped in. Trend: downtrend. A daily close below 801.52 breaks it."
       },
       {
-        "symbol": "INJ",
-        "price": 5.184,
-        "support": 5.151,
-        "gap_pct": 0.64,
-        "trend": "Downtrend",
-        "ch30": -16.3,
+        "symbol": "ALGO",
+        "price": 0.1064,
+        "support": 0.1058,
+        "gap_pct": 0.57,
+        "trend": "Uptrend",
+        "ch30": 29.8,
         "plan": {
-          "atr_pct": 6.1,
+          "atr_pct": 8.5,
           "resistance": [
-            5.453,
-            6.057,
-            6.44
+            0.1163,
+            0.1337,
+            0.1405
           ],
           "support": [
-            4.753,
-            4.654,
-            4.558
+            0.103,
+            0.1008,
+            0.0941
           ],
-          "trigger": 8.25,
-          "ma20": 4.98215,
-          "ma50": 5.97588,
-          "ma200": 5.94381,
-          "status": "No buy",
-          "entry_lo": null,
-          "entry_hi": null,
-          "stop": null,
-          "why": "Downtrend. No buy zone until price closes back above the 50 day average (5.97588) or breaks the 42 day high (8.25)."
+          "trigger": 0.1405,
+          "ma20": 0.10173000000000001,
+          "ma50": 0.092264,
+          "ma200": 0.094756,
+          "status": "Wait for a dip",
+          "entry_lo": 0.09270142857142859,
+          "entry_hi": 0.10173000000000001,
+          "stop": 0.08367285714285716,
+          "why": "Uptrend, but price is stretched above its 20 day average. Buying the dip to the zone gives a closer stop than buying now.",
+          "tested": "Tested on the last 2.7 years of these coins: dip buys like this won 60% of the time but broke even on average, because the losses were bigger than the wins. Treat the zone as a better price, not an edge. Breakout signals tested better.",
+          "targets": [
+            0.1163,
+            0.1337,
+            0.1405
+          ],
+          "risk_pct": 13.9,
+          "size_for_1pct_loss": 7.2,
+          "profit_plan": "Sell about a third at each target. After target 1, move your stop to your entry price so the rest cannot turn into a loss. If price closes a day below the 20 day average before the targets, sell the rest: that exit beat fixed holding in the backtest.",
+          "cancel": "Plan is wrong if price closes below 0.0836729. Sell there, no exceptions."
         },
-        "note": "INJ is 0.6% above support at 5.151, a recent swing low where buyers stepped in. Trend: downtrend. A daily close below 5.151 breaks it."
+        "note": "ALGO is 0.6% above support at 0.1058, a recent swing low where buyers stepped in. Trend: uptrend. A daily close below 0.1058 breaks it."
       },
       {
         "symbol": "UNI",
@@ -1076,6 +1127,37 @@
         "note": "TAO is 1.3% above support at 183.5, a recent swing low where buyers stepped in. Trend: sideways. A daily close below 183.5 breaks it."
       },
       {
+        "symbol": "PROM",
+        "price": 3.934,
+        "support": 3.851,
+        "gap_pct": 2.16,
+        "trend": "Downtrend",
+        "ch30": -19.7,
+        "plan": {
+          "atr_pct": 9.8,
+          "resistance": [
+            5.21,
+            5.77,
+            6.019
+          ],
+          "support": [
+            3.851,
+            3.514,
+            1.804
+          ],
+          "trigger": 7.076,
+          "ma20": 4.30955,
+          "ma50": 4.62446,
+          "ma200": 3.7900349999999996,
+          "status": "No buy",
+          "entry_lo": null,
+          "entry_hi": null,
+          "stop": null,
+          "why": "Downtrend. No buy zone until price closes back above the 50 day average (4.62446) or breaks the 42 day high (7.076)."
+        },
+        "note": "PROM is 2.2% above support at 3.851, a recent swing low where buyers stepped in. Trend: downtrend. A daily close below 3.851 breaks it."
+      },
+      {
         "symbol": "ETH",
         "price": 1579.52,
         "support": 1538.0,
@@ -1105,37 +1187,6 @@
           "why": "Downtrend. No buy zone until price closes back above the 50 day average (1651.42) or breaks the 42 day high (1936.49)."
         },
         "note": "ETH is 2.7% above support at 1538, a recent swing low where buyers stepped in. Trend: downtrend. A daily close below 1538 breaks it."
-      },
-      {
-        "symbol": "GRAM",
-        "price": 0.727,
-        "support": 0.706,
-        "gap_pct": 2.97,
-        "trend": "Downtrend",
-        "ch30": -24.3,
-        "plan": {
-          "atr_pct": 5.4,
-          "resistance": [
-            0.789,
-            1.011,
-            1.29
-          ],
-          "support": [
-            0.706,
-            0.686,
-            0.626
-          ],
-          "trigger": 1.113,
-          "ma20": 0.75085,
-          "ma50": 0.8932800000000001,
-          "ma200": null,
-          "status": "No buy",
-          "entry_lo": null,
-          "entry_hi": null,
-          "stop": null,
-          "why": "Downtrend. No buy zone until price closes back above the 50 day average (0.89328) or breaks the 42 day high (1.113)."
-        },
-        "note": "GRAM is 3.0% above support at 0.706, a recent swing low where buyers stepped in. Trend: downtrend. A daily close below 0.706 breaks it."
       }
     ],
     "near_support_note": "Not a buy signal. In our backtests, buying bounces at support did no better than random entries, so this list is for watching only. A daily close below the support means it broke.",
@@ -1143,7 +1194,7 @@
       {
         "id": "prediction-markets",
         "name": "Prediction Markets",
-        "chg24h": 15.9,
+        "chg24h": 14.9,
         "mcap_busd": 1.5,
         "top": [
           "Rain",
@@ -1154,7 +1205,7 @@
       {
         "id": "decentralized-options",
         "name": "Options",
-        "chg24h": 14.4,
+        "chg24h": 13.6,
         "mcap_busd": 1.7,
         "top": [
           "Rain",
@@ -1165,7 +1216,7 @@
       {
         "id": "gambling",
         "name": "Gambling (GambleFi)",
-        "chg24h": 13.4,
+        "chg24h": 12.0,
         "mcap_busd": 1.8,
         "top": [
           "Rain",
@@ -1176,7 +1227,7 @@
       {
         "id": "timefi",
         "name": "TimeFi",
-        "chg24h": 11.0,
+        "chg24h": 11.5,
         "mcap_busd": 1.3,
         "top": [
           "Pieverse"
@@ -1185,7 +1236,7 @@
       {
         "id": "socialfi",
         "name": "SocialFi",
-        "chg24h": 3.7,
+        "chg24h": 3.9,
         "mcap_busd": 1.4,
         "top": [
           "Pump Fun",
@@ -1196,7 +1247,7 @@
       {
         "id": "ai-applications",
         "name": "AI Applications",
-        "chg24h": 3.4,
+        "chg24h": 3.8,
         "mcap_busd": 3.7,
         "top": [
           "Venice Token",
@@ -1207,7 +1258,7 @@
       {
         "id": "automated-market-maker-amm",
         "name": "Automated Market Maker (AMM)",
-        "chg24h": 3.1,
+        "chg24h": 3.5,
         "mcap_busd": 5.7,
         "top": [
           "Uniswap",
@@ -1218,7 +1269,7 @@
       {
         "id": "artificial-intelligence",
         "name": "Artificial Intelligence (AI)",
-        "chg24h": 2.1,
+        "chg24h": 2.2,
         "mcap_busd": 15.6,
         "top": [
           "Near",
@@ -1228,11 +1279,6 @@
       }
     ],
     "global_history": [
-      {
-        "t": 1797793287,
-        "btc_dom": 54.3,
-        "total3": 603444017976.3835
-      },
       {
         "t": 1797796876,
         "btc_dom": 54.3,
@@ -2127,6 +2173,11 @@
         "t": 1798369274,
         "btc_dom": 55.5,
         "total3": 609027690922.8348
+      },
+      {
+        "t": 1798372875,
+        "btc_dom": 55.5,
+        "total3": 611181289286.8181
       }
     ],
     "rotation": {
@@ -2143,12 +2194,12 @@
         "name": "Predict.fun",
         "sector": "Prediction Markets",
         "mcap_musd": 110,
-        "rank": 210,
-        "price": 0.68863,
+        "rank": 209,
+        "price": 0.689992,
         "binance_days": null,
         "binance_days_min": null,
         "facts": [
-          "In Prediction Markets, a sector up 15.9% today."
+          "In Prediction Markets, a sector up 14.9% today."
         ],
         "risks": [
           "Only 16% of supply circulating, so unlocks can add selling."
@@ -2159,12 +2210,12 @@
         "name": "Alpha Arcade",
         "sector": "Prediction Markets",
         "mcap_musd": 5,
-        "rank": 1472,
+        "rank": 1475,
         "price": 0.00478828,
         "binance_days": null,
         "binance_days_min": null,
         "facts": [
-          "In Prediction Markets, a sector up 15.9% today.",
+          "In Prediction Markets, a sector up 14.9% today.",
           "-19% over 30 days, -14% over 7 days."
         ],
         "risks": [
@@ -2176,13 +2227,13 @@
         "name": "Opinion",
         "sector": "Prediction Markets",
         "mcap_musd": 4,
-        "rank": 1535,
-        "price": 0.02265808,
+        "rank": 1534,
+        "price": 0.02264375,
         "binance_days": null,
         "binance_days_min": null,
         "facts": [
-          "In Prediction Markets, a sector up 15.9% today.",
-          "-33% over 30 days, -3% over 7 days."
+          "In Prediction Markets, a sector up 14.9% today.",
+          "-32% over 30 days, -2% over 7 days."
         ],
         "risks": [
           "Small cap: thin order books and large swings.",
@@ -2194,13 +2245,13 @@
         "name": "Sport.fun",
         "sector": "Prediction Markets",
         "mcap_musd": 2,
-        "rank": 2262,
-        "price": 0.00889638,
+        "rank": 2259,
+        "price": 0.00887297,
         "binance_days": null,
         "binance_days_min": null,
         "facts": [
-          "In Prediction Markets, a sector up 15.9% today.",
-          "-22% over 30 days, +6% over 7 days."
+          "In Prediction Markets, a sector up 14.9% today.",
+          "-22% over 30 days, +7% over 7 days."
         ],
         "risks": [
           "Small cap: thin order books and large swings.",
@@ -2217,7 +2268,7 @@
         "binance_days": null,
         "binance_days_min": null,
         "facts": [
-          "In Options, a sector up 14.4% today.",
+          "In Options, a sector up 13.6% today.",
           "-38% over 30 days, +14% over 7 days."
         ],
         "risks": [
@@ -2230,6 +2281,7 @@
   "scanned_symbols": [
     "AAVE",
     "ADA",
+    "ALGO",
     "ARB",
     "AT",
     "AVAX",
@@ -2241,17 +2293,18 @@
     "ENA",
     "ETH",
     "GRAM",
+    "HBAR",
     "HOME",
     "HYPE",
     "ICP",
     "ID",
-    "INJ",
     "LINK",
     "LTC",
     "NEAR",
     "ONDO",
     "PEPE",
     "PNUT",
+    "PROM",
     "PUMP",
     "SAHARA",
     "SOL",
@@ -2266,8 +2319,8 @@
     "ZEC"
   ],
   "universe": {
-    "top100_on_binance": 29,
-    "total": 36,
+    "top100_on_binance": 30,
+    "total": 38,
     "rule": "Top 100 coins by market cap with at least $2M daily volume on Binance, plus any pair over $5M"
   },
   "last_brief_date": "2026-12-27"
