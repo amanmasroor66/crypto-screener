@@ -1,67 +1,17 @@
 {
-  "generated_utc": "2026-12-27 06:10",
-  "scanned": 40,
+  "generated_utc": "2026-12-27 07:00",
+  "scanned": 39,
   "market": {
     "BTC": {
-      "price": 49255.45,
-      "chg24h": 0.561
+      "price": 49347.36,
+      "chg24h": 0.717
     },
     "ETH": {
-      "price": 1578.6,
-      "chg24h": 1.178
+      "price": 1583.19,
+      "chg24h": 1.507
     }
   },
-  "signals": [
-    {
-      "type": "Reversal",
-      "price": 1.078,
-      "stop": 0.8849400000000001,
-      "risk_pct": 17.9,
-      "size_for_1pct_loss": 5.6,
-      "vol_ratio": 18.4,
-      "exit_below": 0.9936999999999999,
-      "experimental": true,
-      "why": "Down 68% from the 90 day high, now above its 20 day average with a higher low and 18.4x volume. Experimental: reversals lost money in the backtest.",
-      "symbol": "ORCA",
-      "pair": "ORCAUSDT",
-      "qvol_musd": 6.2,
-      "chg24h": -4.3,
-      "score": 6,
-      "research": {
-        "source": "CoinGecko + news RSS",
-        "verified": true,
-        "mcap_musd": 62.3,
-        "rank": 322,
-        "ath_drop_pct": 95.0,
-        "circulating_pct": 61.0,
-        "news": [],
-        "flags": [],
-        "verdict": "No red flags found"
-      },
-      "plan": {
-        "atr_pct": 5.9,
-        "resistance": [
-          1.183,
-          1.217,
-          1.242
-        ],
-        "support": [
-          1.041,
-          1.009,
-          0.954
-        ],
-        "trigger": 1.326,
-        "ma20": 0.9936999999999999,
-        "ma50": 1.1191,
-        "ma200": 1.3291499999999998,
-        "status": "No buy",
-        "entry_lo": null,
-        "entry_hi": null,
-        "stop": null,
-        "why": "Downtrend. No buy zone until price closes back above the 50 day average (1.1191) or breaks the 42 day high (1.326)."
-      }
-    }
-  ],
+  "signals": [],
   "watchlist": [],
   "notes": [
     "Filters only. Not advice and not a prediction.",
@@ -563,60 +513,60 @@
     "new_listings": [],
     "trending": [
       {
-        "symbol": "STRK",
-        "name": "Starknet",
-        "rank": 97,
-        "ch24": 1.8,
-        "on_binance": true,
-        "note": "Many people are searching for it on CoinGecko right now. That is attention, not quality, and attention often peaks near a top."
-      },
-      {
-        "symbol": "BTC",
-        "name": "Bitcoin",
-        "rank": 1,
-        "ch24": 0.5,
-        "on_binance": true,
-        "note": "Many people are searching for it on CoinGecko right now. That is attention, not quality, and attention often peaks near a top."
-      },
-      {
-        "symbol": "ONDO",
-        "name": "Ondo",
-        "rank": 73,
-        "ch24": -1.5,
-        "on_binance": true,
-        "note": "Many people are searching for it on CoinGecko right now. That is attention, not quality, and attention often peaks near a top."
-      },
-      {
         "symbol": "MAGMA",
         "name": "Magma Finance",
-        "rank": 302,
-        "ch24": 66.5,
+        "rank": 299,
+        "ch24": 68.0,
         "on_binance": false,
-        "note": "Many people are searching for it on CoinGecko right now. That is attention, not quality, and attention often peaks near a top. It is a small coin (rank 302), so moves both ways are violent. Not in this screener's Binance list, so none of the checks here apply."
+        "note": "Many people are searching for it on CoinGecko right now. That is attention, not quality, and attention often peaks near a top. Not in this screener's Binance list, so none of the checks here apply."
+      },
+      {
+        "symbol": "STRK",
+        "name": "Starknet",
+        "rank": 90,
+        "ch24": 7.5,
+        "on_binance": true,
+        "note": "Many people are searching for it on CoinGecko right now. That is attention, not quality, and attention often peaks near a top."
+      },
+      {
+        "symbol": "TAO",
+        "name": "Bittensor",
+        "rank": 37,
+        "ch24": 5.3,
+        "on_binance": true,
+        "note": "Many people are searching for it on CoinGecko right now. That is attention, not quality, and attention often peaks near a top."
       },
       {
         "symbol": "HYPE",
         "name": "Hyperliquid",
         "rank": 10,
-        "ch24": -0.3,
+        "ch24": -0.1,
         "on_binance": true,
         "note": "Many people are searching for it on CoinGecko right now. That is attention, not quality, and attention often peaks near a top."
       },
       {
-        "symbol": "NEAR",
-        "name": "NEAR Protocol",
-        "rank": 27,
-        "ch24": -2.0,
+        "symbol": "VVV",
+        "name": "Venice Token",
+        "rank": 47,
+        "ch24": 0.0,
+        "on_binance": false,
+        "note": "Many people are searching for it on CoinGecko right now. That is attention, not quality, and attention often peaks near a top. Not in this screener's Binance list, so none of the checks here apply."
+      },
+      {
+        "symbol": "SOL",
+        "name": "Solana",
+        "rank": 7,
+        "ch24": 0.5,
         "on_binance": true,
         "note": "Many people are searching for it on CoinGecko right now. That is attention, not quality, and attention often peaks near a top."
       },
       {
-        "symbol": "BNB",
-        "name": "BNB",
-        "rank": 5,
-        "ch24": 1.2,
-        "on_binance": true,
-        "note": "Many people are searching for it on CoinGecko right now. That is attention, not quality, and attention often peaks near a top."
+        "symbol": "PI",
+        "name": "Pi Network",
+        "rank": 81,
+        "ch24": 2.3,
+        "on_binance": false,
+        "note": "Many people are searching for it on CoinGecko right now. That is attention, not quality, and attention often peaks near a top. Not in this screener's Binance list, so none of the checks here apply."
       }
     ],
     "bottoms": [
@@ -698,44 +648,6 @@
           "entry_hi": null,
           "stop": null,
           "why": "Downtrend. No buy zone until price closes back above the 50 day average (2.88038) or breaks the 42 day high (3.559)."
-        }
-      },
-      {
-        "drawdown_pct": 68,
-        "base_range_pct": 44,
-        "divergence": false,
-        "rsi_lows": null,
-        "div_days_ago": null,
-        "vol_pickup": 2.8,
-        "above20": true,
-        "base_low": 0.903,
-        "base_high": 1.304,
-        "score": 4.08,
-        "symbol": "ORCA",
-        "price": 1.078,
-        "note": "ORCA is 68% below its 6 month high and has moved in a 44% range for 30 days. No bullish divergence yet. Volume is picking up (2.8x its recent average). A bottom is only confirmed once price breaks above the base (1.304) on a daily close. Below the base low (0.903) the idea is wrong.",
-        "label": "Still swinging, no base yet",
-        "plan": {
-          "atr_pct": 5.9,
-          "resistance": [
-            1.183,
-            1.217,
-            1.242
-          ],
-          "support": [
-            1.041,
-            1.009,
-            0.954
-          ],
-          "trigger": 1.326,
-          "ma20": 0.9936999999999999,
-          "ma50": 1.1191,
-          "ma200": 1.3291499999999998,
-          "status": "No buy",
-          "entry_lo": null,
-          "entry_hi": null,
-          "stop": null,
-          "why": "Downtrend. No buy zone until price closes back above the 50 day average (1.1191) or breaks the 42 day high (1.326)."
         }
       },
       {
@@ -823,6 +735,43 @@
           "profit_plan": "Sell about a third at each target. After target 1, move your stop to your entry price so the rest cannot turn into a loss. If price closes a day below the 20 day average before the targets, sell the rest: that exit beat fixed holding in the backtest.",
           "cancel": "Plan is wrong if price closes below 0.00323143. Sell there, no exceptions."
         }
+      },
+      {
+        "drawdown_pct": 53,
+        "base_range_pct": 81,
+        "divergence": false,
+        "rsi_lows": null,
+        "div_days_ago": null,
+        "vol_pickup": 5.7,
+        "above20": true,
+        "base_low": 0.0147,
+        "base_high": 0.0266,
+        "score": 3.57,
+        "symbol": "ID",
+        "price": 0.0196,
+        "note": "ID is 53% below its 6 month high and has moved in a 81% range for 30 days. No bullish divergence yet. Volume is picking up (5.7x its recent average). A bottom is only confirmed once price breaks above the base (0.0266) on a daily close. Below the base low (0.0147) the idea is wrong.",
+        "label": "Still swinging, no base yet",
+        "plan": {
+          "atr_pct": 7.6,
+          "resistance": [
+            0.0209,
+            0.022,
+            0.029
+          ],
+          "support": [
+            0.0188,
+            0.0147
+          ],
+          "trigger": 0.024,
+          "ma20": 0.01792,
+          "ma50": 0.01999,
+          "ma200": 0.0295215,
+          "status": "No buy",
+          "entry_lo": null,
+          "entry_hi": null,
+          "stop": null,
+          "why": "Downtrend. No buy zone until price closes back above the 50 day average (0.01999) or breaks the 42 day high (0.024)."
+        }
       }
     ],
     "bottoms_tested": "Tested on 2.7 years of these coins, 30 days later: the classic pattern (bullish divergence plus a tight base) averaged 5% down and rose only 32% of the time, worse than a random coin (up 44% of the time). Buying after the break above the base was worse still. Catching bottoms has no edge in this data.",
@@ -860,17 +809,17 @@
     ],
     "regime": {
       "mood": "Downtrend",
-      "breadth_pct": 22,
+      "breadth_pct": 23,
       "btc_above_50d": false,
       "btc_above_200d": false,
-      "summary": "The market is weak. BTC is below its 50 day average and below its 200 day average, and 22% of coins are above their 50 day average. Most breakouts fail even in good markets, so in a weak market protecting cash matters more than finding a winner. Today there is 1 signal. If you act, act only on those: read the caution flags, size so a stop out costs about 1% of your capital, and note the sell level. Should you invest at all? Only money you can afford to lose completely, and only after a few weeks of paper trading these signals."
+      "summary": "The market is weak. BTC is below its 50 day average and below its 200 day average, and 23% of coins are above their 50 day average. Most breakouts fail even in good markets, so in a weak market protecting cash matters more than finding a winner. There is no signal today, so by the rules there is nothing to buy. Use the lists below to learn the market and build your own watchlist, not as buy tips. Should you invest at all? Only money you can afford to lose completely, and only after a few weeks of paper trading these signals."
     },
     "global": {
-      "total_usd": 1789078690140.1936,
+      "total_usd": 1792298997151.262,
       "btc_dom": 55.3,
       "eth_dom": 10.8,
-      "total3_usd": 607091612150.6504,
-      "chg24h": -2.5
+      "total3_usd": 608089447137.6888,
+      "chg24h": -2.3
     },
     "fng": {
       "value": 16,
@@ -1036,37 +985,6 @@
         "note": "ARB is 0.9% above support at 0.1046, a recent swing low where buyers stepped in. Trend: downtrend. A daily close below 0.1046 breaks it."
       },
       {
-        "symbol": "ORCA",
-        "price": 1.078,
-        "support": 1.068,
-        "gap_pct": 0.94,
-        "trend": "Downtrend",
-        "ch30": -10.5,
-        "plan": {
-          "atr_pct": 5.9,
-          "resistance": [
-            1.183,
-            1.217,
-            1.242
-          ],
-          "support": [
-            1.041,
-            1.009,
-            0.954
-          ],
-          "trigger": 1.326,
-          "ma20": 0.9936999999999999,
-          "ma50": 1.1191,
-          "ma200": 1.3291499999999998,
-          "status": "No buy",
-          "entry_lo": null,
-          "entry_hi": null,
-          "stop": null,
-          "why": "Downtrend. No buy zone until price closes back above the 50 day average (1.1191) or breaks the 42 day high (1.326)."
-        },
-        "note": "ORCA is 0.9% above support at 1.068, a recent swing low where buyers stepped in. Trend: downtrend. A daily close below 1.068 breaks it."
-      },
-      {
         "symbol": "ID",
         "price": 0.0196,
         "support": 0.0194,
@@ -1188,6 +1106,37 @@
           "why": "Downtrend. No buy zone until price closes back above the 50 day average (1651.42) or breaks the 42 day high (1936.49)."
         },
         "note": "ETH is 2.7% above support at 1538, a recent swing low where buyers stepped in. Trend: downtrend. A daily close below 1538 breaks it."
+      },
+      {
+        "symbol": "GRAM",
+        "price": 0.727,
+        "support": 0.706,
+        "gap_pct": 2.97,
+        "trend": "Downtrend",
+        "ch30": -24.3,
+        "plan": {
+          "atr_pct": 5.4,
+          "resistance": [
+            0.789,
+            1.011,
+            1.29
+          ],
+          "support": [
+            0.706,
+            0.686,
+            0.626
+          ],
+          "trigger": 1.113,
+          "ma20": 0.75085,
+          "ma50": 0.8932800000000001,
+          "ma200": null,
+          "status": "No buy",
+          "entry_lo": null,
+          "entry_hi": null,
+          "stop": null,
+          "why": "Downtrend. No buy zone until price closes back above the 50 day average (0.89328) or breaks the 42 day high (1.113)."
+        },
+        "note": "GRAM is 3.0% above support at 0.706, a recent swing low where buyers stepped in. Trend: downtrend. A daily close below 0.706 breaks it."
       }
     ],
     "near_support_note": "Not a buy signal. In our backtests, buying bounces at support did no better than random entries, so this list is for watching only. A daily close below the support means it broke.",
@@ -1195,7 +1144,7 @@
       {
         "id": "prediction-markets",
         "name": "Prediction Markets",
-        "chg24h": 13.0,
+        "chg24h": 13.1,
         "mcap_busd": 1.5,
         "top": [
           "Rain",
@@ -1215,7 +1164,7 @@
       {
         "id": "decentralized-options",
         "name": "Options",
-        "chg24h": 11.4,
+        "chg24h": 11.6,
         "mcap_busd": 1.7,
         "top": [
           "Rain",
@@ -1226,7 +1175,7 @@
       {
         "id": "gambling",
         "name": "Gambling (GambleFi)",
-        "chg24h": 11.0,
+        "chg24h": 11.3,
         "mcap_busd": 1.7,
         "top": [
           "Rain",
@@ -1237,7 +1186,7 @@
       {
         "id": "ai-applications",
         "name": "AI Applications",
-        "chg24h": 3.5,
+        "chg24h": 3.9,
         "mcap_busd": 3.6,
         "top": [
           "Venice Token",
@@ -1246,9 +1195,20 @@
         ]
       },
       {
+        "id": "sidechain",
+        "name": "SideChain",
+        "chg24h": 2.7,
+        "mcap_busd": 1.2,
+        "top": [
+          "Starknet",
+          "Blockstack",
+          "Gnosis"
+        ]
+      },
+      {
         "id": "automated-market-maker-amm",
         "name": "Automated Market Maker (AMM)",
-        "chg24h": 1.6,
+        "chg24h": 2.0,
         "mcap_busd": 5.6,
         "top": [
           "Uniswap",
@@ -1257,34 +1217,18 @@
         ]
       },
       {
-        "id": "zero-knowledge-zk",
-        "name": "Zero Knowledge (ZK)",
-        "chg24h": 1.3,
-        "mcap_busd": 16.8,
+        "id": "artificial-intelligence",
+        "name": "Artificial Intelligence (AI)",
+        "chg24h": 1.7,
+        "mcap_busd": 15.5,
         "top": [
-          "Zcash",
-          "Midnight 3",
-          "Polygon Ecosystem Token"
-        ]
-      },
-      {
-        "id": "quantum-resistant",
-        "name": "Quantum-Resistant",
-        "chg24h": 1.0,
-        "mcap_busd": 21.5,
-        "top": [
-          "Zcash",
           "Near",
-          "Bittensor"
+          "Bittensor",
+          "Venice Token"
         ]
       }
     ],
     "global_history": [
-      {
-        "t": 1797777740,
-        "btc_dom": 53.2,
-        "total3": 631065939782.2607
-      },
       {
         "t": 1797778875,
         "btc_dom": 53.2,
@@ -2179,13 +2123,18 @@
         "t": 1798351859,
         "btc_dom": 55.3,
         "total3": 607091612150.6504
+      },
+      {
+        "t": 1798354869,
+        "btc_dom": 55.3,
+        "total3": 608089447137.6888
       }
     ],
     "rotation": {
       "state": "BTC DOMINANCE SQUEEZE",
       "text": "Money is hiding in BTC: altcoins lag BTC this week. Alt breakouts tend to fail in this phase.",
       "btc_7d": 4.8,
-      "alt_median_7d": -0.2,
+      "alt_median_7d": -0.5,
       "btc_dom_7d_change": 2.1,
       "how": "Compares the median 7 day move of all scanned altcoins with BTC, plus the 7 day change in BTC dominance once a week of history is stored."
     },
@@ -2194,13 +2143,13 @@
         "symbol": "PREDICT",
         "name": "Predict.fun",
         "sector": "Prediction Markets",
-        "mcap_musd": 110,
-        "rank": 210,
-        "price": 0.689573,
+        "mcap_musd": 112,
+        "rank": 209,
+        "price": 0.701337,
         "binance_days": null,
         "binance_days_min": null,
         "facts": [
-          "In Prediction Markets, a sector up 13.0% today."
+          "In Prediction Markets, a sector up 13.1% today."
         ],
         "risks": [
           "Only 16% of supply circulating, so unlocks can add selling."
@@ -2211,12 +2160,12 @@
         "name": "Alpha Arcade",
         "sector": "Prediction Markets",
         "mcap_musd": 5,
-        "rank": 1472,
+        "rank": 1469,
         "price": 0.00478828,
         "binance_days": null,
         "binance_days_min": null,
         "facts": [
-          "In Prediction Markets, a sector up 13.0% today.",
+          "In Prediction Markets, a sector up 13.1% today.",
           "-19% over 30 days, -14% over 7 days."
         ],
         "risks": [
@@ -2228,13 +2177,13 @@
         "name": "Opinion",
         "sector": "Prediction Markets",
         "mcap_musd": 4,
-        "rank": 1538,
-        "price": 0.02256369,
+        "rank": 1539,
+        "price": 0.02261655,
         "binance_days": null,
         "binance_days_min": null,
         "facts": [
-          "In Prediction Markets, a sector up 13.0% today.",
-          "-31% over 30 days, -4% over 7 days."
+          "In Prediction Markets, a sector up 13.1% today.",
+          "-32% over 30 days, -4% over 7 days."
         ],
         "risks": [
           "Small cap: thin order books and large swings.",
@@ -2247,12 +2196,12 @@
         "sector": "Prediction Markets",
         "mcap_musd": 2,
         "rank": 2268,
-        "price": 0.00878834,
+        "price": 0.00878433,
         "binance_days": null,
         "binance_days_min": null,
         "facts": [
-          "In Prediction Markets, a sector up 13.0% today.",
-          "-22% over 30 days, +6% over 7 days."
+          "In Prediction Markets, a sector up 13.1% today.",
+          "-23% over 30 days, +6% over 7 days."
         ],
         "risks": [
           "Small cap: thin order books and large swings.",
@@ -2264,12 +2213,12 @@
         "name": "A.T.M. by BaseVol",
         "sector": "Options",
         "mcap_musd": 0,
-        "rank": 6136,
+        "rank": 6137,
         "price": 0.00015057,
         "binance_days": null,
         "binance_days_min": null,
         "facts": [
-          "In Options, a sector up 11.4% today.",
+          "In Options, a sector up 11.6% today.",
           "-38% over 30 days, +14% over 7 days."
         ],
         "risks": [
@@ -2305,7 +2254,6 @@
     "MOVE",
     "NEAR",
     "ONDO",
-    "ORCA",
     "PEPE",
     "PNUT",
     "PUMP",
@@ -2323,7 +2271,7 @@
   ],
   "universe": {
     "top100_on_binance": 31,
-    "total": 40,
+    "total": 39,
     "rule": "Top 100 coins by market cap with at least $2M daily volume on Binance, plus any pair over $5M"
   },
   "last_brief_date": "2026-12-27"
