@@ -1,14 +1,14 @@
 {
-  "generated_utc": "2026-12-28 12:00",
+  "generated_utc": "2026-12-28 13:01",
   "scanned": 44,
   "market": {
     "BTC": {
-      "price": 48151.31,
-      "chg24h": -3.679
+      "price": 48324.97,
+      "chg24h": -2.937
     },
     "ETH": {
-      "price": 1529.18,
-      "chg24h": -4.303
+      "price": 1535.56,
+      "chg24h": -3.557
     }
   },
   "signals": [],
@@ -597,56 +597,56 @@
       {
         "symbol": "MAGMA",
         "name": "Magma Finance",
-        "rank": 182,
-        "ch24": 57.6,
+        "rank": 189,
+        "ch24": 59.8,
         "on_binance": false,
         "note": "Many people are searching for it on CoinGecko right now. That is attention, not quality, and attention often peaks near a top. Not in this screener's Binance list, so none of the checks here apply."
-      },
-      {
-        "symbol": "BTC",
-        "name": "Bitcoin",
-        "rank": 1,
-        "ch24": -3.8,
-        "on_binance": true,
-        "note": "Many people are searching for it on CoinGecko right now. That is attention, not quality, and attention often peaks near a top."
       },
       {
         "symbol": "TRUMP",
         "name": "Official Trump",
         "rank": 124,
-        "ch24": -4.5,
+        "ch24": -3.8,
         "on_binance": false,
         "note": "Many people are searching for it on CoinGecko right now. That is attention, not quality, and attention often peaks near a top. Not in this screener's Binance list, so none of the checks here apply."
+      },
+      {
+        "symbol": "VVV",
+        "name": "Venice Token",
+        "rank": 48,
+        "ch24": 1.0,
+        "on_binance": false,
+        "note": "Many people are searching for it on CoinGecko right now. That is attention, not quality, and attention often peaks near a top. Not in this screener's Binance list, so none of the checks here apply."
+      },
+      {
+        "symbol": "PEPE",
+        "name": "Pepe",
+        "rank": 49,
+        "ch24": -2.4,
+        "on_binance": true,
+        "note": "Many people are searching for it on CoinGecko right now. That is attention, not quality, and attention often peaks near a top."
+      },
+      {
+        "symbol": "PUMP",
+        "name": "Pump.fun",
+        "rank": 60,
+        "ch24": -0.7,
+        "on_binance": true,
+        "note": "Many people are searching for it on CoinGecko right now. That is attention, not quality, and attention often peaks near a top."
+      },
+      {
+        "symbol": "BTC",
+        "name": "Bitcoin",
+        "rank": 1,
+        "ch24": -3.0,
+        "on_binance": true,
+        "note": "Many people are searching for it on CoinGecko right now. That is attention, not quality, and attention often peaks near a top."
       },
       {
         "symbol": "SOL",
         "name": "Solana",
         "rank": 7,
-        "ch24": -3.4,
-        "on_binance": true,
-        "note": "Many people are searching for it on CoinGecko right now. That is attention, not quality, and attention often peaks near a top."
-      },
-      {
-        "symbol": "TAO",
-        "name": "Bittensor",
-        "rank": 38,
-        "ch24": -5.4,
-        "on_binance": true,
-        "note": "Many people are searching for it on CoinGecko right now. That is attention, not quality, and attention often peaks near a top."
-      },
-      {
-        "symbol": "STRK",
-        "name": "Starknet",
-        "rank": 99,
-        "ch24": -11.4,
-        "on_binance": true,
-        "note": "Many people are searching for it on CoinGecko right now. That is attention, not quality, and attention often peaks near a top."
-      },
-      {
-        "symbol": "NEAR",
-        "name": "NEAR Protocol",
-        "rank": 27,
-        "ch24": -5.5,
+        "ch24": -2.7,
         "on_binance": true,
         "note": "Many people are searching for it on CoinGecko right now. That is attention, not quality, and attention often peaks near a top."
       }
@@ -860,6 +860,21 @@
     "news": [
       {
         "source": "Cointelegraph",
+        "title": "eCash warns Cashtab breach may have exposed users\u2019 seed phrases",
+        "link": "https://cointelegraph.com/news/ecash-warns-malicious-wallet-exposed-users-seed-phrases?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound"
+      },
+      {
+        "source": "Cointelegraph",
+        "title": "Can crypto self-custody survive the next decade?",
+        "link": "https://cointelegraph.com/magazine/self-custody-hardware-wallets-next-decade?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound"
+      },
+      {
+        "source": "Cointelegraph",
+        "title": "UK clarifies when 0.5% transfer tax applies to tokenized funds",
+        "link": "https://cointelegraph.com/news/uk-tokenized-fund-tax-rules-05-transfer-tax?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound"
+      },
+      {
+        "source": "Cointelegraph",
         "title": "Nomura agrees to sell crypto subsidiary Laser Digital to Marex",
         "link": "https://cointelegraph.com/news/nomura-sell-crypto-subsidiary-laser-digital-2027?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound"
       },
@@ -872,21 +887,6 @@
         "source": "Cointelegraph",
         "title": "GOPAX partially resumes crypto deposits and withdrawals after 52-day halt",
         "link": "https://cointelegraph.com/news/gopax-resumes-crypto-deposits-withdrawals-52-day?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound"
-      },
-      {
-        "source": "Cointelegraph",
-        "title": "China warns of crypto mining malware targeting AI developers",
-        "link": "https://cointelegraph.com/news/china-ai-malware-mine-30-cryptocurrencies?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound"
-      },
-      {
-        "source": "Cointelegraph",
-        "title": "Here\u2019s what happened in crypto today",
-        "link": "https://cointelegraph.com/news/what-happened-in-crypto-today?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound"
-      },
-      {
-        "source": "Cointelegraph",
-        "title": "No \u2018Merry Christmas\u2019 for crypto as holiday hacks hit record high",
-        "link": "https://cointelegraph.com/news/no-merry-christmas-for-crypto-as-holiday-hacks-hit-record-high?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound"
       }
     ],
     "regime": {
@@ -897,11 +897,11 @@
       "summary": "The market is weak. BTC is below its 50 day average and below its 200 day average, and 19% of coins are above their 50 day average. Most breakouts fail even in good markets, so in a weak market protecting cash matters more than finding a winner. There is no signal today, so by the rules there is nothing to buy. Use the lists below to learn the market and build your own watchlist, not as buy tips. Should you invest at all? Only money you can afford to lose completely, and only after a few weeks of paper trading these signals."
     },
     "global": {
-      "total_usd": 1754695596808.987,
-      "btc_dom": 55.2,
+      "total_usd": 1756516361695.1958,
+      "btc_dom": 55.3,
       "eth_dom": 10.7,
-      "total3_usd": 598297306274.1105,
-      "chg24h": -5.4
+      "total3_usd": 598608338478.2853,
+      "chg24h": -5.7
     },
     "fng": {
       "value": 13,
@@ -1234,7 +1234,7 @@
       {
         "id": "yield-bearing-tokens",
         "name": "Yield-Bearing Tokens",
-        "chg24h": 0.2,
+        "chg24h": 0.1,
         "mcap_busd": 2.8,
         "top": [
           "Ondo Us Dollar Yield",
@@ -1254,10 +1254,32 @@
         ]
       },
       {
+        "id": "ai-applications",
+        "name": "AI Applications",
+        "chg24h": -0.7,
+        "mcap_busd": 3.6,
+        "top": [
+          "Venice Token",
+          "Pieverse",
+          "Quack Ai"
+        ]
+      },
+      {
+        "id": "ai-agents",
+        "name": "AI Agents",
+        "chg24h": -0.7,
+        "mcap_busd": 2.9,
+        "top": [
+          "Venice Token",
+          "Virtual Protocol",
+          "Kite 2"
+        ]
+      },
+      {
         "id": "base-native",
         "name": "Base Native",
         "chg24h": -0.8,
-        "mcap_busd": 100.4,
+        "mcap_busd": 100.5,
         "top": [
           "Usd Coin",
           "Usds",
@@ -1267,8 +1289,8 @@
       {
         "id": "trump-affiliated-tokens",
         "name": "Trump-Affiliated",
-        "chg24h": -0.9,
-        "mcap_busd": 2.4,
+        "chg24h": -0.8,
+        "mcap_busd": 2.5,
         "top": [
           "Usd1 Wlfi",
           "Official Trump",
@@ -1276,56 +1298,27 @@
         ]
       },
       {
+        "id": "timefi",
+        "name": "TimeFi",
+        "chg24h": -0.9,
+        "mcap_busd": 1.2,
+        "top": [
+          "Pieverse"
+        ]
+      },
+      {
         "id": "prediction-markets",
         "name": "Prediction Markets",
-        "chg24h": -1.5,
+        "chg24h": -1.1,
         "mcap_busd": 1.5,
         "top": [
           "Rain",
           "Predict Fun",
           "Overtime"
         ]
-      },
-      {
-        "id": "gambling",
-        "name": "Gambling (GambleFi)",
-        "chg24h": -1.6,
-        "mcap_busd": 1.7,
-        "top": [
-          "Rain",
-          "Predict Fun",
-          "Rollbit Coin"
-        ]
-      },
-      {
-        "id": "socialfi",
-        "name": "SocialFi",
-        "chg24h": -1.6,
-        "mcap_busd": 1.3,
-        "top": [
-          "Pump Fun",
-          "Swop 2",
-          "Project Galaxy"
-        ]
-      },
-      {
-        "id": "ai-agents",
-        "name": "AI Agents",
-        "chg24h": -1.8,
-        "mcap_busd": 2.9,
-        "top": [
-          "Venice Token",
-          "Virtual Protocol",
-          "Kite 2"
-        ]
       }
     ],
     "global_history": [
-      {
-        "t": 1797883282,
-        "btc_dom": 52.9,
-        "total3": 619375816124.6102
-      },
       {
         "t": 1797886887,
         "btc_dom": 53.0,
@@ -2220,6 +2213,11 @@
         "t": 1798459269,
         "btc_dom": 55.2,
         "total3": 598297306274.1105
+      },
+      {
+        "t": 1798462885,
+        "btc_dom": 55.3,
+        "total3": 598608338478.2853
       }
     ],
     "rotation": {
@@ -2230,79 +2228,7 @@
       "btc_dom_7d_change": 2.3,
       "how": "Compares the median 7 day move of all scanned altcoins with BTC, plus the 7 day change in BTC dominance once a week of history is stored."
     },
-    "sector_coins": [
-      {
-        "symbol": "LINK",
-        "name": "Chainlink",
-        "sector": "Base Native",
-        "mcap_musd": 5800,
-        "rank": 17,
-        "price": 7.45,
-        "binance_days": null,
-        "binance_days_min": 220,
-        "facts": [
-          "In Base Native, a sector down 0.8% today.",
-          "-19% over 30 days, -3% over 7 days.",
-          "Daily trend: downtrend."
-        ],
-        "risks": [
-          "Below its 50 day average: the trend is still down."
-        ]
-      },
-      {
-        "symbol": "AAVE",
-        "name": "Aave",
-        "sector": "Base Native",
-        "mcap_musd": 1408,
-        "rank": 53,
-        "price": 91.17,
-        "binance_days": null,
-        "binance_days_min": 220,
-        "facts": [
-          "In Base Native, a sector down 0.8% today.",
-          "-2% over 30 days, -3% over 7 days.",
-          "Daily trend: downtrend."
-        ],
-        "risks": [
-          "Below its 50 day average: the trend is still down."
-        ]
-      },
-      {
-        "symbol": "MORPHO",
-        "name": "Morpho",
-        "sector": "Base Native",
-        "mcap_musd": 1045,
-        "rank": 62,
-        "price": 1.47,
-        "binance_days": null,
-        "binance_days_min": null,
-        "facts": [
-          "In Base Native, a sector down 0.8% today.",
-          "-8% over 30 days, -10% over 7 days."
-        ],
-        "risks": [
-          "No standout risk in this data, which is not the same as safe."
-        ]
-      },
-      {
-        "symbol": "DOT",
-        "name": "Polkadot",
-        "sector": "Base Native",
-        "mcap_musd": 887,
-        "rank": 67,
-        "price": 0.515832,
-        "binance_days": null,
-        "binance_days_min": 220,
-        "facts": [
-          "In Base Native, a sector down 0.8% today.",
-          "-21% over 30 days, -8% over 7 days.",
-          "Daily trend: downtrend."
-        ],
-        "risks": [
-          "Below its 50 day average: the trend is still down."
-        ]
-      }
-    ]
+    "sector_coins": []
   },
   "scanned_symbols": [
     "AAVE",
