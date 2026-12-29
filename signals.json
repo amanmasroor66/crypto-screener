@@ -1,14 +1,14 @@
 {
-  "generated_utc": "2026-12-29 03:01",
+  "generated_utc": "2026-12-29 03:06",
   "scanned": 47,
   "market": {
     "BTC": {
-      "price": 48931.84,
-      "chg24h": 0.786
+      "price": 48930.16,
+      "chg24h": 0.768
     },
     "ETH": {
-      "price": 1575.89,
-      "chg24h": 1.039
+      "price": 1575.61,
+      "chg24h": 1.075
     }
   },
   "signals": [],
@@ -21,12 +21,12 @@
       "why": "Needs a daily close above 0.003501 on strong volume to trigger.",
       "symbol": "PUMP",
       "pair": "PUMPUSDT",
-      "qvol_musd": 20.7,
+      "qvol_musd": 20.8,
       "chg24h": 9.2,
       "research": {
         "source": "CoinGecko + news RSS",
         "verified": true,
-        "mcap_musd": 1228.5,
+        "mcap_musd": 1225.5,
         "rank": 58,
         "ath_drop_pct": 60.0,
         "circulating_pct": 35.0,
@@ -990,11 +990,11 @@
       "summary": "The market is weak. BTC is below its 50 day average and below its 200 day average, and 30% of coins are above their 50 day average. Most breakouts fail even in good markets, so in a weak market protecting cash matters more than finding a winner. There is no signal today, so by the rules there is nothing to buy. Use the lists below to learn the market and build your own watchlist, not as buy tips. Should you invest at all? Only money you can afford to lose completely, and only after a few weeks of paper trading these signals."
     },
     "global": {
-      "total_usd": 1804148037544.7737,
+      "total_usd": 1809525613932.7942,
       "btc_dom": 54.4,
       "eth_dom": 10.6,
-      "total3_usd": 631032768398.0508,
-      "chg24h": -1.2
+      "total3_usd": 632744369448.4917,
+      "chg24h": -0.7
     },
     "fng": {
       "value": 12,
@@ -1324,7 +1324,7 @@
       {
         "id": "ai-agents",
         "name": "AI Agents",
-        "chg24h": 8.2,
+        "chg24h": 8.4,
         "mcap_busd": 3.1,
         "top": [
           "Venice Token",
@@ -1333,20 +1333,9 @@
         ]
       },
       {
-        "id": "ai-applications",
-        "name": "AI Applications",
-        "chg24h": 6.9,
-        "mcap_busd": 3.9,
-        "top": [
-          "Venice Token",
-          "Pieverse",
-          "Quack Ai"
-        ]
-      },
-      {
         "id": "socialfi",
         "name": "SocialFi",
-        "chg24h": 6.7,
+        "chg24h": 7.1,
         "mcap_busd": 1.5,
         "top": [
           "Pump Fun",
@@ -1355,9 +1344,20 @@
         ]
       },
       {
+        "id": "ai-applications",
+        "name": "AI Applications",
+        "chg24h": 7.0,
+        "mcap_busd": 3.9,
+        "top": [
+          "Venice Token",
+          "Pieverse",
+          "Quack Ai"
+        ]
+      },
+      {
         "id": "automated-market-maker-amm",
         "name": "Automated Market Maker (AMM)",
-        "chg24h": 4.1,
+        "chg24h": 4.3,
         "mcap_busd": 5.9,
         "top": [
           "Uniswap",
@@ -1377,6 +1377,17 @@
         ]
       },
       {
+        "id": "quantum-resistant",
+        "name": "Quantum-Resistant",
+        "chg24h": 2.7,
+        "mcap_busd": 21.6,
+        "top": [
+          "Zcash",
+          "Near",
+          "Bittensor"
+        ]
+      },
+      {
         "id": "solana-meme-coins",
         "name": "Solana Meme",
         "chg24h": 2.7,
@@ -1388,21 +1399,10 @@
         ]
       },
       {
-        "id": "quantum-resistant",
-        "name": "Quantum-Resistant",
-        "chg24h": 2.6,
-        "mcap_busd": 21.5,
-        "top": [
-          "Zcash",
-          "Near",
-          "Bittensor"
-        ]
-      },
-      {
         "id": "privacy-coins",
         "name": "Privacy Coins",
-        "chg24h": 2.4,
-        "mcap_busd": 21.7,
+        "chg24h": 2.5,
+        "mcap_busd": 21.8,
         "top": [
           "Zcash",
           "Monero",
@@ -1411,11 +1411,6 @@
       }
     ],
     "global_history": [
-      {
-        "t": 1797937282,
-        "btc_dom": 54.3,
-        "total3": 591565059840.3849
-      },
       {
         "t": 1797940434,
         "btc_dom": 54.2,
@@ -2310,6 +2305,11 @@
         "t": 1798513273,
         "btc_dom": 54.4,
         "total3": 631032768398.0508
+      },
+      {
+        "t": 1798513576,
+        "btc_dom": 54.4,
+        "total3": 632744369448.4917
       }
     ],
     "rotation": {
@@ -2317,7 +2317,7 @@
       "text": "Money is hiding in BTC: altcoins lag BTC this week. Alt breakouts tend to fail in this phase.",
       "btc_7d": 8.8,
       "alt_median_7d": 2.4,
-      "btc_dom_7d_change": 0.1,
+      "btc_dom_7d_change": 0.2,
       "how": "Compares the median 7 day move of all scanned altcoins with BTC, plus the 7 day change in BTC dominance once a week of history is stored."
     },
     "sector_coins": [
@@ -2327,11 +2327,11 @@
         "sector": "AI Agents",
         "mcap_musd": 204,
         "rank": 139,
-        "price": 0.309632,
+        "price": 0.309677,
         "binance_days": null,
         "binance_days_min": null,
         "facts": [
-          "In AI Agents, a sector up 8.2% today.",
+          "In AI Agents, a sector up 8.4% today.",
           "-13% over 30 days, +7% over 7 days."
         ],
         "risks": [
@@ -2344,11 +2344,11 @@
         "sector": "AI Agents",
         "mcap_musd": 196,
         "rank": 144,
-        "price": 0.065607,
+        "price": 0.065767,
         "binance_days": null,
         "binance_days_min": null,
         "facts": [
-          "In AI Agents, a sector up 8.2% today.",
+          "In AI Agents, a sector up 8.4% today.",
           "-52% over 30 days, +13% over 7 days."
         ],
         "risks": [
@@ -2359,13 +2359,13 @@
         "symbol": "FET",
         "name": "Artificial Superintelligence Alliance",
         "sector": "AI Agents",
-        "mcap_musd": 175,
-        "rank": 152,
-        "price": 0.075817,
+        "mcap_musd": 176,
+        "rank": 153,
+        "price": 0.075954,
         "binance_days": null,
         "binance_days_min": null,
         "facts": [
-          "In AI Agents, a sector up 8.2% today.",
+          "In AI Agents, a sector up 8.4% today.",
           "-39% over 30 days, -6% over 7 days."
         ],
         "risks": [
@@ -2377,12 +2377,12 @@
         "name": "AWE Network",
         "sector": "AI Agents",
         "mcap_musd": 81,
-        "rank": 259,
-        "price": 0.04153668,
+        "rank": 258,
+        "price": 0.04174179,
         "binance_days": null,
         "binance_days_min": null,
         "facts": [
-          "In AI Agents, a sector up 8.2% today.",
+          "In AI Agents, a sector up 8.4% today.",
           "-16% over 30 days, +1% over 7 days."
         ],
         "risks": [
@@ -2393,13 +2393,13 @@
         "symbol": "PUMP",
         "name": "Pump.fun",
         "sector": "SocialFi",
-        "mcap_musd": 1232,
+        "mcap_musd": 1225,
         "rank": 58,
-        "price": 0.00355031,
+        "price": 0.00353249,
         "binance_days": null,
         "binance_days_min": 220,
         "facts": [
-          "In SocialFi, a sector up 6.7% today.",
+          "In SocialFi, a sector up 7.1% today.",
           "+38% over 30 days, +36% over 7 days.",
           "Daily trend: sideways."
         ],
@@ -2412,12 +2412,12 @@
         "name": "GAL (migrated to Gravity - G)",
         "sector": "SocialFi",
         "mcap_musd": 33,
-        "rank": 491,
-        "price": 0.257024,
+        "rank": 490,
+        "price": 0.257185,
         "binance_days": null,
         "binance_days_min": null,
         "facts": [
-          "In SocialFi, a sector up 6.7% today.",
+          "In SocialFi, a sector up 7.1% today.",
           "-26% over 30 days, +3% over 7 days."
         ],
         "risks": [
@@ -2430,11 +2430,11 @@
         "sector": "SocialFi",
         "mcap_musd": 25,
         "rank": 611,
-        "price": 0.00507131,
+        "price": 0.0050711,
         "binance_days": null,
         "binance_days_min": null,
         "facts": [
-          "In SocialFi, a sector up 6.7% today.",
+          "In SocialFi, a sector up 7.1% today.",
           "-7% over 30 days, +1% over 7 days."
         ],
         "risks": [
@@ -2446,12 +2446,12 @@
         "name": "Steem",
         "sector": "SocialFi",
         "mcap_musd": 23,
-        "rank": 634,
-        "price": 0.04104084,
+        "rank": 636,
+        "price": 0.04123464,
         "binance_days": null,
         "binance_days_min": null,
         "facts": [
-          "In SocialFi, a sector up 6.7% today.",
+          "In SocialFi, a sector up 7.1% today.",
           "-6% over 30 days, +10% over 7 days."
         ],
         "risks": [
