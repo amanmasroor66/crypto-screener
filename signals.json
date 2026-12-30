@@ -1,14 +1,14 @@
 {
-  "generated_utc": "2026-12-30 08:01",
-  "scanned": 51,
+  "generated_utc": "2026-12-30 09:01",
+  "scanned": 53,
   "market": {
     "BTC": {
-      "price": 48634.83,
-      "chg24h": 0.303
+      "price": 48829.11,
+      "chg24h": 0.264
     },
     "ETH": {
-      "price": 1574.81,
-      "chg24h": 1.286
+      "price": 1579.07,
+      "chg24h": 1.206
     }
   },
   "signals": [
@@ -24,8 +24,8 @@
       "why": "Down 67% from the 90 day high, now above its 20 day average with a higher low and 3.1x volume. Experimental: reversals lost money in the backtest.",
       "symbol": "PENGU",
       "pair": "PENGUUSDT",
-      "qvol_musd": 8.4,
-      "chg24h": 14.0,
+      "qvol_musd": 8.8,
+      "chg24h": 11.8,
       "score": 4.1,
       "research": {
         "source": "CoinGecko + news RSS",
@@ -68,8 +68,8 @@
       "why": "Needs a daily close above 3.38 on strong volume to trigger.",
       "symbol": "BANANA",
       "pair": "BANANAUSDT",
-      "qvol_musd": 32.7,
-      "chg24h": 102.6,
+      "qvol_musd": 35.5,
+      "chg24h": 87.4,
       "research": {
         "source": "CoinGecko + news RSS",
         "verified": false,
@@ -821,7 +821,7 @@
         "symbol": "TAO",
         "name": "Bittensor",
         "rank": 40,
-        "ch24": -6.8,
+        "ch24": -6.5,
         "on_binance": true,
         "note": "Many people are searching for it on CoinGecko right now. That is attention, not quality, and attention often peaks near a top."
       },
@@ -829,33 +829,25 @@
         "symbol": "MAGMA",
         "name": "Magma Finance",
         "rank": 68,
-        "ch24": 364.1,
+        "ch24": 367.0,
         "on_binance": false,
         "note": "Many people are searching for it on CoinGecko right now. That is attention, not quality, and attention often peaks near a top. Not in this screener's Binance list, so none of the checks here apply."
       },
       {
         "symbol": "VVV",
         "name": "Venice Token",
-        "rank": 44,
-        "ch24": -4.2,
+        "rank": 43,
+        "ch24": -5.2,
         "on_binance": false,
         "note": "Many people are searching for it on CoinGecko right now. That is attention, not quality, and attention often peaks near a top. Not in this screener's Binance list, so none of the checks here apply."
       },
       {
         "symbol": "BANANA",
         "name": "Banana Gun",
-        "rank": 585,
-        "ch24": 99.8,
+        "rank": 626,
+        "ch24": 80.5,
         "on_binance": true,
-        "note": "Many people are searching for it on CoinGecko right now. That is attention, not quality, and attention often peaks near a top. It is a small coin (rank 585), so moves both ways are violent."
-      },
-      {
-        "symbol": "SKYAI",
-        "name": "SkyAI",
-        "rank": 744,
-        "ch24": -58.1,
-        "on_binance": false,
-        "note": "Many people are searching for it on CoinGecko right now. That is attention, not quality, and attention often peaks near a top. It is a small coin (rank 744), so moves both ways are violent. Not in this screener's Binance list, so none of the checks here apply."
+        "note": "Many people are searching for it on CoinGecko right now. That is attention, not quality, and attention often peaks near a top. It is a small coin (rank 626), so moves both ways are violent."
       },
       {
         "symbol": "HYPE",
@@ -866,10 +858,18 @@
         "note": "Many people are searching for it on CoinGecko right now. That is attention, not quality, and attention often peaks near a top."
       },
       {
-        "symbol": "ZEC",
-        "name": "Zcash",
-        "rank": 10,
-        "ch24": 16.0,
+        "symbol": "STRK",
+        "name": "Starknet",
+        "rank": 94,
+        "ch24": 18.3,
+        "on_binance": true,
+        "note": "Many people are searching for it on CoinGecko right now. That is attention, not quality, and attention often peaks near a top."
+      },
+      {
+        "symbol": "NEAR",
+        "name": "NEAR Protocol",
+        "rank": 24,
+        "ch24": 6.6,
         "on_binance": true,
         "note": "Many people are searching for it on CoinGecko right now. That is attention, not quality, and attention often peaks near a top."
       }
@@ -1076,6 +1076,11 @@
     "news": [
       {
         "source": "Cointelegraph",
+        "title": "What EU crypto users need to know about the Jan. 1 tax deadline",
+        "link": "https://cointelegraph.com/news/eu-crypto-user-jan-1-dac8-tax-deadline?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound"
+      },
+      {
+        "source": "Cointelegraph",
         "title": "South Korea blocks Naver Financial\u2019s bid for Upbit operator Dunamu",
         "link": "https://cointelegraph.com/news/south-koreas-ftc-blocks-naver-acquisition-upbit-dunamu?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound"
       },
@@ -1098,26 +1103,21 @@
         "source": "Cointelegraph",
         "title": "21Shares to shutter 9 US crypto ETFs in January",
         "link": "https://cointelegraph.com/news/21shares-to-shutter-9-us-crypto-etfs-in-january?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound"
-      },
-      {
-        "source": "Cointelegraph",
-        "title": "Strategy adds 2,500 BTC, but Bitcoin holdings per share fall 5%",
-        "link": "https://cointelegraph.com/news/strategy-bought-2500-bitcoin-but-btc-per-share-fell-5?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound"
       }
     ],
     "regime": {
       "mood": "Downtrend",
-      "breadth_pct": 32,
+      "breadth_pct": 31,
       "btc_above_50d": false,
       "btc_above_200d": false,
-      "summary": "The market is weak. BTC is below its 50 day average and below its 200 day average, and 32% of coins are above their 50 day average. Most breakouts fail even in good markets, so in a weak market protecting cash matters more than finding a winner. Today there is 1 signal. If you act, act only on those: read the caution flags, size so a stop out costs about 1% of your capital, and note the sell level. Should you invest at all? Only money you can afford to lose completely, and only after a few weeks of paper trading these signals."
+      "summary": "The market is weak. BTC is below its 50 day average and below its 200 day average, and 31% of coins are above their 50 day average. Most breakouts fail even in good markets, so in a weak market protecting cash matters more than finding a winner. Today there is 1 signal. If you act, act only on those: read the caution flags, size so a stop out costs about 1% of your capital, and note the sell level. Should you invest at all? Only money you can afford to lose completely, and only after a few weeks of paper trading these signals."
     },
     "global": {
-      "total_usd": 1798581264179.2817,
-      "btc_dom": 54.2,
-      "eth_dom": 10.7,
-      "total3_usd": 632039122594.2538,
-      "chg24h": -1.6
+      "total_usd": 1778515546463.605,
+      "btc_dom": 55.1,
+      "eth_dom": 10.8,
+      "total3_usd": 605175798011.1864,
+      "chg24h": -2.2
     },
     "fng": {
       "value": 10,
@@ -1471,8 +1471,8 @@
       {
         "id": "zero-knowledge-zk",
         "name": "Zero Knowledge (ZK)",
-        "chg24h": 14.6,
-        "mcap_busd": 19.2,
+        "chg24h": 15.2,
+        "mcap_busd": 19.5,
         "top": [
           "Zcash",
           "Midnight 3",
@@ -1482,8 +1482,8 @@
       {
         "id": "quantum-resistant",
         "name": "Quantum-Resistant",
-        "chg24h": 11.8,
-        "mcap_busd": 24.0,
+        "chg24h": 12.4,
+        "mcap_busd": 24.2,
         "top": [
           "Zcash",
           "Near",
@@ -1493,8 +1493,8 @@
       {
         "id": "automated-market-maker-amm",
         "name": "Automated Market Maker (AMM)",
-        "chg24h": 11.7,
-        "mcap_busd": 6.5,
+        "chg24h": 12.0,
+        "mcap_busd": 6.6,
         "top": [
           "Uniswap",
           "Pump Fun",
@@ -1504,8 +1504,8 @@
       {
         "id": "privacy-coins",
         "name": "Privacy Coins",
-        "chg24h": 11.2,
-        "mcap_busd": 24.1,
+        "chg24h": 11.5,
+        "mcap_busd": 24.3,
         "top": [
           "Zcash",
           "Monero",
@@ -1515,8 +1515,8 @@
       {
         "id": "privacy-blockchain",
         "name": "Privacy Blockchain",
-        "chg24h": 10.1,
-        "mcap_busd": 6.8,
+        "chg24h": 10.3,
+        "mcap_busd": 6.9,
         "top": [
           "Canton Network",
           "Midnight 3",
@@ -1524,20 +1524,9 @@
         ]
       },
       {
-        "id": "privacy",
-        "name": "Privacy",
-        "chg24h": 7.7,
-        "mcap_busd": 39.0,
-        "top": [
-          "Zcash",
-          "Monero",
-          "Chainlink"
-        ]
-      },
-      {
         "id": "masternodes",
         "name": "Masternodes",
-        "chg24h": 7.7,
+        "chg24h": 8.5,
         "mcap_busd": 1.0,
         "top": [
           "Beldex",
@@ -1546,9 +1535,20 @@
         ]
       },
       {
+        "id": "privacy",
+        "name": "Privacy",
+        "chg24h": 7.9,
+        "mcap_busd": 39.3,
+        "top": [
+          "Zcash",
+          "Monero",
+          "Chainlink"
+        ]
+      },
+      {
         "id": "sidechain",
         "name": "SideChain",
-        "chg24h": 6.6,
+        "chg24h": 7.3,
         "mcap_busd": 1.1,
         "top": [
           "Starknet",
@@ -1558,11 +1558,6 @@
       }
     ],
     "global_history": [
-      {
-        "t": 1798041680,
-        "btc_dom": 53.7,
-        "total3": 623661316725.2781
-      },
       {
         "t": 1798045285,
         "btc_dom": 53.8,
@@ -2457,14 +2452,19 @@
         "t": 1798617684,
         "btc_dom": 54.2,
         "total3": 632039122594.2538
+      },
+      {
+        "t": 1798621287,
+        "btc_dom": 55.1,
+        "total3": 605175798011.1864
       }
     ],
     "rotation": {
-      "state": "NEUTRAL",
-      "text": "Altcoins and BTC are moving roughly together. No rotation either way.",
+      "state": "BTC DOMINANCE SQUEEZE",
+      "text": "Money is hiding in BTC: altcoins lag BTC this week. Alt breakouts tend to fail in this phase.",
       "btc_7d": 0.1,
       "alt_median_7d": -3.6,
-      "btc_dom_7d_change": 0.5,
+      "btc_dom_7d_change": 1.3,
       "how": "Compares the median 7 day move of all scanned altcoins with BTC, plus the 7 day change in BTC dominance once a week of history is stored."
     },
     "sector_coins": [
@@ -2472,14 +2472,14 @@
         "symbol": "ZEC",
         "name": "Zcash",
         "sector": "Zero Knowledge (ZK)",
-        "mcap_musd": 16184,
+        "mcap_musd": 16391,
         "rank": 10,
-        "price": 946.38,
+        "price": 958.52,
         "binance_days": null,
         "binance_days_min": 220,
         "facts": [
-          "In Zero Knowledge (ZK), a sector up 14.6% today.",
-          "+24% over 30 days, +33% over 7 days.",
+          "In Zero Knowledge (ZK), a sector up 15.2% today.",
+          "+26% over 30 days, +35% over 7 days.",
           "Daily trend: sideways."
         ],
         "risks": [
@@ -2490,30 +2490,31 @@
         "symbol": "NIGHT",
         "name": "Midnight",
         "sector": "Zero Knowledge (ZK)",
-        "mcap_musd": 743,
-        "rank": 73,
-        "price": 0.04472319,
+        "mcap_musd": 754,
+        "rank": 72,
+        "price": 0.04541006,
         "binance_days": null,
-        "binance_days_min": null,
+        "binance_days_min": 220,
         "facts": [
-          "In Zero Knowledge (ZK), a sector up 14.6% today.",
-          "-16% over 30 days, +19% over 7 days."
+          "In Zero Knowledge (ZK), a sector up 15.2% today.",
+          "-14% over 30 days, +19% over 7 days.",
+          "Daily trend: downtrend."
         ],
         "risks": [
-          "No standout risk in this data, which is not the same as safe."
+          "Below its 50 day average: the trend is still down."
         ]
       },
       {
         "symbol": "POL",
         "name": "POL (ex-MATIC)",
         "sector": "Zero Knowledge (ZK)",
-        "mcap_musd": 584,
+        "mcap_musd": 589,
         "rank": 87,
-        "price": 0.055151,
+        "price": 0.055592,
         "binance_days": null,
         "binance_days_min": null,
         "facts": [
-          "In Zero Knowledge (ZK), a sector up 14.6% today.",
+          "In Zero Knowledge (ZK), a sector up 15.2% today.",
           "-27% over 30 days, -2% over 7 days."
         ],
         "risks": [
@@ -2524,14 +2525,14 @@
         "symbol": "STRK",
         "name": "Starknet",
         "sector": "Zero Knowledge (ZK)",
-        "mcap_musd": 517,
+        "mcap_musd": 524,
         "rank": 94,
-        "price": 0.063996,
+        "price": 0.064918,
         "binance_days": null,
         "binance_days_min": 220,
         "facts": [
-          "In Zero Knowledge (ZK), a sector up 14.6% today.",
-          "+118% over 30 days, +18% over 7 days.",
+          "In Zero Knowledge (ZK), a sector up 15.2% today.",
+          "+122% over 30 days, +15% over 7 days.",
           "Daily trend: uptrend."
         ],
         "risks": [
@@ -2542,14 +2543,14 @@
         "symbol": "NEAR",
         "name": "NEAR Protocol",
         "sector": "Quantum-Resistant",
-        "mcap_musd": 3093,
-        "rank": 25,
-        "price": 2.35,
+        "mcap_musd": 3151,
+        "rank": 24,
+        "price": 2.39,
         "binance_days": null,
         "binance_days_min": 220,
         "facts": [
-          "In Quantum-Resistant, a sector up 11.8% today.",
-          "-22% over 30 days, +10% over 7 days.",
+          "In Quantum-Resistant, a sector up 12.4% today.",
+          "-20% over 30 days, +11% over 7 days.",
           "Daily trend: downtrend."
         ],
         "risks": [
@@ -2560,14 +2561,14 @@
         "symbol": "TAO",
         "name": "Bittensor",
         "sector": "Quantum-Resistant",
-        "mcap_musd": 1918,
+        "mcap_musd": 1938,
         "rank": 40,
-        "price": 163.43,
+        "price": 165.13,
         "binance_days": null,
         "binance_days_min": 220,
         "facts": [
-          "In Quantum-Resistant, a sector up 11.8% today.",
-          "-12% over 30 days, +1% over 7 days.",
+          "In Quantum-Resistant, a sector up 12.4% today.",
+          "-11% over 30 days, +1% over 7 days.",
           "Daily trend: sideways."
         ],
         "risks": [
@@ -2578,14 +2579,14 @@
         "symbol": "ALGO",
         "name": "Algorand",
         "sector": "Quantum-Resistant",
-        "mcap_musd": 1083,
+        "mcap_musd": 1087,
         "rank": 62,
-        "price": 0.119144,
+        "price": 0.119607,
         "binance_days": null,
         "binance_days_min": 220,
         "facts": [
-          "In Quantum-Resistant, a sector up 11.8% today.",
-          "+53% over 30 days, +11% over 7 days.",
+          "In Quantum-Resistant, a sector up 12.4% today.",
+          "+54% over 30 days, +12% over 7 days.",
           "Daily trend: uptrend."
         ],
         "risks": [
@@ -2596,14 +2597,14 @@
         "symbol": "INJ",
         "name": "Injective",
         "sector": "Quantum-Resistant",
-        "mcap_musd": 512,
+        "mcap_musd": 517,
         "rank": 95,
-        "price": 5.12,
+        "price": 5.17,
         "binance_days": null,
         "binance_days_min": 220,
         "facts": [
-          "In Quantum-Resistant, a sector up 11.8% today.",
-          "-15% over 30 days, +3% over 7 days.",
+          "In Quantum-Resistant, a sector up 12.4% today.",
+          "-14% over 30 days, +5% over 7 days.",
           "Daily trend: downtrend."
         ],
         "risks": [
@@ -2614,14 +2615,14 @@
         "symbol": "UNI",
         "name": "Uniswap",
         "sector": "Automated Market Maker (AMM)",
-        "mcap_musd": 2789,
+        "mcap_musd": 2811,
         "rank": 28,
-        "price": 4.61,
+        "price": 4.64,
         "binance_days": null,
         "binance_days_min": 220,
         "facts": [
-          "In Automated Market Maker (AMM), a sector up 11.7% today.",
-          "-2% over 30 days, +9% over 7 days.",
+          "In Automated Market Maker (AMM), a sector up 12.0% today.",
+          "-1% over 30 days, +9% over 7 days.",
           "Daily trend: downtrend."
         ],
         "risks": [
@@ -2632,14 +2633,14 @@
         "symbol": "PUMP",
         "name": "Pump.fun",
         "sector": "Automated Market Maker (AMM)",
-        "mcap_musd": 1186,
-        "rank": 59,
-        "price": 0.00342032,
+        "mcap_musd": 1209,
+        "rank": 58,
+        "price": 0.00348827,
         "binance_days": null,
         "binance_days_min": 220,
         "facts": [
-          "In Automated Market Maker (AMM), a sector up 11.7% today.",
-          "+28% over 30 days, +36% over 7 days.",
+          "In Automated Market Maker (AMM), a sector up 12.0% today.",
+          "+31% over 30 days, +35% over 7 days.",
           "Daily trend: uptrend."
         ],
         "risks": [
@@ -2656,7 +2657,7 @@
         "binance_days": null,
         "binance_days_min": null,
         "facts": [
-          "In Automated Market Maker (AMM), a sector up 11.7% today.",
+          "In Automated Market Maker (AMM), a sector up 12.0% today.",
           "-3% over 30 days, +4% over 7 days."
         ],
         "risks": [
@@ -2667,14 +2668,14 @@
         "symbol": "RAY",
         "name": "Raydium",
         "sector": "Automated Market Maker (AMM)",
-        "mcap_musd": 341,
+        "mcap_musd": 347,
         "rank": 108,
-        "price": 1.26,
+        "price": 1.29,
         "binance_days": null,
         "binance_days_min": null,
         "facts": [
-          "In Automated Market Maker (AMM), a sector up 11.7% today.",
-          "-4% over 30 days, +6% over 7 days."
+          "In Automated Market Maker (AMM), a sector up 12.0% today.",
+          "-2% over 30 days, +7% over 7 days."
         ],
         "risks": [
           "Only 49% of supply circulating, so unlocks can add selling."
@@ -2713,12 +2714,14 @@
     "LTC",
     "MEME",
     "NEAR",
+    "NIGHT",
     "ONDO",
     "PENGU",
     "PEPE",
     "PNUT",
     "PUMP",
     "QNT",
+    "SAGA",
     "SKY",
     "SOL",
     "STRK",
@@ -2735,8 +2738,8 @@
     "\u5e01\u5b89\u4eba\u751f"
   ],
   "universe": {
-    "top100_on_binance": 40,
-    "total": 50,
+    "top100_on_binance": 41,
+    "total": 52,
     "rule": "Top 100 coins by market cap with at least $2M daily volume on Binance, plus any pair over $5M"
   },
   "last_brief_date": "2026-12-30"
