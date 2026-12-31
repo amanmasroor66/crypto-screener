@@ -1,14 +1,14 @@
 {
-  "generated_utc": "2026-12-31 05:01",
-  "scanned": 66,
+  "generated_utc": "2026-12-31 06:01",
+  "scanned": 65,
   "market": {
     "BTC": {
-      "price": 51343.03,
-      "chg24h": 6.996
+      "price": 51424.0,
+      "chg24h": 5.596
     },
     "ETH": {
-      "price": 1647.91,
-      "chg24h": 6.613
+      "price": 1654.9,
+      "chg24h": 4.966
     }
   },
   "signals": [
@@ -24,14 +24,14 @@
       "why": "Closed above the 42 day high (0.1155) on 42.9x average volume.",
       "symbol": "RED",
       "pair": "REDUSDT",
-      "qvol_musd": 32.7,
-      "chg24h": 58.1,
+      "qvol_musd": 33.4,
+      "chg24h": 50.4,
       "score": 7,
       "research": {
         "source": "CoinGecko + news RSS",
         "verified": true,
-        "mcap_musd": 76.1,
-        "rank": 281,
+        "mcap_musd": 73.9,
+        "rank": 287,
         "ath_drop_pct": 87.0,
         "circulating_pct": 62.0,
         "news": [],
@@ -73,6 +73,63 @@
     },
     {
       "type": "Breakout",
+      "price": 0.02085,
+      "stop": 0.017667000000000002,
+      "risk_pct": 15.3,
+      "size_for_1pct_loss": 6.6,
+      "vol_ratio": 54.9,
+      "exit_below": 0.015689500000000002,
+      "experimental": false,
+      "why": "Closed above the 42 day high (0.01963) on 54.9x average volume.",
+      "symbol": "ENJ",
+      "pair": "ENJUSDT",
+      "qvol_musd": 16.0,
+      "chg24h": 58.2,
+      "score": 7,
+      "research": {
+        "source": "CoinGecko + news RSS",
+        "verified": false,
+        "news": [],
+        "flags": [
+          "CoinGecko may be showing a different coin with this ticker. Check the coin manually."
+        ],
+        "verdict": "Caution"
+      },
+      "plan": {
+        "atr_pct": 7.0,
+        "resistance": [
+          0.02475,
+          0.02597,
+          0.02769
+        ],
+        "support": [
+          0.01796,
+          0.0167,
+          0.01479
+        ],
+        "trigger": 0.01963,
+        "ma20": 0.015689500000000002,
+        "ma50": 0.0171868,
+        "ma200": 0.024972949999999997,
+        "status": "Signal active",
+        "entry_lo": 0.02085,
+        "entry_hi": 0.021267,
+        "stop": 0.017667000000000002,
+        "why": "Breakout signal today. Entry is near the signal price; do not chase more than about 2% above it.",
+        "tested": "Tested on the last 2.7 years of these coins: target 1 was reached 61% of the time and the stop was hit first 37% of the time. Following this plan, the average trade made about +2.5% after fees. A small edge, not a sure thing.",
+        "targets": [
+          0.02475,
+          0.02597,
+          0.02769
+        ],
+        "risk_pct": 15.3,
+        "size_for_1pct_loss": 6.6,
+        "profit_plan": "Sell about a third at each target. After target 1, move your stop to your entry price so the rest cannot turn into a loss. If price closes a day below the 20 day average before the targets, sell the rest: that exit beat fixed holding in the backtest.",
+        "cancel": "Plan is wrong if price closes below 0.017667. Sell there, no exceptions."
+      }
+    },
+    {
+      "type": "Breakout",
       "price": 0.07363,
       "stop": 0.0657,
       "risk_pct": 10.8,
@@ -83,8 +140,8 @@
       "why": "Closed above the 42 day high (0.073) on 2.6x average volume.",
       "symbol": "STRK",
       "pair": "STRKUSDT",
-      "qvol_musd": 64.4,
-      "chg24h": 33.3,
+      "qvol_musd": 63.9,
+      "chg24h": 29.8,
       "score": 6.6,
       "research": {
         "source": "CoinGecko + news RSS",
@@ -127,67 +184,6 @@
       }
     },
     {
-      "type": "Breakout",
-      "price": 0.02085,
-      "stop": 0.017667000000000002,
-      "risk_pct": 15.3,
-      "size_for_1pct_loss": 6.6,
-      "vol_ratio": 54.9,
-      "exit_below": 0.015689500000000002,
-      "experimental": false,
-      "why": "Closed above the 42 day high (0.01963) on 54.9x average volume.",
-      "symbol": "ENJ",
-      "pair": "ENJUSDT",
-      "qvol_musd": 14.3,
-      "chg24h": 37.4,
-      "score": 6,
-      "research": {
-        "source": "CoinGecko + news RSS",
-        "verified": true,
-        "mcap_musd": 41.7,
-        "rank": 421,
-        "ath_drop_pct": 100.0,
-        "circulating_pct": 99.0,
-        "news": [],
-        "flags": [
-          "Small cap ($42M). Hard to exit, so size down."
-        ],
-        "verdict": "Caution"
-      },
-      "plan": {
-        "atr_pct": 7.0,
-        "resistance": [
-          0.02475,
-          0.02597,
-          0.02769
-        ],
-        "support": [
-          0.01796,
-          0.0167,
-          0.01479
-        ],
-        "trigger": 0.01963,
-        "ma20": 0.015689500000000002,
-        "ma50": 0.0171868,
-        "ma200": 0.024972949999999997,
-        "status": "Signal active",
-        "entry_lo": 0.02085,
-        "entry_hi": 0.021267,
-        "stop": 0.017667000000000002,
-        "why": "Breakout signal today. Entry is near the signal price; do not chase more than about 2% above it.",
-        "tested": "Tested on the last 2.7 years of these coins: target 1 was reached 61% of the time and the stop was hit first 37% of the time. Following this plan, the average trade made about +2.5% after fees. A small edge, not a sure thing.",
-        "targets": [
-          0.02475,
-          0.02597,
-          0.02769
-        ],
-        "risk_pct": 15.3,
-        "size_for_1pct_loss": 6.6,
-        "profit_plan": "Sell about a third at each target. After target 1, move your stop to your entry price so the rest cannot turn into a loss. If price closes a day below the 20 day average before the targets, sell the rest: that exit beat fixed holding in the backtest.",
-        "cancel": "Plan is wrong if price closes below 0.017667. Sell there, no exceptions."
-      }
-    },
-    {
       "type": "Reversal",
       "price": 0.0636,
       "stop": 0.051842,
@@ -199,19 +195,19 @@
       "why": "Down 56% from the 90 day high, now above its 20 day average with a higher low and 27.2x volume. Experimental: reversals lost money in the backtest.",
       "symbol": "ARKM",
       "pair": "ARKMUSDT",
-      "qvol_musd": 7.8,
-      "chg24h": 13.7,
+      "qvol_musd": 7.9,
+      "chg24h": 13.1,
       "score": 6,
       "research": {
         "source": "CoinGecko + news RSS",
         "verified": true,
-        "mcap_musd": 46.3,
-        "rank": 397,
+        "mcap_musd": 46.9,
+        "rank": 394,
         "ath_drop_pct": 98.0,
         "circulating_pct": 73.0,
         "news": [],
         "flags": [
-          "Small cap ($46M). Hard to exit, so size down."
+          "Small cap ($47M). Hard to exit, so size down."
         ],
         "verdict": "Caution"
       },
@@ -250,15 +246,15 @@
       "why": "Closed above the 42 day high (0.18349) on 3.1x average volume.",
       "symbol": "JST",
       "pair": "JSTUSDT",
-      "qvol_musd": 3.2,
-      "chg24h": -2.9,
+      "qvol_musd": 3.5,
+      "chg24h": -5.2,
       "score": 5.1,
       "research": {
         "source": "CoinGecko + news RSS",
         "verified": true,
-        "mcap_musd": 1213.0,
+        "mcap_musd": 1182.3,
         "rank": 58,
-        "ath_drop_pct": 7.0,
+        "ath_drop_pct": 9.0,
         "circulating_pct": 67.0,
         "news": [],
         "flags": [],
@@ -303,14 +299,14 @@
       "why": "Needs a daily close above 984.18 on strong volume to trigger.",
       "symbol": "ZEC",
       "pair": "ZECUSDT",
-      "qvol_musd": 280.0,
-      "chg24h": 18.0,
+      "qvol_musd": 265.3,
+      "chg24h": 11.6,
       "research": {
         "source": "CoinGecko + news RSS",
         "verified": true,
-        "mcap_musd": 17710.8,
+        "mcap_musd": 17880.4,
         "rank": 10,
-        "ath_drop_pct": 68.0,
+        "ath_drop_pct": 67.0,
         "circulating_pct": 81.0,
         "news": [
           {
@@ -336,12 +332,12 @@
       "why": "Needs a daily close above 0.003575 on strong volume to trigger.",
       "symbol": "PUMP",
       "pair": "PUMPUSDT",
-      "qvol_musd": 19.1,
-      "chg24h": 9.2,
+      "qvol_musd": 17.8,
+      "chg24h": 5.6,
       "research": {
         "source": "CoinGecko + news RSS",
         "verified": true,
-        "mcap_musd": 1284.6,
+        "mcap_musd": 1270.7,
         "rank": 55,
         "ath_drop_pct": 58.0,
         "circulating_pct": 35.0,
@@ -1104,34 +1100,42 @@
     "new_listings": [],
     "trending": [
       {
-        "symbol": "STRK",
-        "name": "Starknet",
-        "rank": 81,
-        "ch24": 34.2,
+        "symbol": "ZEC",
+        "name": "Zcash",
+        "rank": 10,
+        "ch24": 11.4,
         "on_binance": true,
         "note": "Many people are searching for it on CoinGecko right now. That is attention, not quality, and attention often peaks near a top."
       },
       {
         "symbol": "TAO",
         "name": "Bittensor",
-        "rank": 43,
-        "ch24": -11.7,
+        "rank": 42,
+        "ch24": -10.0,
         "on_binance": true,
         "note": "Many people are searching for it on CoinGecko right now. That is attention, not quality, and attention often peaks near a top."
       },
       {
-        "symbol": "MAGMA",
-        "name": "Magma Finance",
-        "rank": 68,
-        "ch24": 23.0,
-        "on_binance": false,
-        "note": "Many people are searching for it on CoinGecko right now. That is attention, not quality, and attention often peaks near a top. Not in this screener's Binance list, so none of the checks here apply."
+        "symbol": "STRK",
+        "name": "Starknet",
+        "rank": 81,
+        "ch24": 28.2,
+        "on_binance": true,
+        "note": "Many people are searching for it on CoinGecko right now. That is attention, not quality, and attention often peaks near a top."
       },
       {
-        "symbol": "USDGO",
-        "name": "USDGO",
-        "rank": 57,
-        "ch24": -0.0,
+        "symbol": "POPCAT",
+        "name": "Popcat",
+        "rank": 578,
+        "ch24": 14.0,
+        "on_binance": false,
+        "note": "Many people are searching for it on CoinGecko right now. That is attention, not quality, and attention often peaks near a top. It is a small coin (rank 578), so moves both ways are violent. Not in this screener's Binance list, so none of the checks here apply."
+      },
+      {
+        "symbol": "MAGMA",
+        "name": "Magma Finance",
+        "rank": 67,
+        "ch24": 22.0,
         "on_binance": false,
         "note": "Many people are searching for it on CoinGecko right now. That is attention, not quality, and attention often peaks near a top. Not in this screener's Binance list, so none of the checks here apply."
       },
@@ -1139,25 +1143,17 @@
         "symbol": "BTC",
         "name": "Bitcoin",
         "rank": 1,
-        "ch24": 7.3,
+        "ch24": 5.5,
         "on_binance": true,
         "note": "Many people are searching for it on CoinGecko right now. That is attention, not quality, and attention often peaks near a top."
       },
       {
-        "symbol": "ZEC",
-        "name": "Zcash",
-        "rank": 10,
-        "ch24": 18.3,
-        "on_binance": true,
-        "note": "Many people are searching for it on CoinGecko right now. That is attention, not quality, and attention often peaks near a top."
-      },
-      {
-        "symbol": "NEAR",
-        "name": "NEAR Protocol",
-        "rank": 24,
-        "ch24": 17.5,
-        "on_binance": true,
-        "note": "Many people are searching for it on CoinGecko right now. That is attention, not quality, and attention often peaks near a top."
+        "symbol": "SKYAI",
+        "name": "SkyAI",
+        "rank": 791,
+        "ch24": -7.4,
+        "on_binance": false,
+        "note": "Many people are searching for it on CoinGecko right now. That is attention, not quality, and attention often peaks near a top. It is a small coin (rank 791), so moves both ways are violent. Not in this screener's Binance list, so none of the checks here apply."
       }
     ],
     "bottoms": [
@@ -1200,46 +1196,6 @@
           "entry_hi": null,
           "stop": null,
           "why": "Downtrend. No buy zone until price closes back above the 50 day average (0.107428) or breaks the 42 day high (0.1323)."
-        }
-      },
-      {
-        "drawdown_pct": 56,
-        "base_range_pct": 84,
-        "divergence": true,
-        "rsi_lows": [
-          33,
-          42
-        ],
-        "div_days_ago": 8,
-        "vol_pickup": 6.7,
-        "above20": true,
-        "base_low": 0.01162,
-        "base_high": 0.02139,
-        "score": 6.63,
-        "symbol": "CETUS",
-        "price": 0.01384,
-        "note": "CETUS is 56% below its 6 month high and has moved in a 84% range for 30 days. Bullish divergence: price made a lower low but RSI made a higher low (33 then 42), which means selling pressure is weakening. Volume is picking up (6.7x its recent average). A bottom is only confirmed once price breaks above the base (0.02139) on a daily close. Below the base low (0.01162) the idea is wrong.",
-        "label": "Still swinging, no base yet",
-        "plan": {
-          "atr_pct": 14.2,
-          "resistance": [
-            0.01598,
-            0.01708,
-            0.0182
-          ],
-          "support": [
-            0.01221,
-            0.01162
-          ],
-          "trigger": 0.02058,
-          "ma20": 0.013156999999999999,
-          "ma50": 0.014375,
-          "ma200": 0.01964715,
-          "status": "No buy",
-          "entry_lo": null,
-          "entry_hi": null,
-          "stop": null,
-          "why": "Downtrend. No buy zone until price closes back above the 50 day average (0.014375) or breaks the 42 day high (0.02058)."
         }
       },
       {
@@ -1363,10 +1319,54 @@
           "stop": null,
           "why": "Downtrend. No buy zone until price closes back above the 50 day average (2.77436) or breaks the 42 day high (3.559)."
         }
+      },
+      {
+        "drawdown_pct": 76,
+        "base_range_pct": 110,
+        "divergence": true,
+        "rsi_lows": [
+          21,
+          25
+        ],
+        "div_days_ago": 8,
+        "vol_pickup": 0.5,
+        "above20": false,
+        "base_low": 0.138,
+        "base_high": 0.2897,
+        "score": 4.51,
+        "symbol": "ONDO",
+        "price": 0.1483,
+        "note": "ONDO is 76% below its 6 month high and has moved in a 110% range for 30 days. Bullish divergence: price made a lower low but RSI made a higher low (21 then 25), which means selling pressure is weakening. A bottom is only confirmed once price breaks above the base (0.2897) on a daily close. Below the base low (0.138) the idea is wrong.",
+        "label": "Still swinging, no base yet",
+        "plan": {
+          "atr_pct": 11.1,
+          "resistance": [
+            0.2261,
+            0.2391,
+            0.2987
+          ],
+          "support": [
+            0.1403
+          ],
+          "trigger": 0.315,
+          "ma20": 0.181195,
+          "ma50": 0.24052800000000002,
+          "ma200": 0.3503245,
+          "status": "No buy",
+          "entry_lo": null,
+          "entry_hi": null,
+          "stop": null,
+          "why": "Downtrend. No buy zone until price closes back above the 50 day average (0.240528) or breaks the 42 day high (0.315)."
+        }
       }
     ],
     "bottoms_tested": "Tested on 2.7 years of these coins, 30 days later: the classic pattern (bullish divergence plus a tight base) averaged 5% down and rose only 32% of the time, worse than a random coin (up 44% of the time). Buying after the break above the base was worse still. Catching bottoms has no edge in this data.",
     "news": [
+      {
+        "source": "Cointelegraph",
+        "title": "Bitcoin dev stands by Waystone compromise despite NSA warning",
+        "link": "https://cointelegraph.com/news/bitcoin-dev-stands-by-waystone-compromise-despite-nsa-warning?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound"
+      },
       {
         "source": "Cointelegraph",
         "title": "Bitcoin briefly tops $51K as $350M in BTC shorts liquidated",
@@ -1376,11 +1376,6 @@
         "source": "Cointelegraph",
         "title": "NSA names cryptographic algorithms at risk from AI advances",
         "link": "https://cointelegraph.com/news/us-agencies-identify-cryptography-at-risk-from-ai-advances?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound"
-      },
-      {
-        "source": "Cointelegraph",
-        "title": "Here\u2019s what happened in crypto today",
-        "link": "https://cointelegraph.com/news/what-happened-in-crypto-today?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound"
       },
       {
         "source": "Cointelegraph",
@@ -1400,17 +1395,17 @@
     ],
     "regime": {
       "mood": "Downtrend",
-      "breadth_pct": 32,
+      "breadth_pct": 33,
       "btc_above_50d": false,
       "btc_above_200d": false,
-      "summary": "The market is weak. BTC is below its 50 day average and below its 200 day average, and 32% of coins are above their 50 day average. Most breakouts fail even in good markets, so in a weak market protecting cash matters more than finding a winner. Today there are 5 signals. If you act, act only on those: read the caution flags, size so a stop out costs about 1% of your capital, and note the sell level. Should you invest at all? Only money you can afford to lose completely, and only after a few weeks of paper trading these signals."
+      "summary": "The market is weak. BTC is below its 50 day average and below its 200 day average, and 33% of coins are above their 50 day average. Most breakouts fail even in good markets, so in a weak market protecting cash matters more than finding a winner. Today there are 5 signals. If you act, act only on those: read the caution flags, size so a stop out costs about 1% of your capital, and note the sell level. Should you invest at all? Only money you can afford to lose completely, and only after a few weeks of paper trading these signals."
     },
     "global": {
-      "total_usd": 1873569954648.3977,
-      "btc_dom": 55.0,
+      "total_usd": 1873780010485.9697,
+      "btc_dom": 54.9,
       "eth_dom": 10.7,
-      "total3_usd": 642446904315.8408,
-      "chg24h": 2.4
+      "total3_usd": 642927798903.1166,
+      "chg24h": 2.2
     },
     "fng": {
       "value": 19,
@@ -1739,7 +1734,7 @@
       {
         "id": "bitcoin-layer-2",
         "name": "Bitcoin Sidechains",
-        "chg24h": 21.1,
+        "chg24h": 18.3,
         "mcap_busd": 1.1,
         "top": [
           "Starknet",
@@ -1750,7 +1745,7 @@
       {
         "id": "sidechain",
         "name": "SideChain",
-        "chg24h": 18.4,
+        "chg24h": 15.8,
         "mcap_busd": 1.3,
         "top": [
           "Starknet",
@@ -1759,31 +1754,9 @@
         ]
       },
       {
-        "id": "zero-knowledge-zk",
-        "name": "Zero Knowledge (ZK)",
-        "chg24h": 16.8,
-        "mcap_busd": 21.0,
-        "top": [
-          "Zcash",
-          "Midnight 3",
-          "Starknet"
-        ]
-      },
-      {
-        "id": "data-availability",
-        "name": "Data Availability",
-        "chg24h": 15.9,
-        "mcap_busd": 3.9,
-        "top": [
-          "Near",
-          "Celestia",
-          "Unibase"
-        ]
-      },
-      {
         "id": "rollup",
         "name": "Rollup",
-        "chg24h": 15.6,
+        "chg24h": 12.8,
         "mcap_busd": 1.9,
         "top": [
           "Arbitrum",
@@ -1792,9 +1765,31 @@
         ]
       },
       {
+        "id": "data-availability",
+        "name": "Data Availability",
+        "chg24h": 12.0,
+        "mcap_busd": 3.9,
+        "top": [
+          "Near",
+          "Celestia",
+          "Unibase"
+        ]
+      },
+      {
+        "id": "zero-knowledge-zk",
+        "name": "Zero Knowledge (ZK)",
+        "chg24h": 10.4,
+        "mcap_busd": 21.0,
+        "top": [
+          "Zcash",
+          "Midnight 3",
+          "Starknet"
+        ]
+      },
+      {
         "id": "quantum-resistant",
         "name": "Quantum-Resistant",
-        "chg24h": 14.7,
+        "chg24h": 9.4,
         "mcap_busd": 26.0,
         "top": [
           "Zcash",
@@ -1803,21 +1798,21 @@
         ]
       },
       {
-        "id": "privacy-coins",
-        "name": "Privacy Coins",
-        "chg24h": 12.3,
-        "mcap_busd": 25.6,
+        "id": "automated-market-maker-amm",
+        "name": "Automated Market Maker (AMM)",
+        "chg24h": 8.4,
+        "mcap_busd": 6.9,
         "top": [
-          "Zcash",
-          "Monero",
-          "Decred"
+          "Uniswap",
+          "Pump Fun",
+          "Magma Finance"
         ]
       },
       {
         "id": "privacy-blockchain",
         "name": "Privacy Blockchain",
-        "chg24h": 11.6,
-        "mcap_busd": 7.3,
+        "chg24h": 8.3,
+        "mcap_busd": 7.2,
         "top": [
           "Canton Network",
           "Midnight 3",
@@ -1826,11 +1821,6 @@
       }
     ],
     "global_history": [
-      {
-        "t": 1798113674,
-        "btc_dom": 54.1,
-        "total3": 633306171260.2512
-      },
       {
         "t": 1798117279,
         "btc_dom": 54.1,
@@ -2725,6 +2715,11 @@
         "t": 1798693294,
         "btc_dom": 55.0,
         "total3": 642446904315.8408
+      },
+      {
+        "t": 1798696884,
+        "btc_dom": 54.9,
+        "total3": 642927798903.1166
       }
     ],
     "rotation": {
@@ -2732,7 +2727,7 @@
       "text": "Money is hiding in BTC: altcoins lag BTC this week. Alt breakouts tend to fail in this phase.",
       "btc_7d": 6.2,
       "alt_median_7d": 0.8,
-      "btc_dom_7d_change": 0.9,
+      "btc_dom_7d_change": 0.8,
       "how": "Compares the median 7 day move of all scanned altcoins with BTC, plus the 7 day change in BTC dominance once a week of history is stored."
     },
     "sector_coins": [
@@ -2740,14 +2735,14 @@
         "symbol": "STRK",
         "name": "Starknet",
         "sector": "Bitcoin Sidechains",
-        "mcap_musd": 664,
+        "mcap_musd": 673,
         "rank": 81,
-        "price": 0.08223,
+        "price": 0.083432,
         "binance_days": null,
         "binance_days_min": 220,
         "facts": [
-          "In Bitcoin Sidechains, a sector up 21.1% today.",
-          "+176% over 30 days, +53% over 7 days.",
+          "In Bitcoin Sidechains, a sector up 18.3% today.",
+          "+185% over 30 days, +54% over 7 days.",
           "Daily trend: uptrend."
         ],
         "risks": [
@@ -2758,13 +2753,13 @@
         "symbol": "STX",
         "name": "Stacks",
         "sector": "Bitcoin Sidechains",
-        "mcap_musd": 351,
+        "mcap_musd": 352,
         "rank": 108,
-        "price": 0.185393,
+        "price": 0.185945,
         "binance_days": null,
         "binance_days_min": null,
         "facts": [
-          "In Bitcoin Sidechains, a sector up 21.1% today.",
+          "In Bitcoin Sidechains, a sector up 18.3% today.",
           "-31% over 30 days, +4% over 7 days."
         ],
         "risks": [
@@ -2777,11 +2772,11 @@
         "sector": "SideChain",
         "mcap_musd": 183,
         "rank": 152,
-        "price": 69.31,
+        "price": 69.27,
         "binance_days": null,
         "binance_days_min": null,
         "facts": [
-          "In SideChain, a sector up 18.4% today.",
+          "In SideChain, a sector up 15.8% today.",
           "-22% over 30 days, +1% over 7 days."
         ],
         "risks": [
@@ -2789,35 +2784,17 @@
         ]
       },
       {
-        "symbol": "ZEC",
-        "name": "Zcash",
-        "sector": "Zero Knowledge (ZK)",
-        "mcap_musd": 17680,
-        "rank": 10,
-        "price": 1033.89,
-        "binance_days": null,
-        "binance_days_min": 220,
-        "facts": [
-          "In Zero Knowledge (ZK), a sector up 16.8% today.",
-          "+23% over 30 days, +48% over 7 days.",
-          "Daily trend: sideways."
-        ],
-        "risks": [
-          "No standout risk in this data, which is not the same as safe."
-        ]
-      },
-      {
-        "symbol": "NIGHT",
-        "name": "Midnight",
-        "sector": "Zero Knowledge (ZK)",
+        "symbol": "ARB",
+        "name": "Arbitrum",
+        "sector": "Rollup",
         "mcap_musd": 728,
         "rank": 76,
-        "price": 0.04382937,
+        "price": 0.101003,
         "binance_days": null,
         "binance_days_min": 220,
         "facts": [
-          "In Zero Knowledge (ZK), a sector up 16.8% today.",
-          "-16% over 30 days, +20% over 7 days.",
+          "In Rollup, a sector up 12.8% today.",
+          "-14% over 30 days, -5% over 7 days.",
           "Daily trend: downtrend."
         ],
         "risks": [
@@ -2825,39 +2802,56 @@
         ]
       },
       {
-        "symbol": "POL",
-        "name": "POL (ex-MATIC)",
-        "sector": "Zero Knowledge (ZK)",
-        "mcap_musd": 610,
-        "rank": 87,
-        "price": 0.057604,
-        "binance_days": null,
-        "binance_days_min": 220,
-        "facts": [
-          "In Zero Knowledge (ZK), a sector up 16.8% today.",
-          "-25% over 30 days, +3% over 7 days.",
-          "Daily trend: downtrend."
-        ],
-        "risks": [
-          "Below its 50 day average: the trend is still down."
-        ]
-      },
-      {
-        "symbol": "ZK",
-        "name": "ZKsync",
-        "sector": "Zero Knowledge (ZK)",
-        "mcap_musd": 76,
-        "rank": 284,
-        "price": 0.00653547,
+        "symbol": "OP",
+        "name": "Optimism",
+        "sector": "Rollup",
+        "mcap_musd": 151,
+        "rank": 172,
+        "price": 0.065982,
         "binance_days": null,
         "binance_days_min": null,
         "facts": [
-          "In Zero Knowledge (ZK), a sector up 16.8% today.",
-          "+5% over 30 days, +7% over 7 days."
+          "In Rollup, a sector up 12.8% today.",
+          "-9% over 30 days, +3% over 7 days."
+        ],
+        "risks": [
+          "Only 53% of supply circulating, so unlocks can add selling."
+        ]
+      },
+      {
+        "symbol": "IMX",
+        "name": "Immutable",
+        "sector": "Rollup",
+        "mcap_musd": 66,
+        "rank": 315,
+        "price": 0.073034,
+        "binance_days": null,
+        "binance_days_min": null,
+        "facts": [
+          "In Rollup, a sector up 12.8% today.",
+          "-23% over 30 days, +7% over 7 days."
         ],
         "risks": [
           "Small cap: thin order books and large swings.",
-          "Only 55% of supply circulating, so unlocks can add selling."
+          "Only 45% of supply circulating, so unlocks can add selling."
+        ]
+      },
+      {
+        "symbol": "CKB",
+        "name": "Nervos Network",
+        "sector": "Rollup",
+        "mcap_musd": 64,
+        "rank": 319,
+        "price": 0.00128167,
+        "binance_days": null,
+        "binance_days_min": 220,
+        "facts": [
+          "In Rollup, a sector up 12.8% today.",
+          "+56% over 30 days, +4% over 7 days.",
+          "Daily trend: uptrend."
+        ],
+        "risks": [
+          "Small cap: thin order books and large swings."
         ]
       }
     ]
@@ -2875,7 +2869,6 @@
     "BCH",
     "BNB",
     "BTC",
-    "CETUS",
     "CKB",
     "COW",
     "DASH",
@@ -2931,7 +2924,7 @@
   ],
   "universe": {
     "top100_on_binance": 48,
-    "total": 65,
+    "total": 64,
     "rule": "Top 100 coins by market cap with at least $2M daily volume on Binance, plus any pair over $5M"
   },
   "last_brief_date": "2026-12-31"
