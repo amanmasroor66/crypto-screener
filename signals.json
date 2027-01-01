@@ -1,14 +1,14 @@
 {
-  "generated_utc": "2027-01-01 13:01",
+  "generated_utc": "2027-01-01 13:04",
   "scanned": 50,
   "market": {
     "BTC": {
-      "price": 49386.48,
-      "chg24h": -3.251
+      "price": 49425.48,
+      "chg24h": -3.025
     },
     "ETH": {
-      "price": 1616.0,
-      "chg24h": -1.528
+      "price": 1616.79,
+      "chg24h": -1.253
     }
   },
   "signals": [
@@ -24,13 +24,13 @@
       "why": "Closed above the 42 day high (993.5) on 2.0x average volume.",
       "symbol": "ZEC",
       "pair": "ZECUSDT",
-      "qvol_musd": 167.1,
-      "chg24h": -3.3,
+      "qvol_musd": 166.9,
+      "chg24h": -3.0,
       "score": 6.0,
       "research": {
         "source": "CoinGecko + news RSS",
         "verified": true,
-        "mcap_musd": 17480.5,
+        "mcap_musd": 17494.3,
         "rank": 10,
         "ath_drop_pct": 68.0,
         "circulating_pct": 81.0,
@@ -94,14 +94,14 @@
       "why": "Down 51% from the 90 day high, now above its 20 day average with a higher low and 20.3x volume. Experimental: reversals lost money in the backtest.",
       "symbol": "AMP",
       "pair": "AMPUSDT",
-      "qvol_musd": 5.3,
-      "chg24h": -17.1,
+      "qvol_musd": 5.2,
+      "chg24h": -13.5,
       "score": 6,
       "research": {
         "source": "CoinGecko + news RSS",
         "verified": true,
-        "mcap_musd": 41.8,
-        "rank": 417,
+        "mcap_musd": 41.9,
+        "rank": 416,
         "ath_drop_pct": 100.0,
         "circulating_pct": 90.0,
         "news": [],
@@ -145,15 +145,15 @@
       "why": "Closed above the 42 day high (0.003605) on 2.1x average volume.",
       "symbol": "PUMP",
       "pair": "PUMPUSDT",
-      "qvol_musd": 13.3,
-      "chg24h": -2.0,
+      "qvol_musd": 13.2,
+      "chg24h": -2.2,
       "score": 4.1,
       "research": {
         "source": "CoinGecko + news RSS",
         "verified": true,
-        "mcap_musd": 1298.1,
+        "mcap_musd": 1300.9,
         "rank": 55,
-        "ath_drop_pct": 58.0,
+        "ath_drop_pct": 57.0,
         "circulating_pct": 35.0,
         "news": [],
         "flags": [
@@ -204,12 +204,12 @@
       "why": "Needs a daily close above 72.21 on strong volume to trigger.",
       "symbol": "HYPE",
       "pair": "HYPEUSDT",
-      "qvol_musd": 49.9,
-      "chg24h": 0.3,
+      "qvol_musd": 49.8,
+      "chg24h": 0.7,
       "research": {
         "source": "CoinGecko + news RSS",
         "verified": true,
-        "mcap_musd": 16815.1,
+        "mcap_musd": 16858.0,
         "rank": 11,
         "ath_drop_pct": 27.0,
         "circulating_pct": 23.0,
@@ -1550,7 +1550,7 @@
       {
         "id": "timefi",
         "name": "TimeFi",
-        "chg24h": 1.6,
+        "chg24h": 1.3,
         "mcap_busd": 1.1,
         "top": [
           "Pieverse"
@@ -1559,12 +1559,23 @@
       {
         "id": "data-availability",
         "name": "Data Availability",
-        "chg24h": 0.8,
+        "chg24h": 0.7,
         "mcap_busd": 4.1,
         "top": [
           "Near",
           "Celestia",
           "Unibase"
+        ]
+      },
+      {
+        "id": "decentralized-derivatives",
+        "name": "Derivatives",
+        "chg24h": 0.3,
+        "mcap_busd": 18.6,
+        "top": [
+          "Hyperliquid",
+          "Lighter",
+          "Derive"
         ]
       },
       {
@@ -1579,14 +1590,14 @@
         ]
       },
       {
-        "id": "decentralized-derivatives",
-        "name": "Derivatives",
-        "chg24h": -0.0,
-        "mcap_busd": 18.6,
+        "id": "decentralized-perpetuals",
+        "name": "Perpetuals",
+        "chg24h": 0.1,
+        "mcap_busd": 20.9,
         "top": [
           "Hyperliquid",
-          "Lighter",
-          "Derive"
+          "Aster 2",
+          "Jupiter Exchange Solana"
         ]
       },
       {
@@ -1601,14 +1612,25 @@
         ]
       },
       {
-        "id": "real-world-assets-rwa",
-        "name": "Real World Assets (RWA)",
+        "id": "yield-bearing-tokens",
+        "name": "Yield-Bearing Tokens",
         "chg24h": -0.1,
-        "mcap_busd": 70.5,
+        "mcap_busd": 2.8,
         "top": [
-          "Figure Heloc",
-          "Chainlink",
-          "Stellar"
+          "Ondo Us Dollar Yield",
+          "Susdai",
+          "Spark Usdc"
+        ]
+      },
+      {
+        "id": "decentralized-options",
+        "name": "Options",
+        "chg24h": -0.1,
+        "mcap_busd": 1.6,
+        "top": [
+          "Rain",
+          "Derive",
+          "Strike 2"
         ]
       },
       {
@@ -2531,7 +2553,7 @@
         "total3": 606811880444.9303
       },
       {
-        "t": 1798808485,
+        "t": 1798808704,
         "btc_dom": 55.2,
         "total3": 607557537563.8599
       }
@@ -2549,13 +2571,13 @@
         "symbol": "NEAR",
         "name": "NEAR Protocol",
         "sector": "Data Availability",
-        "mcap_musd": 3545,
+        "mcap_musd": 3546,
         "rank": 24,
         "price": 2.69,
         "binance_days": null,
         "binance_days_min": 220,
         "facts": [
-          "In Data Availability, a sector up 0.8% today.",
+          "In Data Availability, a sector up 0.7% today.",
           "-14% over 30 days, +19% over 7 days.",
           "Daily trend: downtrend."
         ],
@@ -2567,13 +2589,13 @@
         "symbol": "TIA",
         "name": "Celestia",
         "sector": "Data Availability",
-        "mcap_musd": 268,
+        "mcap_musd": 267,
         "rank": 125,
-        "price": 0.267359,
+        "price": 0.266134,
         "binance_days": null,
         "binance_days_min": null,
         "facts": [
-          "In Data Availability, a sector up 0.8% today.",
+          "In Data Availability, a sector up 0.7% today.",
           "-19% over 30 days, +8% over 7 days."
         ],
         "risks": [
@@ -2586,11 +2608,11 @@
         "sector": "Data Availability",
         "mcap_musd": 76,
         "rank": 280,
-        "price": 0.068699,
+        "price": 0.068747,
         "binance_days": null,
         "binance_days_min": null,
         "facts": [
-          "In Data Availability, a sector up 0.8% today.",
+          "In Data Availability, a sector up 0.7% today.",
           "-35% over 30 days, -4% over 7 days."
         ],
         "risks": [
@@ -2603,12 +2625,12 @@
         "name": "Syscoin",
         "sector": "Data Availability",
         "mcap_musd": 2,
-        "rank": 2120,
-        "price": 0.00191467,
+        "rank": 2119,
+        "price": 0.00191473,
         "binance_days": null,
         "binance_days_min": null,
         "facts": [
-          "In Data Availability, a sector up 0.8% today.",
+          "In Data Availability, a sector up 0.7% today.",
           "-0% over 30 days, +4% over 7 days."
         ],
         "risks": [
@@ -2616,68 +2638,69 @@
         ]
       },
       {
-        "symbol": "BEAM",
-        "name": "Beam",
-        "sector": "Gaming (GameFi)",
-        "mcap_musd": 188,
-        "rank": 148,
-        "price": 0.00327933,
-        "binance_days": null,
+        "symbol": "HYPE",
+        "name": "Hyperliquid",
+        "sector": "Derivatives",
+        "mcap_musd": 16872,
+        "rank": 11,
+        "price": 71.87,
+        "binance_days": 99,
         "binance_days_min": null,
         "facts": [
-          "In Gaming (GameFi), a sector up 0.3% today.",
-          "-3% over 30 days, -3% over 7 days."
+          "In Derivatives, a sector up 0.3% today.",
+          "+7% over 30 days, +2% over 7 days.",
+          "Daily trend: uptrend."
         ],
         "risks": [
-          "No standout risk in this data, which is not the same as safe."
+          "Only 23% of supply circulating, so unlocks can add selling."
         ]
       },
       {
-        "symbol": "FLOKI",
-        "name": "FLOKI",
-        "sector": "Gaming (GameFi)",
-        "mcap_musd": 141,
-        "rank": 180,
-        "price": 1.46e-05,
+        "symbol": "LIT",
+        "name": "Lighter",
+        "sector": "Derivatives",
+        "mcap_musd": 615,
+        "rank": 83,
+        "price": 2.46,
         "binance_days": null,
         "binance_days_min": null,
         "facts": [
-          "In Gaming (GameFi), a sector up 0.3% today.",
-          "-12% over 30 days, -7% over 7 days."
+          "In Derivatives, a sector up 0.3% today.",
+          "-14% over 30 days, -1% over 7 days."
         ],
         "risks": [
-          "Only 48% of supply circulating, so unlocks can add selling."
+          "Only 25% of supply circulating, so unlocks can add selling."
         ]
       },
       {
-        "symbol": "AXS",
-        "name": "Axie Infinity",
-        "sector": "Gaming (GameFi)",
-        "mcap_musd": 97,
-        "rank": 238,
-        "price": 0.548026,
+        "symbol": "PENDLE",
+        "name": "Pendle",
+        "sector": "Derivatives",
+        "mcap_musd": 173,
+        "rank": 156,
+        "price": 0.993184,
         "binance_days": null,
         "binance_days_min": null,
         "facts": [
-          "In Gaming (GameFi), a sector up 0.3% today.",
-          "-14% over 30 days, -0% over 7 days."
+          "In Derivatives, a sector up 0.3% today.",
+          "-17% over 30 days, +0% over 7 days."
         ],
         "risks": [
-          "Small cap: thin order books and large swings."
+          "Only 60% of supply circulating, so unlocks can add selling."
         ]
       },
       {
-        "symbol": "MANA",
-        "name": "Decentraland",
-        "sector": "Gaming (GameFi)",
-        "mcap_musd": 87,
-        "rank": 253,
-        "price": 0.04405454,
+        "symbol": "AWE",
+        "name": "AWE Network",
+        "sector": "Derivatives",
+        "mcap_musd": 83,
+        "rank": 261,
+        "price": 0.04263778,
         "binance_days": null,
         "binance_days_min": null,
         "facts": [
-          "In Gaming (GameFi), a sector up 0.3% today.",
-          "-20% over 30 days, -8% over 7 days."
+          "In Derivatives, a sector up 0.3% today.",
+          "-12% over 30 days, -1% over 7 days."
         ],
         "risks": [
           "Small cap: thin order books and large swings."
