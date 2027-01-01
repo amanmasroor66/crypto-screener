@@ -1,14 +1,14 @@
 {
-  "generated_utc": "2027-01-01 21:00",
-  "scanned": 42,
+  "generated_utc": "2027-01-01 22:00",
+  "scanned": 45,
   "market": {
     "BTC": {
-      "price": 48840.15,
-      "chg24h": -0.951
+      "price": 47826.6,
+      "chg24h": -3.227
     },
     "ETH": {
-      "price": 1604.5,
-      "chg24h": 1.021
+      "price": 1570.24,
+      "chg24h": -1.649
     }
   },
   "signals": [
@@ -24,15 +24,15 @@
       "why": "Closed above the 42 day high (993.5) on 2.0x average volume.",
       "symbol": "ZEC",
       "pair": "ZECUSDT",
-      "qvol_musd": 122.6,
-      "chg24h": -1.1,
+      "qvol_musd": 119.8,
+      "chg24h": -2.5,
       "score": 6.0,
       "research": {
         "source": "CoinGecko + news RSS",
         "verified": true,
-        "mcap_musd": 17472.4,
+        "mcap_musd": 17169.3,
         "rank": 10,
-        "ath_drop_pct": 68.0,
+        "ath_drop_pct": 69.0,
         "circulating_pct": 81.0,
         "news": [
           {
@@ -94,15 +94,15 @@
       "why": "Closed above the 42 day high (0.003605) on 2.1x average volume.",
       "symbol": "PUMP",
       "pair": "PUMPUSDT",
-      "qvol_musd": 11.7,
-      "chg24h": 2.2,
+      "qvol_musd": 12.2,
+      "chg24h": -3.1,
       "score": 4.1,
       "research": {
         "source": "CoinGecko + news RSS",
         "verified": true,
-        "mcap_musd": 1285.1,
+        "mcap_musd": 1255.2,
         "rank": 55,
-        "ath_drop_pct": 58.0,
+        "ath_drop_pct": 59.0,
         "circulating_pct": 35.0,
         "news": [],
         "flags": [
@@ -153,14 +153,14 @@
       "why": "Needs a daily close above 72.21 on strong volume to trigger.",
       "symbol": "HYPE",
       "pair": "HYPEUSDT",
-      "qvol_musd": 24.7,
-      "chg24h": 2.0,
+      "qvol_musd": 26.2,
+      "chg24h": 0.9,
       "research": {
         "source": "CoinGecko + news RSS",
         "verified": true,
-        "mcap_musd": 17018.3,
+        "mcap_musd": 16742.1,
         "rank": 11,
-        "ath_drop_pct": 26.0,
+        "ath_drop_pct": 27.0,
         "circulating_pct": 23.0,
         "news": [],
         "flags": [
@@ -884,15 +884,7 @@
         "symbol": "TRUMP",
         "name": "Official Trump",
         "rank": 124,
-        "ch24": -0.0,
-        "on_binance": false,
-        "note": "Many people are searching for it on CoinGecko right now. That is attention, not quality, and attention often peaks near a top. Not in this screener's Binance list, so none of the checks here apply."
-      },
-      {
-        "symbol": "VVV",
-        "name": "Venice Token",
-        "rank": 42,
-        "ch24": 8.4,
+        "ch24": -2.0,
         "on_binance": false,
         "note": "Many people are searching for it on CoinGecko right now. That is attention, not quality, and attention often peaks near a top. Not in this screener's Binance list, so none of the checks here apply."
       },
@@ -900,41 +892,49 @@
         "symbol": "MAGMA",
         "name": "Magma Finance",
         "rank": 82,
-        "ch24": 45.5,
+        "ch24": 25.5,
         "on_binance": false,
         "note": "Many people are searching for it on CoinGecko right now. That is attention, not quality, and attention often peaks near a top. Not in this screener's Binance list, so none of the checks here apply."
+      },
+      {
+        "symbol": "VVV",
+        "name": "Venice Token",
+        "rank": 41,
+        "ch24": 7.3,
+        "on_binance": false,
+        "note": "Many people are searching for it on CoinGecko right now. That is attention, not quality, and attention often peaks near a top. Not in this screener's Binance list, so none of the checks here apply."
+      },
+      {
+        "symbol": "NEAR",
+        "name": "NEAR Protocol",
+        "rank": 24,
+        "ch24": 3.4,
+        "on_binance": true,
+        "note": "Many people are searching for it on CoinGecko right now. That is attention, not quality, and attention often peaks near a top."
       },
       {
         "symbol": "QNT",
         "name": "Quant",
-        "rank": 41,
-        "ch24": 14.1,
+        "rank": 43,
+        "ch24": 8.8,
         "on_binance": true,
         "note": "Many people are searching for it on CoinGecko right now. That is attention, not quality, and attention often peaks near a top."
       },
       {
-        "symbol": "BTC",
-        "name": "Bitcoin",
-        "rank": 1,
-        "ch24": -0.7,
+        "symbol": "SOL",
+        "name": "Solana",
+        "rank": 7,
+        "ch24": -1.1,
         "on_binance": true,
         "note": "Many people are searching for it on CoinGecko right now. That is attention, not quality, and attention often peaks near a top."
       },
       {
-        "symbol": "ETH",
-        "name": "Ethereum",
-        "rank": 2,
-        "ch24": 1.3,
+        "symbol": "HYPE",
+        "name": "Hyperliquid",
+        "rank": 11,
+        "ch24": 1.0,
         "on_binance": true,
         "note": "Many people are searching for it on CoinGecko right now. That is attention, not quality, and attention often peaks near a top."
-      },
-      {
-        "symbol": "DRV",
-        "name": "Derive",
-        "rank": 107,
-        "ch24": 3.7,
-        "on_binance": false,
-        "note": "Many people are searching for it on CoinGecko right now. That is attention, not quality, and attention often peaks near a top. Not in this screener's Binance list, so none of the checks here apply."
       }
     ],
     "bottoms": [
@@ -1167,17 +1167,17 @@
     ],
     "regime": {
       "mood": "Downtrend",
-      "breadth_pct": 36,
+      "breadth_pct": 33,
       "btc_above_50d": false,
       "btc_above_200d": false,
-      "summary": "The market is weak. BTC is below its 50 day average and below its 200 day average, and 36% of coins are above their 50 day average. Most breakouts fail even in good markets, so in a weak market protecting cash matters more than finding a winner. Today there are 2 signals. If you act, act only on those: read the caution flags, size so a stop out costs about 1% of your capital, and note the sell level. Should you invest at all? Only money you can afford to lose completely, and only after a few weeks of paper trading these signals."
+      "summary": "The market is weak. BTC is below its 50 day average and below its 200 day average, and 33% of coins are above their 50 day average. Most breakouts fail even in good markets, so in a weak market protecting cash matters more than finding a winner. Today there are 2 signals. If you act, act only on those: read the caution flags, size so a stop out costs about 1% of your capital, and note the sell level. Should you invest at all? Only money you can afford to lose completely, and only after a few weeks of paper trading these signals."
     },
     "global": {
-      "total_usd": 1813750039199.212,
-      "btc_dom": 54.1,
-      "eth_dom": 10.8,
-      "total3_usd": 636866539554.0499,
-      "chg24h": -3.0
+      "total_usd": 1790584062085.7197,
+      "btc_dom": 53.8,
+      "eth_dom": 10.7,
+      "total3_usd": 634746184811.2244,
+      "chg24h": -4.5
     },
     "fng": {
       "value": 19,
@@ -1310,6 +1310,36 @@
           "why": "Downtrend. No buy zone until price closes back above the 50 day average (0.849166) or breaks the 42 day high (1.026)."
         },
         "note": "XRP is 0.6% above support at 0.7355, a recent swing low where buyers stepped in. Trend: downtrend. A daily close below 0.7355 breaks it."
+      },
+      {
+        "symbol": "DOT",
+        "price": 0.522,
+        "support": 0.519,
+        "gap_pct": 0.58,
+        "trend": "Downtrend",
+        "ch30": -21.9,
+        "plan": {
+          "atr_pct": 6.0,
+          "resistance": [
+            0.584,
+            0.605,
+            0.684
+          ],
+          "support": [
+            0.509,
+            0.46
+          ],
+          "trigger": 0.727,
+          "ma20": 0.5504,
+          "ma50": 0.6087600000000001,
+          "ma200": 0.86738,
+          "status": "No buy",
+          "entry_lo": null,
+          "entry_hi": null,
+          "stop": null,
+          "why": "Downtrend. No buy zone until price closes back above the 50 day average (0.60876) or breaks the 42 day high (0.727)."
+        },
+        "note": "DOT is 0.6% above support at 0.519, a recent swing low where buyers stepped in. Trend: downtrend. A daily close below 0.519 breaks it."
       },
       {
         "symbol": "DASH",
@@ -1461,66 +1491,14 @@
           "why": "Downtrend. No buy zone until price closes back above the 50 day average (0.236282) or breaks the 42 day high (0.2734)."
         },
         "note": "WLD is 1.6% above support at 0.2221, a recent swing low where buyers stepped in. Trend: downtrend. A daily close below 0.2221 breaks it."
-      },
-      {
-        "symbol": "PEPE",
-        "price": 3.73e-06,
-        "support": 3.67e-06,
-        "gap_pct": 1.63,
-        "trend": "Uptrend",
-        "ch30": 7.8,
-        "plan": {
-          "atr_pct": 6.1,
-          "resistance": [
-            3.84e-06,
-            4.05e-06,
-            4.3e-06
-          ],
-          "support": [
-            3.64e-06,
-            3.43e-06,
-            3.27e-06
-          ],
-          "trigger": 4.3e-06,
-          "ma20": 3.807e-06,
-          "ma50": 3.6771999999999997e-06,
-          "ma200": 3.56645e-06,
-          "status": "In buy zone",
-          "entry_lo": 3.6771999999999997e-06,
-          "entry_hi": 3.807e-06,
-          "stop": 3.451485714285714e-06,
-          "why": "Uptrend, and price has pulled back to its 20 day average. This is where trend buyers usually step in.",
-          "tested": "Tested on the last 2.7 years of these coins: dip buys like this won 60% of the time but broke even on average, because the losses were bigger than the wins. Treat the zone as a better price, not an edge. Breakout signals tested better.",
-          "targets": [
-            4.05e-06,
-            4.3e-06,
-            4.468635714285716e-06
-          ],
-          "risk_pct": 7.8,
-          "size_for_1pct_loss": 12.9,
-          "profit_plan": "Sell about a third at each target. After target 1, move your stop to your entry price so the rest cannot turn into a loss. If price closes a day below the 20 day average before the targets, sell the rest: that exit beat fixed holding in the backtest.",
-          "cancel": "Plan is wrong if price closes below 3.45149e-06. Sell there, no exceptions."
-        },
-        "note": "PEPE is 1.6% above support at 3.67e-06, a recent swing low where buyers stepped in. Trend: uptrend. A daily close below 3.67e-06 breaks it."
       }
     ],
     "near_support_note": "Not a buy signal. In our backtests, buying bounces at support did no better than random entries, so this list is for watching only. A daily close below the support means it broke.",
     "sectors": [
       {
-        "id": "ai-applications",
-        "name": "AI Applications",
-        "chg24h": 5.4,
-        "mcap_busd": 3.8,
-        "top": [
-          "Venice Token",
-          "Pieverse",
-          "Quack Ai"
-        ]
-      },
-      {
         "id": "ai-agents",
         "name": "AI Agents",
-        "chg24h": 5.3,
+        "chg24h": 4.3,
         "mcap_busd": 3.1,
         "top": [
           "Venice Token",
@@ -1529,10 +1507,32 @@
         ]
       },
       {
+        "id": "ai-applications",
+        "name": "AI Applications",
+        "chg24h": 4.1,
+        "mcap_busd": 3.8,
+        "top": [
+          "Venice Token",
+          "Pieverse",
+          "Quack Ai"
+        ]
+      },
+      {
+        "id": "prediction-markets",
+        "name": "Prediction Markets",
+        "chg24h": 3.2,
+        "mcap_busd": 1.3,
+        "top": [
+          "Rain",
+          "Predict Fun",
+          "Overtime"
+        ]
+      },
+      {
         "id": "data-availability",
         "name": "Data Availability",
-        "chg24h": 5.1,
-        "mcap_busd": 4.0,
+        "chg24h": 3.1,
+        "mcap_busd": 3.9,
         "top": [
           "Near",
           "Celestia",
@@ -1540,41 +1540,10 @@
         ]
       },
       {
-        "id": "solana-meme-coins",
-        "name": "Solana Meme",
-        "chg24h": 4.4,
-        "mcap_busd": 1.8,
-        "top": [
-          "Official Trump",
-          "Pudgy Penguins",
-          "Bonk"
-        ]
-      },
-      {
-        "id": "automated-market-maker-amm",
-        "name": "Automated Market Maker (AMM)",
-        "chg24h": 4.3,
-        "mcap_busd": 6.5,
-        "top": [
-          "Uniswap",
-          "Pump Fun",
-          "Magma Finance"
-        ]
-      },
-      {
-        "id": "timefi",
-        "name": "TimeFi",
-        "chg24h": 4.2,
-        "mcap_busd": 1.2,
-        "top": [
-          "Pieverse"
-        ]
-      },
-      {
         "id": "decentralized-options",
         "name": "Options",
-        "chg24h": 3.7,
-        "mcap_busd": 1.6,
+        "chg24h": 2.9,
+        "mcap_busd": 1.5,
         "top": [
           "Rain",
           "Derive",
@@ -1582,23 +1551,38 @@
         ]
       },
       {
-        "id": "prediction-markets",
-        "name": "Prediction Markets",
-        "chg24h": 3.5,
-        "mcap_busd": 1.4,
+        "id": "gambling",
+        "name": "Gambling (GambleFi)",
+        "chg24h": 2.5,
+        "mcap_busd": 1.6,
         "top": [
           "Rain",
-          "Predict Fun",
-          "Overtime"
+          "Rollbit Coin",
+          "Predict Fun"
+        ]
+      },
+      {
+        "id": "timefi",
+        "name": "TimeFi",
+        "chg24h": 1.7,
+        "mcap_busd": 1.2,
+        "top": [
+          "Pieverse"
+        ]
+      },
+      {
+        "id": "real-world-assets-rwa",
+        "name": "Real World Assets (RWA)",
+        "chg24h": 1.5,
+        "mcap_busd": 71.1,
+        "top": [
+          "Figure Heloc",
+          "Chainlink",
+          "Stellar"
         ]
       }
     ],
     "global_history": [
-      {
-        "t": 1798250481,
-        "btc_dom": 54.6,
-        "total3": 642261972853.5392
-      },
       {
         "t": 1798254080,
         "btc_dom": 54.5,
@@ -2493,6 +2477,11 @@
         "t": 1798837265,
         "btc_dom": 54.1,
         "total3": 636866539554.0499
+      },
+      {
+        "t": 1798840864,
+        "btc_dom": 53.8,
+        "total3": 634746184811.2244
       }
     ],
     "rotation": {
@@ -2500,7 +2489,7 @@
       "text": "Altcoins and BTC are moving roughly together. No rotation either way.",
       "btc_7d": 0.3,
       "alt_median_7d": -4.3,
-      "btc_dom_7d_change": -0.5,
+      "btc_dom_7d_change": -0.7,
       "how": "Compares the median 7 day move of all scanned altcoins with BTC, plus the 7 day change in BTC dominance once a week of history is stored."
     },
     "sector_coins": [
@@ -2508,14 +2497,14 @@
         "symbol": "KITE",
         "name": "Kite",
         "sector": "AI Agents",
-        "mcap_musd": 198,
+        "mcap_musd": 196,
         "rank": 145,
-        "price": 0.064111,
+        "price": 0.063268,
         "binance_days": null,
         "binance_days_min": null,
         "facts": [
-          "In AI Agents, a sector up 5.3% today.",
-          "-41% over 30 days, +1% over 7 days."
+          "In AI Agents, a sector up 4.3% today.",
+          "-42% over 30 days, -1% over 7 days."
         ],
         "risks": [
           "Only 31% of supply circulating, so unlocks can add selling."
@@ -2525,14 +2514,14 @@
         "symbol": "VIRTUAL",
         "name": "Virtuals Protocol",
         "sector": "AI Agents",
-        "mcap_musd": 187,
-        "rank": 148,
-        "price": 0.283437,
+        "mcap_musd": 183,
+        "rank": 150,
+        "price": 0.277405,
         "binance_days": null,
         "binance_days_min": null,
         "facts": [
-          "In AI Agents, a sector up 5.3% today.",
-          "-21% over 30 days, -12% over 7 days."
+          "In AI Agents, a sector up 4.3% today.",
+          "-24% over 30 days, -15% over 7 days."
         ],
         "risks": [
           "No standout risk in this data, which is not the same as safe."
@@ -2542,14 +2531,14 @@
         "symbol": "FET",
         "name": "Artificial Superintelligence Alliance",
         "sector": "AI Agents",
-        "mcap_musd": 169,
+        "mcap_musd": 165,
         "rank": 157,
-        "price": 0.073112,
+        "price": 0.071224,
         "binance_days": null,
         "binance_days_min": null,
         "facts": [
-          "In AI Agents, a sector up 5.3% today.",
-          "-40% over 30 days, -9% over 7 days."
+          "In AI Agents, a sector up 4.3% today.",
+          "-42% over 30 days, -12% over 7 days."
         ],
         "risks": [
           "No standout risk in this data, which is not the same as safe."
@@ -2561,85 +2550,84 @@
         "sector": "AI Agents",
         "mcap_musd": 81,
         "rank": 260,
-        "price": 0.04193095,
+        "price": 0.04166069,
         "binance_days": null,
         "binance_days_min": null,
         "facts": [
-          "In AI Agents, a sector up 5.3% today.",
-          "-14% over 30 days, -3% over 7 days."
+          "In AI Agents, a sector up 4.3% today.",
+          "-14% over 30 days, -5% over 7 days."
         ],
         "risks": [
           "Small cap: thin order books and large swings."
         ]
       },
       {
-        "symbol": "NEAR",
-        "name": "NEAR Protocol",
-        "sector": "Data Availability",
-        "mcap_musd": 3489,
-        "rank": 24,
-        "price": 2.65,
-        "binance_days": null,
-        "binance_days_min": 220,
-        "facts": [
-          "In Data Availability, a sector up 5.1% today.",
-          "-15% over 30 days, +19% over 7 days.",
-          "Daily trend: downtrend."
-        ],
-        "risks": [
-          "Below its 50 day average: the trend is still down."
-        ]
-      },
-      {
-        "symbol": "TIA",
-        "name": "Celestia",
-        "sector": "Data Availability",
-        "mcap_musd": 254,
-        "rank": 129,
-        "price": 0.252765,
+        "symbol": "PREDICT",
+        "name": "Predict.fun",
+        "sector": "Prediction Markets",
+        "mcap_musd": 115,
+        "rank": 203,
+        "price": 0.71694,
         "binance_days": null,
         "binance_days_min": null,
         "facts": [
-          "In Data Availability, a sector up 5.1% today.",
-          "-24% over 30 days, +3% over 7 days."
+          "In Prediction Markets, a sector up 3.2% today."
         ],
         "risks": [
-          "No standout risk in this data, which is not the same as safe."
+          "Only 16% of supply circulating, so unlocks can add selling."
         ]
       },
       {
-        "symbol": "EIGEN",
-        "name": "EigenCloud (prev. EigenLayer)",
-        "sector": "Data Availability",
-        "mcap_musd": 75,
-        "rank": 281,
-        "price": 0.067229,
+        "symbol": "ALPHA",
+        "name": "Alpha Arcade",
+        "sector": "Prediction Markets",
+        "mcap_musd": 5,
+        "rank": 1452,
+        "price": 0.00478828,
         "binance_days": null,
         "binance_days_min": null,
         "facts": [
-          "In Data Availability, a sector up 5.1% today.",
-          "-38% over 30 days, -4% over 7 days."
+          "In Prediction Markets, a sector up 3.2% today.",
+          "-19% over 30 days, -14% over 7 days."
+        ],
+        "risks": [
+          "Small cap: thin order books and large swings."
+        ]
+      },
+      {
+        "symbol": "OPN",
+        "name": "Opinion",
+        "sector": "Prediction Markets",
+        "mcap_musd": 5,
+        "rank": 1491,
+        "price": 0.02344276,
+        "binance_days": null,
+        "binance_days_min": null,
+        "facts": [
+          "In Prediction Markets, a sector up 3.2% today.",
+          "-27% over 30 days, +0% over 7 days."
         ],
         "risks": [
           "Small cap: thin order books and large swings.",
-          "Only 59% of supply circulating, so unlocks can add selling."
+          "Only 19% of supply circulating, so unlocks can add selling."
         ]
       },
       {
-        "symbol": "SYS",
-        "name": "Syscoin",
-        "sector": "Data Availability",
+        "symbol": "FUN",
+        "name": "Sport.fun",
+        "sector": "Prediction Markets",
         "mcap_musd": 2,
-        "rank": 2118,
-        "price": 0.00191707,
+        "rank": 2252,
+        "price": 0.00855673,
         "binance_days": null,
         "binance_days_min": null,
         "facts": [
-          "In Data Availability, a sector up 5.1% today.",
-          "+4% over 30 days, +0% over 7 days."
+          "In Prediction Markets, a sector up 3.2% today.",
+          "-27% over 30 days, +0% over 7 days."
         ],
         "risks": [
-          "Small cap: thin order books and large swings."
+          "Small cap: thin order books and large swings.",
+          "Only 18% of supply circulating, so unlocks can add selling."
         ]
       }
     ]
@@ -2650,6 +2638,7 @@
     "AERO",
     "ALGO",
     "ARB",
+    "ASTER",
     "AVAX",
     "BANANA",
     "BICO",
@@ -2658,8 +2647,10 @@
     "C98",
     "DASH",
     "DOGE",
+    "DOT",
     "ENA",
     "ETH",
+    "FIL",
     "GRAM",
     "HBAR",
     "HOME",
@@ -2689,8 +2680,8 @@
     "ZRO"
   ],
   "universe": {
-    "top100_on_binance": 36,
-    "total": 42,
+    "top100_on_binance": 39,
+    "total": 45,
     "rule": "Top 100 coins by market cap with at least $2M daily volume on Binance, plus any pair over $5M"
   },
   "last_brief_date": "2027-01-01"
