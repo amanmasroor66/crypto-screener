@@ -20,7 +20,7 @@
    "r": -1.02,
    "days": 1,
    "targets_hit": 0,
-   "last_price": 0.00726
+   "last_price": 0.00696
   }
  },
  {
@@ -44,7 +44,7 @@
    "r": -1.01,
    "days": 1,
    "targets_hit": 0,
-   "last_price": 0.22171
+   "last_price": 0.19579
   }
  },
  {
@@ -68,7 +68,7 @@
    "r": 1.57,
    "days": 20,
    "targets_hit": 2,
-   "last_price": 0.03313
+   "last_price": 0.03353
   }
  },
  {
@@ -92,7 +92,7 @@
    "r": -1.02,
    "days": 1,
    "targets_hit": 0,
-   "last_price": 0.03666
+   "last_price": 0.03505
   }
  },
  {
@@ -116,7 +116,7 @@
    "r": 0.49,
    "days": 3,
    "targets_hit": 1,
-   "last_price": 0.0798
+   "last_price": 0.0762
   }
  },
  {
@@ -140,7 +140,7 @@
    "r": -0.26,
    "days": 2,
    "targets_hit": 1,
-   "last_price": 0.1389
+   "last_price": 0.1359
   }
  },
  {
@@ -164,7 +164,7 @@
    "r": -1.02,
    "days": 1,
    "targets_hit": 0,
-   "last_price": 0.1441
+   "last_price": 0.1355
   }
  },
  {
@@ -188,7 +188,7 @@
    "r": 0.83,
    "days": 2,
    "targets_hit": 2,
-   "last_price": 1.615
+   "last_price": 1.579
   }
  },
  {
@@ -212,7 +212,7 @@
    "r": -1.02,
    "days": 1,
    "targets_hit": 0,
-   "last_price": 0.679
+   "last_price": 0.659
   }
  },
  {
@@ -236,7 +236,7 @@
    "r": -1.01,
    "days": 4,
    "targets_hit": 0,
-   "last_price": 0.17503
+   "last_price": 0.17394
   }
  },
  {
@@ -260,7 +260,7 @@
    "r": 1.7,
    "days": 1,
    "targets_hit": 3,
-   "last_price": 0.0738
+   "last_price": 0.07372
   }
  },
  {
@@ -284,7 +284,7 @@
    "r": -0.04,
    "days": 2,
    "targets_hit": 1,
-   "last_price": 0.0025
+   "last_price": 0.002424
   }
  },
  {
@@ -308,7 +308,7 @@
    "r": 0.49,
    "days": 2,
    "targets_hit": 1,
-   "last_price": 0.0466
+   "last_price": 0.04545
   }
  },
  {
@@ -332,7 +332,7 @@
    "r": 0.22,
    "days": 2,
    "targets_hit": 2,
-   "last_price": 0.0455
+   "last_price": 0.0431
   }
  },
  {
@@ -356,7 +356,7 @@
    "r": -0.14,
    "days": 1,
    "targets_hit": 0,
-   "last_price": 0.0423
+   "last_price": 0.04288
   }
  },
  {
@@ -380,7 +380,7 @@
    "r": -0.35,
    "days": 3,
    "targets_hit": 0,
-   "last_price": 0.0946
+   "last_price": 0.0903
   }
  },
  {
@@ -397,14 +397,14 @@
    3.335
   ],
   "result": {
-   "status": "open",
-   "exit_date": "",
-   "exit_reason": "",
-   "result_pct": -5.3,
-   "r": -0.3,
+   "status": "closed",
+   "exit_date": "2027-01-01",
+   "exit_reason": "close below 20 day average",
+   "result_pct": -10.4,
+   "r": -0.58,
    "days": 6,
    "targets_hit": 0,
-   "last_price": 1.023
+   "last_price": 0.968
   }
  },
  {
@@ -424,11 +424,11 @@
    "status": "open",
    "exit_date": "",
    "exit_reason": "",
-   "result_pct": 7.08,
-   "r": 0.56,
-   "days": 3,
+   "result_pct": 4.78,
+   "r": 0.38,
+   "days": 4,
    "targets_hit": 1,
-   "last_price": 0.003537
+   "last_price": 0.003424
   }
  },
  {
@@ -452,7 +452,7 @@
    "r": -1.01,
    "days": 1,
    "targets_hit": 0,
-   "last_price": 0.1004
+   "last_price": 0.1021
   }
  },
  {
@@ -472,11 +472,11 @@
    "status": "open",
    "exit_date": "",
    "exit_reason": "",
-   "result_pct": 4.76,
-   "r": 0.44,
-   "days": 2,
+   "result_pct": -0.69,
+   "r": -0.06,
+   "days": 3,
    "targets_hit": 0,
-   "last_price": 0.07728
+   "last_price": 0.07327
   }
  },
  {
@@ -493,14 +493,14 @@
    0.02769
   ],
   "result": {
-   "status": "open",
-   "exit_date": "",
-   "exit_reason": "",
+   "status": "closed",
+   "exit_date": "2027-01-01",
+   "exit_reason": "stop at entry after TP1",
    "result_pct": 11.5,
    "r": 0.75,
    "days": 2,
    "targets_hit": 2,
-   "last_price": 0.01915
+   "last_price": 0.01823
   }
  },
  {
@@ -517,14 +517,14 @@
    0.1395
   ],
   "result": {
-   "status": "open",
-   "exit_date": "",
-   "exit_reason": "",
-   "result_pct": 1.16,
-   "r": 0.06,
+   "status": "closed",
+   "exit_date": "2027-01-01",
+   "exit_reason": "stop at entry after TP1",
+   "result_pct": 1.27,
+   "r": 0.07,
    "days": 2,
    "targets_hit": 1,
-   "last_price": 0.0605
+   "last_price": 0.0568
   }
  },
  {
@@ -544,11 +544,11 @@
    "status": "open",
    "exit_date": "",
    "exit_reason": "",
-   "result_pct": -6.69,
-   "r": -0.57,
-   "days": 2,
+   "result_pct": -7.27,
+   "r": -0.62,
+   "days": 3,
    "targets_hit": 0,
-   "last_price": 0.17503
+   "last_price": 0.17394
   }
  },
  {
@@ -568,11 +568,11 @@
    "status": "open",
    "exit_date": "",
    "exit_reason": "",
-   "result_pct": -0.2,
-   "r": -0.02,
-   "days": 1,
+   "result_pct": -1.9,
+   "r": -0.16,
+   "days": 2,
    "targets_hit": 0,
-   "last_price": 1012.0
+   "last_price": 994.8
   }
  },
  {
@@ -589,14 +589,14 @@
    0.000584
   ],
   "result": {
-   "status": "open",
-   "exit_date": "",
-   "exit_reason": "",
-   "result_pct": -0.2,
-   "r": -0.02,
+   "status": "closed",
+   "exit_date": "2027-01-01",
+   "exit_reason": "close below 20 day average",
+   "result_pct": -5.7,
+   "r": -0.44,
    "days": 1,
    "targets_hit": 0,
-   "last_price": 0.000473
+   "last_price": 0.000447
   }
  },
  {
@@ -616,11 +616,11 @@
    "status": "open",
    "exit_date": "",
    "exit_reason": "",
-   "result_pct": -0.2,
-   "r": -0.02,
-   "days": 1,
+   "result_pct": -4.28,
+   "r": -0.36,
+   "days": 2,
    "targets_hit": 0,
-   "last_price": 0.003679
+   "last_price": 0.003529
   }
  },
  {
@@ -637,6 +637,30 @@
    1.444
   ],
   "result": {
+   "status": "closed",
+   "exit_date": "2027-01-01",
+   "exit_reason": "close below 20 day average",
+   "result_pct": -5.66,
+   "r": -0.63,
+   "days": 1,
+   "targets_hit": 0,
+   "last_price": 0.901
+  }
+ },
+ {
+  "id": "QNT-2027-01-01",
+  "symbol": "QNT",
+  "pair": "QNTUSDT",
+  "type": "Reversal",
+  "signal_date": "2027-01-01",
+  "entry": 119.63,
+  "stop": 106.4966,
+  "targets": [
+   124.34,
+   132.85,
+   153.24
+  ],
+  "result": {
    "status": "open",
    "exit_date": "",
    "exit_reason": "",
@@ -644,7 +668,31 @@
    "r": -0.02,
    "days": 1,
    "targets_hit": 0,
-   "last_price": 0.953
+   "last_price": 119.63
+  }
+ },
+ {
+  "id": "NEAR-2027-01-01",
+  "symbol": "NEAR",
+  "pair": "NEARUSDT",
+  "type": "Reversal",
+  "signal_date": "2027-01-01",
+  "entry": 2.589,
+  "stop": 1.99038,
+  "targets": [
+   3.043,
+   3.166,
+   3.28
+  ],
+  "result": {
+   "status": "open",
+   "exit_date": "",
+   "exit_reason": "",
+   "result_pct": -0.2,
+   "r": -0.01,
+   "days": 1,
+   "targets_hit": 0,
+   "last_price": 2.589
   }
  }
 ]

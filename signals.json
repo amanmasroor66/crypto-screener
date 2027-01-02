@@ -1,166 +1,133 @@
 {
-  "generated_utc": "2027-01-01 23:01",
+  "generated_utc": "2027-01-02 00:01",
   "scanned": 45,
   "market": {
     "BTC": {
-      "price": 47555.08,
-      "chg24h": -4.012
+      "price": 47315.06,
+      "chg24h": -4.207
     },
     "ETH": {
-      "price": 1562.0,
-      "chg24h": -2.679
+      "price": 1547.64,
+      "chg24h": -3.298
     }
   },
   "signals": [
     {
-      "type": "Breakout",
-      "price": 1012.0,
-      "stop": 894.15,
-      "risk_pct": 11.6,
-      "size_for_1pct_loss": 8.6,
-      "vol_ratio": 2.0,
-      "exit_below": 750.8495,
-      "experimental": false,
-      "why": "Closed above the 42 day high (993.5) on 2.0x average volume.",
-      "symbol": "ZEC",
-      "pair": "ZECUSDT",
-      "qvol_musd": 120.7,
-      "chg24h": -1.8,
-      "score": 6.0,
+      "type": "Reversal",
+      "price": 119.63,
+      "stop": 106.4966,
+      "risk_pct": 11.0,
+      "size_for_1pct_loss": 9.1,
+      "vol_ratio": 2.5,
+      "exit_below": 117.9125,
+      "experimental": true,
+      "why": "Down 57% from the 90 day high, now above its 20 day average with a higher low and 2.5x volume. Experimental: reversals lost money in the backtest.",
+      "symbol": "QNT",
+      "pair": "QNTUSDT",
+      "qvol_musd": 9.9,
+      "chg24h": 4.7,
+      "score": 4.5,
       "research": {
         "source": "CoinGecko + news RSS",
         "verified": true,
-        "mcap_musd": 17047.7,
-        "rank": 10,
-        "ath_drop_pct": 69.0,
-        "circulating_pct": 81.0,
-        "news": [
-          {
-            "source": "Cointelegraph",
-            "title": "Zcash nears $1K, heads for back-to-back annual gains despite crypto downturn",
-            "link": "https://cointelegraph.com/news/zcash-nears-1k-back-to-back-annual-gains-despite-crypto-downturn?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound"
-          },
-          {
-            "source": "Cointelegraph",
-            "title": "Zcash co-founder aims to make privacy proofs quantum-resistant within weeks",
-            "link": "https://cointelegraph.com/news/zcash-co-founder-quantum-proof-private-transactions-weeks?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound"
-          }
-        ],
+        "mcap_musd": 1740.6,
+        "rank": 43,
+        "ath_drop_pct": 72.0,
+        "circulating_pct": 100.0,
+        "news": [],
         "flags": [],
         "verdict": "No red flags found"
       },
       "plan": {
-        "atr_pct": 8.5,
+        "atr_pct": 6.4,
         "resistance": [
-          1296.02,
-          1349.3,
-          1385.0
+          124.34,
+          132.85,
+          153.24
         ],
         "support": [
-          801.52,
-          766.6,
-          722.42
+          113.8,
+          108.67,
+          62.49
         ],
-        "trigger": 993.5,
-        "ma20": 750.8495,
-        "ma50": 792.0646,
-        "ma200": 857.3336999999999,
-        "status": "Signal active",
-        "entry_lo": 1012.0,
-        "entry_hi": 1032.24,
-        "stop": 894.15,
-        "why": "Breakout signal today. Entry is near the signal price; do not chase more than about 2% above it.",
-        "tested": "Tested on the last 2.7 years of these coins: target 1 was reached 61% of the time and the stop was hit first 37% of the time. Following this plan, the average trade made about +2.5% after fees. A small edge, not a sure thing.",
-        "targets": [
-          1296.02,
-          1349.3,
-          1385.0
-        ],
-        "risk_pct": 11.6,
-        "size_for_1pct_loss": 8.6,
-        "profit_plan": "Sell about a third at each target. After target 1, move your stop to your entry price so the rest cannot turn into a loss. If price closes a day below the 20 day average before the targets, sell the rest: that exit beat fixed holding in the backtest.",
-        "cancel": "Plan is wrong if price closes below 894.15. Sell there, no exceptions."
+        "trigger": 173.13,
+        "ma20": 117.9125,
+        "ma50": 129.9504,
+        "ma200": 116.4394,
+        "status": "No buy",
+        "entry_lo": null,
+        "entry_hi": null,
+        "stop": null,
+        "why": "Downtrend. No buy zone until price closes back above the 50 day average (129.95) or breaks the 42 day high (173.13)."
       }
     },
     {
-      "type": "Breakout",
-      "price": 0.003679,
-      "stop": 0.0032445,
-      "risk_pct": 11.8,
-      "size_for_1pct_loss": 8.5,
-      "vol_ratio": 2.1,
-      "exit_below": 0.0028871500000000002,
-      "experimental": false,
-      "why": "Closed above the 42 day high (0.003605) on 2.1x average volume.",
-      "symbol": "PUMP",
-      "pair": "PUMPUSDT",
-      "qvol_musd": 12.9,
-      "chg24h": -4.6,
-      "score": 4.1,
+      "type": "Reversal",
+      "price": 2.589,
+      "stop": 1.99038,
+      "risk_pct": 23.1,
+      "size_for_1pct_loss": 4.3,
+      "vol_ratio": 1.5,
+      "exit_below": 2.32295,
+      "experimental": true,
+      "why": "Down 57% from the 90 day high, now above its 20 day average with a higher low and 1.5x volume. Experimental: reversals lost money in the backtest.",
+      "symbol": "NEAR",
+      "pair": "NEARUSDT",
+      "qvol_musd": 56.7,
+      "chg24h": 3.5,
+      "score": 3.5,
       "research": {
         "source": "CoinGecko + news RSS",
         "verified": true,
-        "mcap_musd": 1225.2,
-        "rank": 56,
-        "ath_drop_pct": 60.0,
-        "circulating_pct": 35.0,
+        "mcap_musd": 3407.0,
+        "rank": 24,
+        "ath_drop_pct": 87.0,
+        "circulating_pct": 100.0,
         "news": [],
-        "flags": [
-          "Only 35% of supply is circulating. More tokens are still to unlock. Check the unlock calendar."
-        ],
-        "verdict": "Caution"
+        "flags": [],
+        "verdict": "No red flags found"
       },
       "plan": {
-        "atr_pct": 8.4,
+        "atr_pct": 6.8,
         "resistance": [
-          0.00456,
-          0.004656,
-          0.004867
+          2.728,
+          3.043,
+          3.166
         ],
         "support": [
-          0.003394,
-          0.003009,
-          0.002656
+          2.501,
+          2.265,
+          2.119
         ],
-        "trigger": 0.003605,
-        "ma20": 0.0028871500000000002,
-        "ma50": 0.00273292,
-        "ma200": 0.003208415,
-        "status": "Signal active",
-        "entry_lo": 0.003679,
-        "entry_hi": 0.00375258,
-        "stop": 0.0032445,
-        "why": "Breakout signal today. Entry is near the signal price; do not chase more than about 2% above it.",
-        "tested": "Tested on the last 2.7 years of these coins: target 1 was reached 61% of the time and the stop was hit first 37% of the time. Following this plan, the average trade made about +2.5% after fees. A small edge, not a sure thing.",
-        "targets": [
-          0.00456,
-          0.004656,
-          0.004867
-        ],
-        "risk_pct": 11.8,
-        "size_for_1pct_loss": 8.5,
-        "profit_plan": "Sell about a third at each target. After target 1, move your stop to your entry price so the rest cannot turn into a loss. If price closes a day below the 20 day average before the targets, sell the rest: that exit beat fixed holding in the backtest.",
-        "cancel": "Plan is wrong if price closes below 0.0032445. Sell there, no exceptions."
+        "trigger": 3.559,
+        "ma20": 2.32295,
+        "ma50": 2.736,
+        "ma200": 2.8745049999999996,
+        "status": "No buy",
+        "entry_lo": null,
+        "entry_hi": null,
+        "stop": null,
+        "why": "Downtrend. No buy zone until price closes back above the 50 day average (2.736) or breaks the 42 day high (3.559)."
       }
     }
   ],
   "watchlist": [
     {
-      "price": 70.06,
+      "price": 70.18,
       "trigger": 72.21,
-      "gap_pct": 3.0,
-      "vol_ratio": 2.3,
+      "gap_pct": 2.8,
+      "vol_ratio": 0.7,
       "why": "Needs a daily close above 72.21 on strong volume to trigger.",
       "symbol": "HYPE",
       "pair": "HYPEUSDT",
-      "qvol_musd": 27.1,
-      "chg24h": 1.4,
+      "qvol_musd": 29.0,
+      "chg24h": 0.0,
       "research": {
         "source": "CoinGecko + news RSS",
         "verified": true,
-        "mcap_musd": 16698.3,
+        "mcap_musd": 16448.0,
         "rank": 11,
-        "ath_drop_pct": 27.0,
+        "ath_drop_pct": 28.0,
         "circulating_pct": 23.0,
         "news": [],
         "flags": [
@@ -182,79 +149,78 @@
       {
         "symbol": "BTC",
         "trend": "Downtrend",
-        "price": 49382.95,
-        "ch7": 0.3,
-        "ch30": -17.3,
-        "from_high_pct": -43.5,
-        "ma50": 53580.3618,
-        "above50_pct": -7.8,
-        "note": "BTC is in a downtrend, below its 50 day average, -17% over 30 days. Buying a falling leader is a bet that the drop is over, and the data does not show that yet. Waiting for it to get back above the 50 day average is the safer rule.",
+        "price": 47381.01,
+        "ch7": -5.1,
+        "ch30": -19.6,
+        "from_high_pct": -45.8,
+        "ma50": 53098.782,
+        "above50_pct": -10.8,
+        "note": "BTC is in a downtrend, below its 50 day average, -20% over 30 days. Buying a falling leader is a bet that the drop is over, and the data does not show that yet. Waiting for it to get back above the 50 day average is the safer rule.",
         "plan": {
-          "atr_pct": 4.5,
+          "atr_pct": 4.7,
           "resistance": [
             50704.68,
             61500.0,
             64603.12
           ],
           "support": [
-            47676.34,
             42507.0,
             40832.87
           ],
           "trigger": 64603.12,
-          "ma20": 47389.754499999995,
-          "ma50": 53580.3618,
-          "ma200": 68075.11375,
+          "ma20": 47377.536,
+          "ma50": 53098.782,
+          "ma200": 67980.3751,
           "status": "No buy",
           "entry_lo": null,
           "entry_hi": null,
           "stop": null,
-          "why": "Downtrend. No buy zone until price closes back above the 50 day average (53580.4) or breaks the 42 day high (64603.1)."
+          "why": "Downtrend. No buy zone until price closes back above the 50 day average (53098.8) or breaks the 42 day high (64603.1)."
         }
       },
       {
         "symbol": "ETH",
-        "trend": "Sideways",
-        "price": 1599.62,
-        "ch7": 2.5,
-        "ch30": -3.8,
-        "from_high_pct": -43.0,
-        "ma50": 1596.9138,
-        "above50_pct": 0.2,
-        "note": "ETH is moving sideways, -4% over 30 days, between its averages. No clear direction, so there is no edge in buying now. A breakout signal would change that.",
+        "trend": "Downtrend",
+        "price": 1550.28,
+        "ch7": -2.5,
+        "ch30": -5.9,
+        "from_high_pct": -44.8,
+        "ma50": 1587.5246,
+        "above50_pct": -2.3,
+        "note": "ETH is in a downtrend, below its 50 day average, -6% over 30 days. Buying a falling leader is a bet that the drop is over, and the data does not show that yet. Waiting for it to get back above the 50 day average is the safer rule.",
         "plan": {
           "atr_pct": 4.8,
           "resistance": [
-            1726.0,
-            1845.07,
-            1943.02
+            1589.97,
+            1625.73,
+            1726.0
           ],
           "support": [
-            1538.0,
             1446.31,
-            1304.55
+            1304.55,
+            1243.2
           ],
           "trigger": 1845.07,
-          "ma20": 1514.5475000000001,
-          "ma50": 1596.9138,
-          "ma200": 2034.1201999999998,
+          "ma20": 1519.144,
+          "ma50": 1587.5246,
+          "ma200": 2032.89095,
           "status": "No buy",
           "entry_lo": null,
           "entry_hi": null,
           "stop": null,
-          "why": "No clear trend. A daily close above 1845.07 (the 42 day high) on strong volume would make it a breakout signal."
+          "why": "Downtrend. No buy zone until price closes back above the 50 day average (1587.52) or breaks the 42 day high (1845.07)."
         }
       },
       {
         "symbol": "SOL",
         "trend": "Downtrend",
-        "price": 59.81,
-        "ch7": -2.3,
-        "ch30": -17.5,
-        "from_high_pct": -52.1,
-        "ma50": 64.6502,
-        "above50_pct": -7.5,
-        "note": "SOL is in a downtrend, below its 50 day average, -18% over 30 days. Buying a falling leader is a bet that the drop is over, and the data does not show that yet. Waiting for it to get back above the 50 day average is the safer rule.",
+        "price": 58.63,
+        "ch7": -4.5,
+        "ch30": -16.9,
+        "from_high_pct": -53.1,
+        "ma50": 64.1884,
+        "above50_pct": -8.7,
+        "note": "SOL is in a downtrend, below its 50 day average, -17% over 30 days. Buying a falling leader is a bet that the drop is over, and the data does not show that yet. Waiting for it to get back above the 50 day average is the safer rule.",
         "plan": {
           "atr_pct": 5.0,
           "resistance": [
@@ -263,18 +229,17 @@
             77.5
           ],
           "support": [
-            58.05,
             52.97
           ],
           "trigger": 78.48,
-          "ma20": 58.6465,
-          "ma50": 64.6502,
-          "ma200": 84.8116,
+          "ma20": 58.722500000000004,
+          "ma50": 64.1884,
+          "ma200": 84.73485000000001,
           "status": "No buy",
           "entry_lo": null,
           "entry_hi": null,
           "stop": null,
-          "why": "Downtrend. No buy zone until price closes back above the 50 day average (64.6502) or breaks the 42 day high (78.48)."
+          "why": "Downtrend. No buy zone until price closes back above the 50 day average (64.1884) or breaks the 42 day high (78.48)."
         }
       }
     ],
@@ -282,106 +247,104 @@
       {
         "symbol": "BTC",
         "trend": "Downtrend",
-        "price": 49382.95,
-        "ch7": 0.3,
-        "ch30": -17.3,
-        "from_high_pct": -43.5,
-        "note": "BTC is in a downtrend, below its 50 day average, -17% over 30 days. Buying a falling leader is a bet that the drop is over, and the data does not show that yet. Waiting for it to get back above the 50 day average is the safer rule.",
+        "price": 47381.01,
+        "ch7": -5.1,
+        "ch30": -19.6,
+        "from_high_pct": -45.8,
+        "note": "BTC is in a downtrend, below its 50 day average, -20% over 30 days. Buying a falling leader is a bet that the drop is over, and the data does not show that yet. Waiting for it to get back above the 50 day average is the safer rule.",
         "plan": {
-          "atr_pct": 4.5,
+          "atr_pct": 4.7,
           "resistance": [
             50704.68,
             61500.0,
             64603.12
           ],
           "support": [
-            47676.34,
             42507.0,
             40832.87
           ],
           "trigger": 64603.12,
-          "ma20": 47389.754499999995,
-          "ma50": 53580.3618,
-          "ma200": 68075.11375,
+          "ma20": 47377.536,
+          "ma50": 53098.782,
+          "ma200": 67980.3751,
           "status": "No buy",
           "entry_lo": null,
           "entry_hi": null,
           "stop": null,
-          "why": "Downtrend. No buy zone until price closes back above the 50 day average (53580.4) or breaks the 42 day high (64603.1)."
+          "why": "Downtrend. No buy zone until price closes back above the 50 day average (53098.8) or breaks the 42 day high (64603.1)."
         }
       },
       {
         "symbol": "ETH",
-        "trend": "Sideways",
-        "price": 1599.62,
-        "ch7": 2.5,
-        "ch30": -3.8,
-        "from_high_pct": -43.0,
-        "note": "ETH is moving sideways, -4% over 30 days, between its averages. No clear direction, so there is no edge in buying now. A breakout signal would change that.",
+        "trend": "Downtrend",
+        "price": 1550.28,
+        "ch7": -2.5,
+        "ch30": -5.9,
+        "from_high_pct": -44.8,
+        "note": "ETH is in a downtrend, below its 50 day average, -6% over 30 days. Buying a falling leader is a bet that the drop is over, and the data does not show that yet. Waiting for it to get back above the 50 day average is the safer rule.",
         "plan": {
           "atr_pct": 4.8,
           "resistance": [
-            1726.0,
-            1845.07,
-            1943.02
+            1589.97,
+            1625.73,
+            1726.0
           ],
           "support": [
-            1538.0,
             1446.31,
-            1304.55
+            1304.55,
+            1243.2
           ],
           "trigger": 1845.07,
-          "ma20": 1514.5475000000001,
-          "ma50": 1596.9138,
-          "ma200": 2034.1201999999998,
+          "ma20": 1519.144,
+          "ma50": 1587.5246,
+          "ma200": 2032.89095,
           "status": "No buy",
           "entry_lo": null,
           "entry_hi": null,
           "stop": null,
-          "why": "No clear trend. A daily close above 1845.07 (the 42 day high) on strong volume would make it a breakout signal."
+          "why": "Downtrend. No buy zone until price closes back above the 50 day average (1587.52) or breaks the 42 day high (1845.07)."
         }
       },
       {
         "symbol": "BNB",
         "trend": "Downtrend",
-        "price": 463.6,
-        "ch7": -0.1,
-        "ch30": -18.1,
-        "from_high_pct": -42.8,
-        "note": "BNB is in a downtrend, below its 50 day average, -18% over 30 days. Buying a falling leader is a bet that the drop is over, and the data does not show that yet. Waiting for it to get back above the 50 day average is the safer rule.",
+        "price": 449.7,
+        "ch7": -3.9,
+        "ch30": -19.6,
+        "from_high_pct": -44.5,
+        "note": "BNB is in a downtrend, below its 50 day average, -20% over 30 days. Buying a falling leader is a bet that the drop is over, and the data does not show that yet. Waiting for it to get back above the 50 day average is the safer rule.",
         "plan": {
-          "atr_pct": 3.5,
+          "atr_pct": 3.6,
           "resistance": [
+            460.0,
             476.0,
-            568.3,
-            579.79
+            568.3
           ],
           "support": [
-            451.6,
             416.11,
             398.65
           ],
-          "trigger": 594.0,
-          "ma20": 452.34399999999994,
-          "ma50": 502.86660000000006,
-          "ma200": 624.85235,
+          "trigger": 587.36,
+          "ma20": 452.34,
+          "ma50": 498.7212,
+          "ma200": 624.0115000000001,
           "status": "No buy",
           "entry_lo": null,
           "entry_hi": null,
           "stop": null,
-          "why": "Downtrend. No buy zone until price closes back above the 50 day average (502.867) or breaks the 42 day high (594)."
+          "why": "Downtrend. No buy zone until price closes back above the 50 day average (498.721) or breaks the 42 day high (587.36)."
         }
       },
       {
         "symbol": "XRP",
         "trend": "Downtrend",
-        "price": 0.7398,
-        "ch7": -8.8,
-        "ch30": -21.9,
-        "from_high_pct": -56.5,
-        "note": "XRP is in a downtrend, below its 50 day average, -22% over 30 days. Buying a falling leader is a bet that the drop is over, and the data does not show that yet. Waiting for it to get back above the 50 day average is the safer rule.",
+        "price": 0.7298,
+        "ch7": -10.9,
+        "ch30": -21.3,
+        "from_high_pct": -57.1,
+        "note": "XRP is in a downtrend, below its 50 day average, -21% over 30 days. Buying a falling leader is a bet that the drop is over, and the data does not show that yet. Waiting for it to get back above the 50 day average is the safer rule.",
         "plan": {
-          "atr_pct": 4.7,
+          "atr_pct": 4.8,
           "resistance": [
             0.8028,
             0.8329,
@@ -392,24 +355,24 @@
             0.6461
           ],
           "trigger": 1.026,
-          "ma20": 0.772165,
-          "ma50": 0.849166,
-          "ma200": 1.1448305,
+          "ma20": 0.769775,
+          "ma50": 0.842936,
+          "ma200": 1.1422885,
           "status": "No buy",
           "entry_lo": null,
           "entry_hi": null,
           "stop": null,
-          "why": "Downtrend. No buy zone until price closes back above the 50 day average (0.849166) or breaks the 42 day high (1.026)."
+          "why": "Downtrend. No buy zone until price closes back above the 50 day average (0.842936) or breaks the 42 day high (1.026)."
         }
       },
       {
         "symbol": "SOL",
         "trend": "Downtrend",
-        "price": 59.81,
-        "ch7": -2.3,
-        "ch30": -17.5,
-        "from_high_pct": -52.1,
-        "note": "SOL is in a downtrend, below its 50 day average, -18% over 30 days. Buying a falling leader is a bet that the drop is over, and the data does not show that yet. Waiting for it to get back above the 50 day average is the safer rule.",
+        "price": 58.63,
+        "ch7": -4.5,
+        "ch30": -16.9,
+        "from_high_pct": -53.1,
+        "note": "SOL is in a downtrend, below its 50 day average, -17% over 30 days. Buying a falling leader is a bet that the drop is over, and the data does not show that yet. Waiting for it to get back above the 50 day average is the safer rule.",
         "plan": {
           "atr_pct": 5.0,
           "resistance": [
@@ -418,28 +381,27 @@
             77.5
           ],
           "support": [
-            58.05,
             52.97
           ],
           "trigger": 78.48,
-          "ma20": 58.6465,
-          "ma50": 64.6502,
-          "ma200": 84.8116,
+          "ma20": 58.722500000000004,
+          "ma50": 64.1884,
+          "ma200": 84.73485000000001,
           "status": "No buy",
           "entry_lo": null,
           "entry_hi": null,
           "stop": null,
-          "why": "Downtrend. No buy zone until price closes back above the 50 day average (64.6502) or breaks the 42 day high (78.48)."
+          "why": "Downtrend. No buy zone until price closes back above the 50 day average (64.1884) or breaks the 42 day high (78.48)."
         }
       },
       {
         "symbol": "TRX",
         "trend": "Downtrend",
-        "price": 0.2864,
-        "ch7": 0.0,
-        "ch30": -0.7,
-        "from_high_pct": -23.8,
-        "note": "TRX is in a downtrend, below its 50 day average, -1% over 30 days. Buying a falling leader is a bet that the drop is over, and the data does not show that yet. Waiting for it to get back above the 50 day average is the safer rule.",
+        "price": 0.2852,
+        "ch7": -0.4,
+        "ch30": -2.1,
+        "from_high_pct": -22.6,
+        "note": "TRX is in a downtrend, below its 50 day average, -2% over 30 days. Buying a falling leader is a bet that the drop is over, and the data does not show that yet. Waiting for it to get back above the 50 day average is the safer rule.",
         "plan": {
           "atr_pct": 1.1,
           "resistance": [
@@ -451,27 +413,27 @@
             0.2768,
             0.2539
           ],
-          "trigger": 0.3137,
-          "ma20": 0.28228,
-          "ma50": 0.288856,
-          "ma200": 0.319956,
+          "trigger": 0.3125,
+          "ma20": 0.28290000000000004,
+          "ma50": 0.288244,
+          "ma200": 0.31979,
           "status": "No buy",
           "entry_lo": null,
           "entry_hi": null,
           "stop": null,
-          "why": "Downtrend. No buy zone until price closes back above the 50 day average (0.288856) or breaks the 42 day high (0.3137)."
+          "why": "Downtrend. No buy zone until price closes back above the 50 day average (0.288244) or breaks the 42 day high (0.3125)."
         }
       },
       {
         "symbol": "ZEC",
         "trend": "Sideways",
-        "price": 1012.0,
-        "ch7": 25.2,
-        "ch30": 22.4,
-        "from_high_pct": -40.4,
-        "note": "ZEC is moving sideways, +22% over 30 days, between its averages. No clear direction, so there is no edge in buying now. A breakout signal would change that.",
+        "price": 994.8,
+        "ch7": 22.6,
+        "ch30": 29.1,
+        "from_high_pct": -41.4,
+        "note": "ZEC is moving sideways, +29% over 30 days, between its averages. No clear direction, so there is no edge in buying now. A breakout signal would change that.",
         "plan": {
-          "atr_pct": 8.5,
+          "atr_pct": 8.8,
           "resistance": [
             1296.02,
             1349.3,
@@ -482,25 +444,25 @@
             766.6,
             722.42
           ],
-          "trigger": 993.5,
-          "ma20": 750.8495,
-          "ma50": 792.0646,
-          "ma200": 857.3336999999999,
+          "trigger": 1078.1,
+          "ma20": 764.8435000000001,
+          "ma50": 792.814,
+          "ma200": 859.7143,
           "status": "No buy",
           "entry_lo": null,
           "entry_hi": null,
           "stop": null,
-          "why": "No clear trend. A daily close above 993.5 (the 42 day high) on strong volume would make it a breakout signal."
+          "why": "No clear trend. A daily close above 1078.1 (the 42 day high) on strong volume would make it a breakout signal."
         }
       },
       {
         "symbol": "HYPE",
         "trend": "Uptrend",
-        "price": 70.06,
-        "ch7": -0.4,
-        "ch30": 3.3,
-        "from_high_pct": -28.3,
-        "note": "HYPE is in an uptrend, above its 20 and 50 day averages, +3% over 30 days. Large coins move slower and survive bad markets better than small ones. Wait for a breakout signal or a dip toward the 20 day average rather than buying a spike.",
+        "price": 70.18,
+        "ch7": 0.3,
+        "ch30": 9.2,
+        "from_high_pct": -28.2,
+        "note": "HYPE is in an uptrend, above its 20 and 50 day averages, +9% over 30 days. Large coins move slower and survive bad markets better than small ones. Wait for a breakout signal or a dip toward the 20 day average rather than buying a spike.",
         "plan": {
           "atr_pct": 5.1,
           "resistance": [
@@ -509,18 +471,18 @@
             88.12
           ],
           "support": [
-            63.43,
+            63.55,
             60.03,
             56.12
           ],
           "trigger": 72.21,
-          "ma20": 66.0855,
-          "ma50": 64.9572,
+          "ma20": 66.6295,
+          "ma50": 64.905,
           "ma200": null,
           "status": "Wait for a dip",
-          "entry_lo": 64.9572,
-          "entry_hi": 66.0855,
-          "stop": 61.38005714285715,
+          "entry_lo": 64.905,
+          "entry_hi": 66.6295,
+          "stop": 61.35142857142857,
           "why": "Uptrend, but price is stretched above its 20 day average. Buying the dip to the zone gives a closer stop than buying now.",
           "tested": "Tested on the last 2.7 years of these coins: dip buys like this won 60% of the time but broke even on average, because the losses were bigger than the wins. Treat the zone as a better price, not an edge. Breakout signals tested better.",
           "targets": [
@@ -528,22 +490,22 @@
             82.54,
             88.12
           ],
-          "risk_pct": 6.3,
-          "size_for_1pct_loss": 15.8,
+          "risk_pct": 6.7,
+          "size_for_1pct_loss": 14.9,
           "profit_plan": "Sell about a third at each target. After target 1, move your stop to your entry price so the rest cannot turn into a loss. If price closes a day below the 20 day average before the targets, sell the rest: that exit beat fixed holding in the backtest.",
-          "cancel": "Plan is wrong if price closes below 61.3801. Sell there, no exceptions."
+          "cancel": "Plan is wrong if price closes below 61.3514. Sell there, no exceptions."
         }
       },
       {
         "symbol": "DOGE",
         "trend": "Downtrend",
-        "price": 0.04614,
-        "ch7": -8.1,
-        "ch30": -21.4,
-        "from_high_pct": -56.4,
-        "note": "DOGE is in a downtrend, below its 50 day average, -21% over 30 days. Buying a falling leader is a bet that the drop is over, and the data does not show that yet. Waiting for it to get back above the 50 day average is the safer rule.",
+        "price": 0.04401,
+        "ch7": -12.5,
+        "ch30": -23.8,
+        "from_high_pct": -58.4,
+        "note": "DOGE is in a downtrend, below its 50 day average, -24% over 30 days. Buying a falling leader is a bet that the drop is over, and the data does not show that yet. Waiting for it to get back above the 50 day average is the safer rule.",
         "plan": {
-          "atr_pct": 5.6,
+          "atr_pct": 5.9,
           "resistance": [
             0.05108,
             0.0526,
@@ -554,26 +516,26 @@
             0.04156
           ],
           "trigger": 0.06083,
-          "ma20": 0.047767,
-          "ma50": 0.052295,
-          "ma200": 0.0728913,
+          "ma20": 0.0475885,
+          "ma50": 0.051845,
+          "ma200": 0.07267065,
           "status": "No buy",
           "entry_lo": null,
           "entry_hi": null,
           "stop": null,
-          "why": "Downtrend. No buy zone until price closes back above the 50 day average (0.052295) or breaks the 42 day high (0.06083)."
+          "why": "Downtrend. No buy zone until price closes back above the 50 day average (0.051845) or breaks the 42 day high (0.06083)."
         }
       },
       {
         "symbol": "LINK",
         "trend": "Downtrend",
-        "price": 7.408,
-        "ch7": -6.5,
-        "ch30": -16.9,
-        "from_high_pct": -53.0,
-        "note": "LINK is in a downtrend, below its 50 day average, -17% over 30 days. Buying a falling leader is a bet that the drop is over, and the data does not show that yet. Waiting for it to get back above the 50 day average is the safer rule.",
+        "price": 7.215,
+        "ch7": -9.3,
+        "ch30": -18.5,
+        "from_high_pct": -54.3,
+        "note": "LINK is in a downtrend, below its 50 day average, -18% over 30 days. Buying a falling leader is a bet that the drop is over, and the data does not show that yet. Waiting for it to get back above the 50 day average is the safer rule.",
         "plan": {
-          "atr_pct": 5.2,
+          "atr_pct": 5.4,
           "resistance": [
             8.117,
             8.633,
@@ -584,14 +546,14 @@
             6.71
           ],
           "trigger": 9.718,
-          "ma20": 7.5466999999999995,
-          "ma50": 8.20102,
-          "ma200": 9.863565,
+          "ma20": 7.551050000000001,
+          "ma50": 8.14234,
+          "ma200": 9.858139999999999,
           "status": "No buy",
           "entry_lo": null,
           "entry_hi": null,
           "stop": null,
-          "why": "Downtrend. No buy zone until price closes back above the 50 day average (8.20102) or breaks the 42 day high (9.718)."
+          "why": "Downtrend. No buy zone until price closes back above the 50 day average (8.14234) or breaks the 42 day high (9.718)."
         }
       }
     ],
@@ -599,13 +561,13 @@
       {
         "symbol": "STRK",
         "trend": "Uptrend",
-        "price": 0.07728,
-        "ch7": 16.5,
-        "ch30": 183.4,
-        "from_high_pct": -38.9,
-        "note": "STRK is +183% over 30 days and +16% this week, above its 50 day average. That run is extreme. Coins that double in a month often give back a large part of it, so this is late to chase.",
+        "price": 0.07327,
+        "ch7": 17.1,
+        "ch30": 194.1,
+        "from_high_pct": -42.1,
+        "note": "STRK is +194% over 30 days and +17% this week, above its 50 day average. That run is extreme. Coins that double in a month often give back a large part of it, so this is late to chase.",
         "plan": {
-          "atr_pct": 11.5,
+          "atr_pct": 12.9,
           "resistance": [
             0.1265
           ],
@@ -614,37 +576,37 @@
             0.04797,
             0.03982
           ],
-          "trigger": 0.07482,
-          "ma20": 0.052898,
-          "ma50": 0.04278,
-          "ma200": 0.03848265,
+          "trigger": 0.08539,
+          "ma20": 0.054690499999999996,
+          "ma50": 0.0434952,
+          "ma200": 0.0386675,
           "status": "Wait for a dip",
-          "entry_lo": 0.043989428571428575,
-          "entry_hi": 0.052898,
-          "stop": 0.03508085714285715,
-          "why": "Uptrend, but price is stretched above its 20 day average. Buying the dip to the zone gives a closer stop than buying now. Warning: this coin moves about 12% a day, so the stop is far away and the position must be very small. Many traders simply skip coins this wild.",
+          "entry_lo": 0.045242642857142856,
+          "entry_hi": 0.054690499999999996,
+          "stop": 0.035794785714285716,
+          "why": "Uptrend, but price is stretched above its 20 day average. Buying the dip to the zone gives a closer stop than buying now. Warning: this coin moves about 13% a day, so the stop is far away and the position must be very small. Many traders simply skip coins this wild.",
           "tested": "Tested on the last 2.7 years of these coins: dip buys like this won 60% of the time but broke even on average, because the losses were bigger than the wins. Treat the zone as a better price, not an edge. Breakout signals tested better.",
           "targets": [
-            0.068488,
-            0.08185085714285711,
+            0.07122425,
+            0.08539603571428571,
             0.1265
           ],
-          "risk_pct": 27.6,
-          "size_for_1pct_loss": 3.6,
+          "risk_pct": 28.4,
+          "size_for_1pct_loss": 3.5,
           "profit_plan": "Sell about a third at each target. After target 1, move your stop to your entry price so the rest cannot turn into a loss. If price closes a day below the 20 day average before the targets, sell the rest: that exit beat fixed holding in the backtest.",
-          "cancel": "Plan is wrong if price closes below 0.0350809. Sell there, no exceptions."
+          "cancel": "Plan is wrong if price closes below 0.0357948. Sell there, no exceptions."
         }
       },
       {
         "symbol": "HOME",
         "trend": "Uptrend",
-        "price": 0.01012,
-        "ch7": 21.9,
-        "ch30": 132.6,
-        "from_high_pct": -86.9,
-        "note": "HOME is +133% over 30 days and +22% this week, above its 50 day average. That run is extreme. Coins that double in a month often give back a large part of it, so this is late to chase.",
+        "price": 0.00904,
+        "ch7": -0.1,
+        "ch30": 108.8,
+        "from_high_pct": -88.3,
+        "note": "HOME is +109% over 30 days and -0% this week, above its 50 day average. That run is extreme. Coins that double in a month often give back a large part of it, so this is late to chase.",
         "plan": {
-          "atr_pct": 28.9,
+          "atr_pct": 34.2,
           "resistance": [
             0.01173,
             0.01197,
@@ -656,36 +618,36 @@
             0.0059
           ],
           "trigger": 0.0179,
-          "ma20": 0.006841,
-          "ma50": 0.0051556,
-          "ma200": 0.00794605,
+          "ma20": 0.0071319999999999995,
+          "ma50": 0.0052286,
+          "ma200": 0.0078428,
           "status": "Wait for a dip",
-          "entry_lo": 0.0051556,
-          "entry_hi": 0.006841,
-          "stop": 0.002227742857142857,
-          "why": "Uptrend, but price is stretched above its 20 day average. Buying the dip to the zone gives a closer stop than buying now. Warning: this coin moves about 29% a day, so the stop is far away and the position must be very small. Many traders simply skip coins this wild.",
+          "entry_lo": 0.0052286,
+          "entry_hi": 0.0071319999999999995,
+          "stop": 0.002132885714285714,
+          "why": "Uptrend, but price is stretched above its 20 day average. Buying the dip to the zone gives a closer stop than buying now. Warning: this coin moves about 34% a day, so the stop is far away and the position must be very small. Many traders simply skip coins this wild.",
           "tested": "Tested on the last 2.7 years of these coins: dip buys like this won 60% of the time but broke even on average, because the losses were bigger than the wins. Treat the zone as a better price, not an edge. Breakout signals tested better.",
           "targets": [
             0.01173,
             0.01197,
             0.01227
           ],
-          "risk_pct": 62.9,
-          "size_for_1pct_loss": 1.6,
+          "risk_pct": 65.5,
+          "size_for_1pct_loss": 1.5,
           "profit_plan": "Sell about a third at each target. After target 1, move your stop to your entry price so the rest cannot turn into a loss. If price closes a day below the 20 day average before the targets, sell the rest: that exit beat fixed holding in the backtest.",
-          "cancel": "Plan is wrong if price closes below 0.00222774. Sell there, no exceptions."
+          "cancel": "Plan is wrong if price closes below 0.00213289. Sell there, no exceptions."
         }
       },
       {
         "symbol": "BANANA",
         "trend": "Uptrend",
-        "price": 4.602,
-        "ch7": 84.9,
-        "ch30": 74.4,
-        "from_high_pct": -37.4,
-        "note": "BANANA is +74% over 30 days and +85% this week, above its 50 day average. It sits 37% under its recent high. Strength can continue, but buying after a run means a deeper fall if it turns.",
+        "price": 5.162,
+        "ch7": 111.9,
+        "ch30": 93.3,
+        "from_high_pct": -29.8,
+        "note": "BANANA is +93% over 30 days and +112% this week, above its 50 day average. It sits 30% under its recent high. Strength can continue, but buying after a run means a deeper fall if it turns.",
         "plan": {
-          "atr_pct": 15.1,
+          "atr_pct": 15.6,
           "resistance": [],
           "support": [
             3.909,
@@ -693,54 +655,54 @@
             3.701
           ],
           "trigger": 7.349,
-          "ma20": 2.6026,
-          "ma50": 2.53822,
-          "ma200": 3.298945,
+          "ma20": 2.74605,
+          "ma50": 2.58612,
+          "ma200": 3.30954,
           "status": "Wait for a dip",
-          "entry_lo": 2.53822,
-          "entry_hi": 2.6026,
-          "stop": 1.842362857142857,
-          "why": "Uptrend, but price is stretched above its 20 day average. Buying the dip to the zone gives a closer stop than buying now. Warning: this coin moves about 15% a day, so the stop is far away and the position must be very small. Many traders simply skip coins this wild.",
+          "entry_lo": 2.58612,
+          "entry_hi": 2.74605,
+          "stop": 1.7801914285714286,
+          "why": "Uptrend, but price is stretched above its 20 day average. Buying the dip to the zone gives a closer stop than buying now. Warning: this coin moves about 16% a day, so the stop is far away and the position must be very small. Many traders simply skip coins this wild.",
           "tested": "Tested on the last 2.7 years of these coins: dip buys like this won 60% of the time but broke even on average, because the losses were bigger than the wins. Treat the zone as a better price, not an edge. Breakout signals tested better.",
           "targets": [
-            3.662480714285714,
-            4.390527857142857,
-            5.482598571428571
+            3.9949253571428565,
+            4.880818928571427,
+            6.2096592857142845
           ],
-          "risk_pct": 28.3,
-          "size_for_1pct_loss": 3.5,
+          "risk_pct": 33.2,
+          "size_for_1pct_loss": 3.0,
           "profit_plan": "Sell about a third at each target. After target 1, move your stop to your entry price so the rest cannot turn into a loss. If price closes a day below the 20 day average before the targets, sell the rest: that exit beat fixed holding in the backtest.",
-          "cancel": "Plan is wrong if price closes below 1.84236. Sell there, no exceptions."
+          "cancel": "Plan is wrong if price closes below 1.78019. Sell there, no exceptions."
         }
       },
       {
         "symbol": "ALGO",
         "trend": "Uptrend",
-        "price": 0.1122,
-        "ch7": 0.1,
-        "ch30": 39.9,
-        "from_high_pct": -21.8,
-        "note": "ALGO is +40% over 30 days and +0% this week, above its 50 day average. It sits 22% under its recent high. Strength can continue, but buying after a run means a deeper fall if it turns.",
+        "price": 0.1067,
+        "ch7": -2.0,
+        "ch30": 34.2,
+        "from_high_pct": -25.6,
+        "note": "ALGO is +34% over 30 days and -2% this week, above its 50 day average. It sits 26% under its recent high. Strength can continue, but buying after a run means a deeper fall if it turns.",
         "plan": {
-          "atr_pct": 8.5,
+          "atr_pct": 9.0,
           "resistance": [
             0.1147,
             0.1178,
             0.1337
           ],
           "support": [
-            0.1098,
-            0.1058,
-            0.103
+            0.103,
+            0.1008,
+            0.0941
           ],
           "trigger": 0.1405,
-          "ma20": 0.10429999999999999,
-          "ma50": 0.094148,
-          "ma200": 0.095295,
+          "ma20": 0.10500000000000001,
+          "ma50": 0.094526,
+          "ma200": 0.095353,
           "status": "Wait for a dip",
-          "entry_lo": 0.09473571428571427,
-          "entry_hi": 0.10429999999999999,
-          "stop": 0.08517142857142855,
+          "entry_lo": 0.09540714285714287,
+          "entry_hi": 0.10500000000000001,
+          "stop": 0.08581428571428573,
           "why": "Uptrend, but price is stretched above its 20 day average. Buying the dip to the zone gives a closer stop than buying now.",
           "tested": "Tested on the last 2.7 years of these coins: dip buys like this won 60% of the time but broke even on average, because the losses were bigger than the wins. Treat the zone as a better price, not an edge. Breakout signals tested better.",
           "targets": [
@@ -749,21 +711,21 @@
             0.1337
           ],
           "risk_pct": 14.4,
-          "size_for_1pct_loss": 6.9,
+          "size_for_1pct_loss": 7.0,
           "profit_plan": "Sell about a third at each target. After target 1, move your stop to your entry price so the rest cannot turn into a loss. If price closes a day below the 20 day average before the targets, sell the rest: that exit beat fixed holding in the backtest.",
-          "cancel": "Plan is wrong if price closes below 0.0851714. Sell there, no exceptions."
+          "cancel": "Plan is wrong if price closes below 0.0858143. Sell there, no exceptions."
         }
       },
       {
         "symbol": "PUMP",
         "trend": "Uptrend",
-        "price": 0.003679,
-        "ch7": 15.5,
-        "ch30": 27.4,
-        "from_high_pct": -45.9,
-        "note": "PUMP is +27% over 30 days and +16% this week, above its 50 day average. It sits 46% under its recent high. Strength can continue, but buying after a run means a deeper fall if it turns.",
+        "price": 0.003529,
+        "ch7": 11.1,
+        "ch30": 24.9,
+        "from_high_pct": -48.1,
+        "note": "PUMP is +25% over 30 days and +11% this week, above its 50 day average. It sits 48% under its recent high. Strength can continue, but buying after a run means a deeper fall if it turns.",
         "plan": {
-          "atr_pct": 8.4,
+          "atr_pct": 9.2,
           "resistance": [
             0.00456,
             0.004656,
@@ -774,14 +736,14 @@
             0.003009,
             0.002656
           ],
-          "trigger": 0.003605,
-          "ma20": 0.0028871500000000002,
-          "ma50": 0.00273292,
-          "ma200": 0.003208415,
+          "trigger": 0.003886,
+          "ma20": 0.0029457,
+          "ma50": 0.00273378,
+          "ma200": 0.003218275,
           "status": "Wait for a dip",
-          "entry_lo": 0.00273292,
-          "entry_hi": 0.0028871500000000002,
-          "stop": 0.0024227771428571424,
+          "entry_lo": 0.00273378,
+          "entry_hi": 0.0029457,
+          "stop": 0.002410422857142857,
           "why": "Uptrend, but price is stretched above its 20 day average. Buying the dip to the zone gives a closer stop than buying now.",
           "tested": "Tested on the last 2.7 years of these coins: dip buys like this won 60% of the time but broke even on average, because the losses were bigger than the wins. Treat the zone as a better price, not an edge. Breakout signals tested better.",
           "targets": [
@@ -789,40 +751,40 @@
             0.004656,
             0.004867
           ],
-          "risk_pct": 13.8,
-          "size_for_1pct_loss": 7.3,
+          "risk_pct": 15.1,
+          "size_for_1pct_loss": 6.6,
           "profit_plan": "Sell about a third at each target. After target 1, move your stop to your entry price so the rest cannot turn into a loss. If price closes a day below the 20 day average before the targets, sell the rest: that exit beat fixed holding in the backtest.",
-          "cancel": "Plan is wrong if price closes below 0.00242278. Sell there, no exceptions."
+          "cancel": "Plan is wrong if price closes below 0.00241042. Sell there, no exceptions."
         }
       },
       {
         "symbol": "ENA",
         "trend": "Uptrend",
-        "price": 0.1223,
-        "ch7": -6.6,
-        "ch30": 16.0,
-        "from_high_pct": -58.5,
-        "note": "ENA is +16% over 30 days and -7% this week, above its 50 day average. It sits 58% under its recent high. Strength can continue, but buying after a run means a deeper fall if it turns.",
+        "price": 0.1236,
+        "ch7": -4.8,
+        "ch30": 17.9,
+        "from_high_pct": -58.0,
+        "note": "ENA is +18% over 30 days and -5% this week, above its 50 day average. It sits 58% under its recent high. Strength can continue, but buying after a run means a deeper fall if it turns.",
         "plan": {
-          "atr_pct": 9.4,
+          "atr_pct": 9.3,
           "resistance": [
             0.1368,
             0.1835,
             0.1889
           ],
           "support": [
-            0.1147,
+            0.116,
             0.11,
             0.0962
           ],
           "trigger": 0.139,
-          "ma20": 0.118505,
-          "ma50": 0.110108,
-          "ma200": 0.13409000000000001,
+          "ma20": 0.119835,
+          "ma50": 0.109772,
+          "ma200": 0.1342805,
           "status": "Wait for a dip",
-          "entry_lo": 0.110108,
-          "entry_hi": 0.118505,
-          "stop": 0.09866514285714285,
+          "entry_lo": 0.109772,
+          "entry_hi": 0.119835,
+          "stop": 0.0982362857142857,
           "why": "Uptrend, but price is stretched above its 20 day average. Buying the dip to the zone gives a closer stop than buying now.",
           "tested": "Tested on the last 2.7 years of these coins: dip buys like this won 60% of the time but broke even on average, because the losses were bigger than the wins. Treat the zone as a better price, not an edge. Breakout signals tested better.",
           "targets": [
@@ -830,305 +792,269 @@
             0.1835,
             0.1889
           ],
-          "risk_pct": 13.7,
-          "size_for_1pct_loss": 7.3,
+          "risk_pct": 14.4,
+          "size_for_1pct_loss": 6.9,
           "profit_plan": "Sell about a third at each target. After target 1, move your stop to your entry price so the rest cannot turn into a loss. If price closes a day below the 20 day average before the targets, sell the rest: that exit beat fixed holding in the backtest.",
-          "cancel": "Plan is wrong if price closes below 0.0986651. Sell there, no exceptions."
-        }
-      },
-      {
-        "symbol": "PEPE",
-        "trend": "Uptrend",
-        "price": 3.73e-06,
-        "ch7": -4.8,
-        "ch30": 7.8,
-        "from_high_pct": -34.3,
-        "note": "PEPE is +8% over 30 days and -5% this week, above its 50 day average. It sits 34% under its recent high. Strength can continue, but buying after a run means a deeper fall if it turns.",
-        "plan": {
-          "atr_pct": 6.1,
-          "resistance": [
-            3.84e-06,
-            4.05e-06,
-            4.3e-06
-          ],
-          "support": [
-            3.64e-06,
-            3.43e-06,
-            3.27e-06
-          ],
-          "trigger": 4.3e-06,
-          "ma20": 3.807e-06,
-          "ma50": 3.6771999999999997e-06,
-          "ma200": 3.56645e-06,
-          "status": "In buy zone",
-          "entry_lo": 3.6771999999999997e-06,
-          "entry_hi": 3.807e-06,
-          "stop": 3.451485714285714e-06,
-          "why": "Uptrend, and price has pulled back to its 20 day average. This is where trend buyers usually step in.",
-          "tested": "Tested on the last 2.7 years of these coins: dip buys like this won 60% of the time but broke even on average, because the losses were bigger than the wins. Treat the zone as a better price, not an edge. Breakout signals tested better.",
-          "targets": [
-            4.05e-06,
-            4.3e-06,
-            4.468635714285716e-06
-          ],
-          "risk_pct": 7.8,
-          "size_for_1pct_loss": 12.9,
-          "profit_plan": "Sell about a third at each target. After target 1, move your stop to your entry price so the rest cannot turn into a loss. If price closes a day below the 20 day average before the targets, sell the rest: that exit beat fixed holding in the backtest.",
-          "cancel": "Plan is wrong if price closes below 3.45149e-06. Sell there, no exceptions."
+          "cancel": "Plan is wrong if price closes below 0.0982363. Sell there, no exceptions."
         }
       }
     ],
     "new_listings": [],
     "trending": [
       {
-        "symbol": "BTC",
-        "name": "Bitcoin",
-        "rank": 1,
-        "ch24": -4.4,
-        "on_binance": true,
-        "note": "Many people are searching for it on CoinGecko right now. That is attention, not quality, and attention often peaks near a top."
-      },
-      {
         "symbol": "TRUMP",
         "name": "Official Trump",
         "rank": 124,
-        "ch24": -3.7,
+        "ch24": -3.8,
         "on_binance": false,
         "note": "Many people are searching for it on CoinGecko right now. That is attention, not quality, and attention often peaks near a top. Not in this screener's Binance list, so none of the checks here apply."
       },
       {
-        "symbol": "MAGMA",
-        "name": "Magma Finance",
-        "rank": 82,
-        "ch24": 19.2,
-        "on_binance": false,
-        "note": "Many people are searching for it on CoinGecko right now. That is attention, not quality, and attention often peaks near a top. Not in this screener's Binance list, so none of the checks here apply."
+        "symbol": "BTC",
+        "name": "Bitcoin",
+        "rank": 1,
+        "ch24": -4.1,
+        "on_binance": true,
+        "note": "Many people are searching for it on CoinGecko right now. That is attention, not quality, and attention often peaks near a top."
       },
       {
         "symbol": "VVV",
         "name": "Venice Token",
         "rank": 42,
-        "ch24": 5.9,
+        "ch24": 5.0,
         "on_binance": false,
         "note": "Many people are searching for it on CoinGecko right now. That is attention, not quality, and attention often peaks near a top. Not in this screener's Binance list, so none of the checks here apply."
       },
       {
-        "symbol": "TAO",
-        "name": "Bittensor",
-        "rank": 46,
-        "ch24": -8.2,
+        "symbol": "HYPE",
+        "name": "Hyperliquid",
+        "rank": 11,
+        "ch24": 0.0,
         "on_binance": true,
         "note": "Many people are searching for it on CoinGecko right now. That is attention, not quality, and attention often peaks near a top."
       },
       {
-        "symbol": "SOL",
-        "name": "Solana",
-        "rank": 7,
-        "ch24": -2.1,
+        "symbol": "TAO",
+        "name": "Bittensor",
+        "rank": 45,
+        "ch24": -6.9,
+        "on_binance": true,
+        "note": "Many people are searching for it on CoinGecko right now. That is attention, not quality, and attention often peaks near a top."
+      },
+      {
+        "symbol": "QNT",
+        "name": "Quant",
+        "rank": 43,
+        "ch24": 4.8,
         "on_binance": true,
         "note": "Many people are searching for it on CoinGecko right now. That is attention, not quality, and attention often peaks near a top."
       },
       {
         "symbol": "STRK",
         "name": "Starknet",
-        "rank": 83,
-        "ch24": -4.5,
+        "rank": 84,
+        "ch24": -5.3,
         "on_binance": true,
         "note": "Many people are searching for it on CoinGecko right now. That is attention, not quality, and attention often peaks near a top."
       }
     ],
     "bottoms": [
       {
-        "drawdown_pct": 54,
-        "base_range_pct": 55,
-        "divergence": true,
-        "rsi_lows": [
-          30,
-          37
-        ],
-        "div_days_ago": 9,
-        "vol_pickup": 11.7,
+        "drawdown_pct": 90,
+        "base_range_pct": 82,
+        "divergence": false,
+        "rsi_lows": null,
+        "div_days_ago": null,
+        "vol_pickup": 7.8,
         "above20": true,
-        "base_low": 0.000409,
-        "base_high": 0.000635,
-        "score": 6.57,
-        "symbol": "TURBO",
-        "price": 0.000537,
-        "note": "TURBO is 54% below its 6 month high and has moved in a 55% range for 30 days. Bullish divergence: price made a lower low but RSI made a higher low (30 then 37), which means selling pressure is weakening. Volume is picking up (11.7x its recent average). A bottom is only confirmed once price breaks above the base (0.000635) on a daily close. Below the base low (0.000409) the idea is wrong.",
+        "base_low": 0.0065,
+        "base_high": 0.0118,
+        "score": 4.3,
+        "symbol": "BICO",
+        "price": 0.00905,
+        "note": "BICO is 90% below its 6 month high and has moved in a 82% range for 30 days. No bullish divergence yet. Volume is picking up (7.8x its recent average). A bottom is only confirmed once price breaks above the base (0.0118) on a daily close. Below the base low (0.0065) the idea is wrong.",
         "label": "Still swinging, no base yet",
         "plan": {
-          "atr_pct": 8.5,
+          "atr_pct": 8.0,
           "resistance": [
-            0.000606,
-            0.000797,
-            0.000844
+            0.01168,
+            0.01452,
+            0.01576
           ],
           "support": [
-            0.000505,
-            0.000435,
-            0.000409
+            0.00683,
+            0.00662
           ],
-          "trigger": 0.000611,
-          "ma20": 0.00046164999999999997,
-          "ma50": 0.0005199,
-          "ma200": 0.0007939599999999999,
+          "trigger": 0.01168,
+          "ma20": 0.0071860000000000005,
+          "ma50": 0.008822799999999999,
+          "ma200": 0.01727525,
           "status": "No buy",
           "entry_lo": null,
           "entry_hi": null,
           "stop": null,
-          "why": "No clear trend. A daily close above 0.000611 (the 42 day high) on strong volume would make it a breakout signal."
+          "why": "No clear trend. A daily close above 0.01168 (the 42 day high) on strong volume would make it a breakout signal."
         }
       },
       {
-        "drawdown_pct": 57,
-        "base_range_pct": 42,
-        "divergence": true,
-        "rsi_lows": [
-          29,
-          33
-        ],
-        "div_days_ago": 9,
-        "vol_pickup": 0.7,
-        "above20": false,
-        "base_low": 0.05326,
-        "base_high": 0.07572,
-        "score": 4.45,
-        "symbol": "POL",
-        "price": 0.05509,
-        "note": "POL is 57% below its 6 month high and has moved in a 42% range for 30 days. Bullish divergence: price made a lower low but RSI made a higher low (29 then 33), which means selling pressure is weakening. A bottom is only confirmed once price breaks above the base (0.07572) on a daily close. Below the base low (0.05326) the idea is wrong.",
-        "label": "Still swinging, no base yet",
-        "plan": {
-          "atr_pct": 5.0,
-          "resistance": [
-            0.06137,
-            0.06531,
-            0.07864
-          ],
-          "support": [
-            0.05326
-          ],
-          "trigger": 0.08303,
-          "ma20": 0.0576655,
-          "ma50": 0.067148,
-          "ma200": 0.08375914999999999,
-          "status": "No buy",
-          "entry_lo": null,
-          "entry_hi": null,
-          "stop": null,
-          "why": "Downtrend. No buy zone until price closes back above the 50 day average (0.067148) or breaks the 42 day high (0.08303)."
-        }
-      },
-      {
-        "drawdown_pct": 55,
+        "drawdown_pct": 61,
         "base_range_pct": 94,
         "divergence": false,
         "rsi_lows": null,
         "div_days_ago": null,
-        "vol_pickup": 7.4,
+        "vol_pickup": 13.3,
         "above20": true,
         "base_low": 0.00625,
         "base_high": 0.01214,
-        "score": 3.61,
+        "score": 3.72,
         "symbol": "C98",
-        "price": 0.00908,
-        "note": "C98 is 55% below its 6 month high and has moved in a 94% range for 30 days. No bullish divergence yet. Volume is picking up (7.4x its recent average). A bottom is only confirmed once price breaks above the base (0.01214) on a daily close. Below the base low (0.00625) the idea is wrong.",
+        "price": 0.00796,
+        "note": "C98 is 61% below its 6 month high and has moved in a 94% range for 30 days. No bullish divergence yet. Volume is picking up (13.3x its recent average). A bottom is only confirmed once price breaks above the base (0.01214) on a daily close. Below the base low (0.00625) the idea is wrong.",
         "label": "Still swinging, no base yet",
         "plan": {
-          "atr_pct": 8.4,
+          "atr_pct": 11.8,
           "resistance": [
+            0.0091,
             0.01359,
-            0.01438,
-            0.01477
+            0.01438
           ],
           "support": [
-            0.00824,
-            0.0064,
+            0.0065,
             0.00625
           ],
-          "trigger": 0.00994,
-          "ma20": 0.007018000000000001,
-          "ma50": 0.0080176,
-          "ma200": 0.01265785,
+          "trigger": 0.01214,
+          "ma20": 0.007056,
+          "ma50": 0.007952599999999999,
+          "ma200": 0.012626150000000001,
           "status": "No buy",
           "entry_lo": null,
           "entry_hi": null,
           "stop": null,
-          "why": "No clear trend. A daily close above 0.00994 (the 42 day high) on strong volume would make it a breakout signal."
+          "why": "No clear trend. A daily close above 0.01214 (the 42 day high) on strong volume would make it a breakout signal."
         }
       },
       {
-        "drawdown_pct": 57,
+        "drawdown_pct": 51,
+        "base_range_pct": 526,
+        "divergence": false,
+        "rsi_lows": null,
+        "div_days_ago": null,
+        "vol_pickup": 7.0,
+        "above20": true,
+        "base_low": 0.00286,
+        "base_high": 0.0179,
+        "score": 3.52,
+        "symbol": "HOME",
+        "price": 0.00904,
+        "note": "HOME is 51% below its 6 month high and has moved in a 526% range for 30 days. No bullish divergence yet. Volume is picking up (7.0x its recent average). A bottom is only confirmed once price breaks above the base (0.0179) on a daily close. Below the base low (0.00286) the idea is wrong.",
+        "label": "Still swinging, no base yet",
+        "plan": {
+          "atr_pct": 34.2,
+          "resistance": [
+            0.01173,
+            0.01197,
+            0.01227
+          ],
+          "support": [
+            0.00819,
+            0.00728,
+            0.0059
+          ],
+          "trigger": 0.0179,
+          "ma20": 0.0071319999999999995,
+          "ma50": 0.0052286,
+          "ma200": 0.0078428,
+          "status": "Wait for a dip",
+          "entry_lo": 0.0052286,
+          "entry_hi": 0.0071319999999999995,
+          "stop": 0.002132885714285714,
+          "why": "Uptrend, but price is stretched above its 20 day average. Buying the dip to the zone gives a closer stop than buying now. Warning: this coin moves about 34% a day, so the stop is far away and the position must be very small. Many traders simply skip coins this wild.",
+          "tested": "Tested on the last 2.7 years of these coins: dip buys like this won 60% of the time but broke even on average, because the losses were bigger than the wins. Treat the zone as a better price, not an edge. Breakout signals tested better.",
+          "targets": [
+            0.01173,
+            0.01197,
+            0.01227
+          ],
+          "risk_pct": 65.5,
+          "size_for_1pct_loss": 1.5,
+          "profit_plan": "Sell about a third at each target. After target 1, move your stop to your entry price so the rest cannot turn into a loss. If price closes a day below the 20 day average before the targets, sell the rest: that exit beat fixed holding in the backtest.",
+          "cancel": "Plan is wrong if price closes below 0.00213289. Sell there, no exceptions."
+        }
+      },
+      {
+        "drawdown_pct": 59,
         "base_range_pct": 45,
         "divergence": false,
         "rsi_lows": null,
         "div_days_ago": null,
-        "vol_pickup": 2.0,
+        "vol_pickup": 2.1,
         "above20": true,
         "base_low": 25.47,
         "base_high": 36.98,
-        "score": 3.37,
+        "score": 3.51,
         "symbol": "DASH",
-        "price": 33.49,
-        "note": "DASH is 57% below its 6 month high and has moved in a 45% range for 30 days. No bullish divergence yet. Volume is picking up (2.0x its recent average). A bottom is only confirmed once price breaks above the base (36.98) on a daily close. Below the base low (25.47) the idea is wrong.",
+        "price": 32.56,
+        "note": "DASH is 59% below its 6 month high and has moved in a 45% range for 30 days. No bullish divergence yet. Volume is picking up (2.1x its recent average). A bottom is only confirmed once price breaks above the base (36.98) on a daily close. Below the base low (25.47) the idea is wrong.",
         "label": "Still swinging, no base yet",
         "plan": {
-          "atr_pct": 6.2,
+          "atr_pct": 6.7,
           "resistance": [
             35.2,
             37.09,
             37.96
           ],
           "support": [
-            32.77,
             30.72,
-            30.06
+            30.06,
+            28.84
           ],
-          "trigger": 38.09,
-          "ma20": 29.151999999999997,
-          "ma50": 32.2228,
-          "ma200": 40.8945,
+          "trigger": 37.96,
+          "ma20": 29.373,
+          "ma50": 32.0464,
+          "ma200": 40.8659,
           "status": "No buy",
           "entry_lo": null,
           "entry_hi": null,
           "stop": null,
-          "why": "No clear trend. A daily close above 38.09 (the 42 day high) on strong volume would make it a breakout signal."
+          "why": "No clear trend. A daily close above 37.96 (the 42 day high) on strong volume would make it a breakout signal."
         }
       },
       {
-        "drawdown_pct": 52,
-        "base_range_pct": 42,
+        "drawdown_pct": 68,
+        "base_range_pct": 35,
         "divergence": false,
         "rsi_lows": null,
         "div_days_ago": null,
-        "vol_pickup": 0.6,
+        "vol_pickup": 1.0,
         "above20": true,
-        "base_low": 52.0,
-        "base_high": 73.75,
-        "score": 2.37,
-        "symbol": "SOL",
-        "price": 59.81,
-        "note": "SOL is 52% below its 6 month high and has moved in a 42% range for 30 days. No bullish divergence yet. A bottom is only confirmed once price breaks above the base (73.75) on a daily close. Below the base low (52) the idea is wrong.",
-        "label": "Still swinging, no base yet",
+        "base_low": 106.91,
+        "base_high": 144.76,
+        "score": 2.94,
+        "symbol": "QNT",
+        "price": 119.63,
+        "note": "QNT is 68% below its 6 month high and has moved in a 35% range for 30 days. No bullish divergence yet. A bottom is only confirmed once price breaks above the base (144.76) on a daily close. Below the base low (106.91) the idea is wrong.",
+        "label": "Basing, no divergence",
         "plan": {
-          "atr_pct": 5.0,
+          "atr_pct": 6.4,
           "resistance": [
-            62.69,
-            73.93,
-            77.5
+            124.34,
+            132.85,
+            153.24
           ],
           "support": [
-            58.05,
-            52.97
+            113.8,
+            108.67,
+            62.49
           ],
-          "trigger": 78.48,
-          "ma20": 58.6465,
-          "ma50": 64.6502,
-          "ma200": 84.8116,
+          "trigger": 173.13,
+          "ma20": 117.9125,
+          "ma50": 129.9504,
+          "ma200": 116.4394,
           "status": "No buy",
           "entry_lo": null,
           "entry_hi": null,
           "stop": null,
-          "why": "Downtrend. No buy zone until price closes back above the 50 day average (64.6502) or breaks the 42 day high (78.48)."
+          "why": "Downtrend. No buy zone until price closes back above the 50 day average (129.95) or breaks the 42 day high (173.13)."
         }
       }
     ],
@@ -1167,218 +1093,34 @@
     ],
     "regime": {
       "mood": "Downtrend",
-      "breadth_pct": 33,
+      "breadth_pct": 31,
       "btc_above_50d": false,
       "btc_above_200d": false,
-      "summary": "The market is weak. BTC is below its 50 day average and below its 200 day average, and 33% of coins are above their 50 day average. Most breakouts fail even in good markets, so in a weak market protecting cash matters more than finding a winner. Today there are 2 signals. If you act, act only on those: read the caution flags, size so a stop out costs about 1% of your capital, and note the sell level. Should you invest at all? Only money you can afford to lose completely, and only after a few weeks of paper trading these signals."
+      "summary": "The market is weak. BTC is below its 50 day average and below its 200 day average, and 31% of coins are above their 50 day average. Most breakouts fail even in good markets, so in a weak market protecting cash matters more than finding a winner. Today there are 2 signals. If you act, act only on those: read the caution flags, size so a stop out costs about 1% of your capital, and note the sell level. Should you invest at all? Only money you can afford to lose completely, and only after a few weeks of paper trading these signals."
     },
     "global": {
-      "total_usd": 1773373315511.3208,
+      "total_usd": 1772333293206.704,
       "btc_dom": 53.8,
       "eth_dom": 10.7,
-      "total3_usd": 629191742246.9872,
-      "chg24h": -5.2
+      "total3_usd": 629923071770.3044,
+      "chg24h": -5.7
     },
     "fng": {
-      "value": 19,
+      "value": 12,
       "label": "Extreme Fear",
-      "chg1d": 0,
+      "chg1d": -7,
       "week_ago": 15,
       "trend": "flat",
       "avg30": 10
     },
     "near_support": [
       {
-        "symbol": "NEAR",
-        "price": 2.502,
-        "support": 2.501,
-        "gap_pct": 0.04,
-        "trend": "Downtrend",
-        "ch30": -20.6,
-        "plan": {
-          "atr_pct": 6.8,
-          "resistance": [
-            2.728,
-            3.043,
-            3.166
-          ],
-          "support": [
-            2.265,
-            2.119,
-            2.072
-          ],
-          "trigger": 3.559,
-          "ma20": 2.31725,
-          "ma50": 2.7526800000000002,
-          "ma200": 2.87353,
-          "status": "No buy",
-          "entry_lo": null,
-          "entry_hi": null,
-          "stop": null,
-          "why": "Downtrend. No buy zone until price closes back above the 50 day average (2.75268) or breaks the 42 day high (3.559)."
-        },
-        "note": "NEAR is 0.0% above support at 2.501, a recent swing low where buyers stepped in. Trend: downtrend. A daily close below 2.501 breaks it."
-      },
-      {
-        "symbol": "ARB",
-        "price": 0.0946,
-        "support": 0.0943,
-        "gap_pct": 0.32,
-        "trend": "Downtrend",
-        "ch30": -18.8,
-        "plan": {
-          "atr_pct": 8.1,
-          "resistance": [
-            0.1013,
-            0.1096,
-            0.1137
-          ],
-          "support": [
-            0.0892,
-            0.0855,
-            0.0831
-          ],
-          "trigger": 0.1285,
-          "ma20": 0.10264,
-          "ma50": 0.11091,
-          "ma200": 0.124586,
-          "status": "No buy",
-          "entry_lo": null,
-          "entry_hi": null,
-          "stop": null,
-          "why": "Downtrend. No buy zone until price closes back above the 50 day average (0.11091) or breaks the 42 day high (0.1285)."
-        },
-        "note": "ARB is 0.3% above support at 0.0943, a recent swing low where buyers stepped in. Trend: downtrend. A daily close below 0.0943 breaks it."
-      },
-      {
-        "symbol": "QNT",
-        "price": 114.39,
-        "support": 113.8,
-        "gap_pct": 0.52,
-        "trend": "Downtrend",
-        "ch30": -20.3,
-        "plan": {
-          "atr_pct": 6.0,
-          "resistance": [
-            124.34,
-            132.85,
-            153.24
-          ],
-          "support": [
-            108.67,
-            63.7,
-            59.64
-          ],
-          "trigger": 173.13,
-          "ma20": 118.08599999999998,
-          "ma50": 130.836,
-          "ma200": 116.19465,
-          "status": "No buy",
-          "entry_lo": null,
-          "entry_hi": null,
-          "stop": null,
-          "why": "Downtrend. No buy zone until price closes back above the 50 day average (130.836) or breaks the 42 day high (173.13)."
-        },
-        "note": "QNT is 0.5% above support at 113.8, a recent swing low where buyers stepped in. Trend: downtrend. A daily close below 113.8 breaks it."
-      },
-      {
-        "symbol": "XRP",
-        "price": 0.7398,
-        "support": 0.7355,
-        "gap_pct": 0.58,
-        "trend": "Downtrend",
-        "ch30": -21.9,
-        "plan": {
-          "atr_pct": 4.7,
-          "resistance": [
-            0.8028,
-            0.8329,
-            0.9642
-          ],
-          "support": [
-            0.7152,
-            0.6461
-          ],
-          "trigger": 1.026,
-          "ma20": 0.772165,
-          "ma50": 0.849166,
-          "ma200": 1.1448305,
-          "status": "No buy",
-          "entry_lo": null,
-          "entry_hi": null,
-          "stop": null,
-          "why": "Downtrend. No buy zone until price closes back above the 50 day average (0.849166) or breaks the 42 day high (1.026)."
-        },
-        "note": "XRP is 0.6% above support at 0.7355, a recent swing low where buyers stepped in. Trend: downtrend. A daily close below 0.7355 breaks it."
-      },
-      {
-        "symbol": "DOT",
-        "price": 0.522,
-        "support": 0.519,
-        "gap_pct": 0.58,
-        "trend": "Downtrend",
-        "ch30": -21.9,
-        "plan": {
-          "atr_pct": 6.0,
-          "resistance": [
-            0.584,
-            0.605,
-            0.684
-          ],
-          "support": [
-            0.509,
-            0.46
-          ],
-          "trigger": 0.727,
-          "ma20": 0.5504,
-          "ma50": 0.6087600000000001,
-          "ma200": 0.86738,
-          "status": "No buy",
-          "entry_lo": null,
-          "entry_hi": null,
-          "stop": null,
-          "why": "Downtrend. No buy zone until price closes back above the 50 day average (0.60876) or breaks the 42 day high (0.727)."
-        },
-        "note": "DOT is 0.6% above support at 0.519, a recent swing low where buyers stepped in. Trend: downtrend. A daily close below 0.519 breaks it."
-      },
-      {
-        "symbol": "DASH",
-        "price": 33.49,
-        "support": 33.25,
-        "gap_pct": 0.72,
-        "trend": "Sideways",
-        "ch30": -6.7,
-        "plan": {
-          "atr_pct": 6.2,
-          "resistance": [
-            35.2,
-            37.09,
-            37.96
-          ],
-          "support": [
-            32.77,
-            30.72,
-            30.06
-          ],
-          "trigger": 38.09,
-          "ma20": 29.151999999999997,
-          "ma50": 32.2228,
-          "ma200": 40.8945,
-          "status": "No buy",
-          "entry_lo": null,
-          "entry_hi": null,
-          "stop": null,
-          "why": "No clear trend. A daily close above 38.09 (the 42 day high) on strong volume would make it a breakout signal."
-        },
-        "note": "DASH is 0.7% above support at 33.25, a recent swing low where buyers stepped in. Trend: sideways. A daily close below 33.25 breaks it."
-      },
-      {
         "symbol": "GRAM",
-        "price": 0.691,
+        "price": 0.687,
         "support": 0.686,
-        "gap_pct": 0.73,
+        "gap_pct": 0.15,
         "trend": "Downtrend",
-        "ch30": -28.9,
+        "ch30": -26.0,
         "plan": {
           "atr_pct": 5.2,
           "resistance": [
@@ -1389,55 +1131,218 @@
           "support": [
             0.626
           ],
-          "trigger": 1.039,
-          "ma20": 0.7327,
-          "ma50": 0.85434,
+          "trigger": 1.029,
+          "ma20": 0.7278,
+          "ma50": 0.84532,
           "ma200": null,
           "status": "No buy",
           "entry_lo": null,
           "entry_hi": null,
           "stop": null,
-          "why": "Downtrend. No buy zone until price closes back above the 50 day average (0.85434) or breaks the 42 day high (1.039)."
+          "why": "Downtrend. No buy zone until price closes back above the 50 day average (0.84532) or breaks the 42 day high (1.029)."
         },
-        "note": "GRAM is 0.7% above support at 0.686, a recent swing low where buyers stepped in. Trend: downtrend. A daily close below 0.686 breaks it."
+        "note": "GRAM is 0.1% above support at 0.686, a recent swing low where buyers stepped in. Trend: downtrend. A daily close below 0.686 breaks it."
       },
       {
-        "symbol": "SUI",
-        "price": 0.5498,
-        "support": 0.5445,
-        "gap_pct": 0.97,
-        "trend": "Downtrend",
-        "ch30": -17.7,
+        "symbol": "DASH",
+        "price": 32.56,
+        "support": 32.41,
+        "gap_pct": 0.46,
+        "trend": "Sideways",
+        "ch30": -6.1,
         "plan": {
-          "atr_pct": 5.8,
+          "atr_pct": 6.7,
           "resistance": [
-            0.6053,
-            0.6249,
-            0.6903
+            35.2,
+            37.09,
+            37.96
           ],
           "support": [
-            0.5129,
-            0.498
+            30.72,
+            30.06,
+            28.84
           ],
-          "trigger": 0.7342,
-          "ma20": 0.567095,
-          "ma50": 0.623104,
-          "ma200": 0.7777249999999999,
+          "trigger": 37.96,
+          "ma20": 29.373,
+          "ma50": 32.0464,
+          "ma200": 40.8659,
           "status": "No buy",
           "entry_lo": null,
           "entry_hi": null,
           "stop": null,
-          "why": "Downtrend. No buy zone until price closes back above the 50 day average (0.623104) or breaks the 42 day high (0.7342)."
+          "why": "No clear trend. A daily close above 37.96 (the 42 day high) on strong volume would make it a breakout signal."
         },
-        "note": "SUI is 1.0% above support at 0.5445, a recent swing low where buyers stepped in. Trend: downtrend. A daily close below 0.5445 breaks it."
+        "note": "DASH is 0.5% above support at 32.41, a recent swing low where buyers stepped in. Trend: sideways. A daily close below 32.41 breaks it."
+      },
+      {
+        "symbol": "ADA",
+        "price": 0.1225,
+        "support": 0.1218,
+        "gap_pct": 0.57,
+        "trend": "Downtrend",
+        "ch30": -14.8,
+        "plan": {
+          "atr_pct": 6.8,
+          "resistance": [
+            0.1335,
+            0.1525,
+            0.1564
+          ],
+          "support": [
+            0.1164,
+            0.1104
+          ],
+          "trigger": 0.1564,
+          "ma20": 0.126155,
+          "ma50": 0.13558,
+          "ma200": 0.18179700000000001,
+          "status": "No buy",
+          "entry_lo": null,
+          "entry_hi": null,
+          "stop": null,
+          "why": "Downtrend. No buy zone until price closes back above the 50 day average (0.13558) or breaks the 42 day high (0.1564)."
+        },
+        "note": "ADA is 0.6% above support at 0.1218, a recent swing low where buyers stepped in. Trend: downtrend. A daily close below 0.1218 breaks it."
+      },
+      {
+        "symbol": "DOT",
+        "price": 0.512,
+        "support": 0.509,
+        "gap_pct": 0.59,
+        "trend": "Downtrend",
+        "ch30": -22.3,
+        "plan": {
+          "atr_pct": 6.2,
+          "resistance": [
+            0.584,
+            0.605,
+            0.684
+          ],
+          "support": [
+            0.46
+          ],
+          "trigger": 0.723,
+          "ma20": 0.54905,
+          "ma50": 0.60232,
+          "ma200": 0.864885,
+          "status": "No buy",
+          "entry_lo": null,
+          "entry_hi": null,
+          "stop": null,
+          "why": "Downtrend. No buy zone until price closes back above the 50 day average (0.60232) or breaks the 42 day high (0.723)."
+        },
+        "note": "DOT is 0.6% above support at 0.509, a recent swing low where buyers stepped in. Trend: downtrend. A daily close below 0.509 breaks it."
+      },
+      {
+        "symbol": "ETH",
+        "price": 1550.28,
+        "support": 1538.0,
+        "gap_pct": 0.8,
+        "trend": "Downtrend",
+        "ch30": -5.9,
+        "plan": {
+          "atr_pct": 4.8,
+          "resistance": [
+            1589.97,
+            1625.73,
+            1726.0
+          ],
+          "support": [
+            1446.31,
+            1304.55,
+            1243.2
+          ],
+          "trigger": 1845.07,
+          "ma20": 1519.144,
+          "ma50": 1587.5246,
+          "ma200": 2032.89095,
+          "status": "No buy",
+          "entry_lo": null,
+          "entry_hi": null,
+          "stop": null,
+          "why": "Downtrend. No buy zone until price closes back above the 50 day average (1587.52) or breaks the 42 day high (1845.07)."
+        },
+        "note": "ETH is 0.8% above support at 1538, a recent swing low where buyers stepped in. Trend: downtrend. A daily close below 1538 breaks it."
+      },
+      {
+        "symbol": "UNI",
+        "price": 4.658,
+        "support": 4.619,
+        "gap_pct": 0.84,
+        "trend": "Sideways",
+        "ch30": -1.7,
+        "plan": {
+          "atr_pct": 6.3,
+          "resistance": [
+            5.023,
+            5.312,
+            7.483
+          ],
+          "support": [
+            4.51,
+            4.365,
+            4.188
+          ],
+          "trigger": 5.312,
+          "ma20": 4.36535,
+          "ma50": 4.4835,
+          "ma200": 5.25942,
+          "status": "No buy",
+          "entry_lo": null,
+          "entry_hi": null,
+          "stop": null,
+          "why": "No clear trend. A daily close above 5.312 (the 42 day high) on strong volume would make it a breakout signal."
+        },
+        "note": "UNI is 0.8% above support at 4.619, a recent swing low where buyers stepped in. Trend: sideways. A daily close below 4.619 breaks it."
+      },
+      {
+        "symbol": "ALGO",
+        "price": 0.1067,
+        "support": 0.1058,
+        "gap_pct": 0.85,
+        "trend": "Uptrend",
+        "ch30": 34.2,
+        "plan": {
+          "atr_pct": 9.0,
+          "resistance": [
+            0.1147,
+            0.1178,
+            0.1337
+          ],
+          "support": [
+            0.103,
+            0.1008,
+            0.0941
+          ],
+          "trigger": 0.1405,
+          "ma20": 0.10500000000000001,
+          "ma50": 0.094526,
+          "ma200": 0.095353,
+          "status": "Wait for a dip",
+          "entry_lo": 0.09540714285714287,
+          "entry_hi": 0.10500000000000001,
+          "stop": 0.08581428571428573,
+          "why": "Uptrend, but price is stretched above its 20 day average. Buying the dip to the zone gives a closer stop than buying now.",
+          "tested": "Tested on the last 2.7 years of these coins: dip buys like this won 60% of the time but broke even on average, because the losses were bigger than the wins. Treat the zone as a better price, not an edge. Breakout signals tested better.",
+          "targets": [
+            0.1147,
+            0.1178,
+            0.1337
+          ],
+          "risk_pct": 14.4,
+          "size_for_1pct_loss": 7.0,
+          "profit_plan": "Sell about a third at each target. After target 1, move your stop to your entry price so the rest cannot turn into a loss. If price closes a day below the 20 day average before the targets, sell the rest: that exit beat fixed holding in the backtest.",
+          "cancel": "Plan is wrong if price closes below 0.0858143. Sell there, no exceptions."
+        },
+        "note": "ALGO is 0.9% above support at 0.1058, a recent swing low where buyers stepped in. Trend: uptrend. A daily close below 0.1058 breaks it."
       },
       {
         "symbol": "TRX",
-        "price": 0.2864,
+        "price": 0.2852,
         "support": 0.2825,
-        "gap_pct": 1.38,
+        "gap_pct": 0.96,
         "trend": "Downtrend",
-        "ch30": -0.7,
+        "ch30": -2.1,
         "plan": {
           "atr_pct": 1.1,
           "resistance": [
@@ -1449,68 +1354,86 @@
             0.2768,
             0.2539
           ],
-          "trigger": 0.3137,
-          "ma20": 0.28228,
-          "ma50": 0.288856,
-          "ma200": 0.319956,
+          "trigger": 0.3125,
+          "ma20": 0.28290000000000004,
+          "ma50": 0.288244,
+          "ma200": 0.31979,
           "status": "No buy",
           "entry_lo": null,
           "entry_hi": null,
           "stop": null,
-          "why": "Downtrend. No buy zone until price closes back above the 50 day average (0.288856) or breaks the 42 day high (0.3137)."
+          "why": "Downtrend. No buy zone until price closes back above the 50 day average (0.288244) or breaks the 42 day high (0.3125)."
         },
-        "note": "TRX is 1.4% above support at 0.2825, a recent swing low where buyers stepped in. Trend: downtrend. A daily close below 0.2825 breaks it."
+        "note": "TRX is 1.0% above support at 0.2825, a recent swing low where buyers stepped in. Trend: downtrend. A daily close below 0.2825 breaks it."
       },
       {
-        "symbol": "WLD",
-        "price": 0.2256,
-        "support": 0.2221,
-        "gap_pct": 1.58,
+        "symbol": "ASTER",
+        "price": 0.3888,
+        "support": 0.3851,
+        "gap_pct": 0.96,
         "trend": "Downtrend",
-        "ch30": -7.2,
+        "ch30": -17.3,
         "plan": {
-          "atr_pct": 10.3,
+          "atr_pct": 4.1,
           "resistance": [
-            0.2532,
-            0.26,
-            0.2726
+            0.4063,
+            0.4243,
+            0.5121
           ],
           "support": [
-            0.2093,
-            0.1822,
-            0.1699
+            0.3808,
+            0.3687,
+            0.32
           ],
-          "trigger": 0.2734,
-          "ma20": 0.23440500000000003,
-          "ma50": 0.236282,
-          "ma200": 0.3775405,
+          "trigger": 0.5338,
+          "ma20": 0.39622,
+          "ma50": 0.441596,
+          "ma200": 0.6135775,
           "status": "No buy",
           "entry_lo": null,
           "entry_hi": null,
           "stop": null,
-          "why": "Downtrend. No buy zone until price closes back above the 50 day average (0.236282) or breaks the 42 day high (0.2734)."
+          "why": "Downtrend. No buy zone until price closes back above the 50 day average (0.441596) or breaks the 42 day high (0.5338)."
         },
-        "note": "WLD is 1.6% above support at 0.2221, a recent swing low where buyers stepped in. Trend: downtrend. A daily close below 0.2221 breaks it."
+        "note": "ASTER is 1.0% above support at 0.3851, a recent swing low where buyers stepped in. Trend: downtrend. A daily close below 0.3851 breaks it."
+      },
+      {
+        "symbol": "SOL",
+        "price": 58.63,
+        "support": 58.05,
+        "gap_pct": 1.0,
+        "trend": "Downtrend",
+        "ch30": -16.9,
+        "plan": {
+          "atr_pct": 5.0,
+          "resistance": [
+            62.69,
+            73.93,
+            77.5
+          ],
+          "support": [
+            52.97
+          ],
+          "trigger": 78.48,
+          "ma20": 58.722500000000004,
+          "ma50": 64.1884,
+          "ma200": 84.73485000000001,
+          "status": "No buy",
+          "entry_lo": null,
+          "entry_hi": null,
+          "stop": null,
+          "why": "Downtrend. No buy zone until price closes back above the 50 day average (64.1884) or breaks the 42 day high (78.48)."
+        },
+        "note": "SOL is 1.0% above support at 58.05, a recent swing low where buyers stepped in. Trend: downtrend. A daily close below 58.05 breaks it."
       }
     ],
     "near_support_note": "Not a buy signal. In our backtests, buying bounces at support did no better than random entries, so this list is for watching only. A daily close below the support means it broke.",
     "sectors": [
       {
-        "id": "ai-applications",
-        "name": "AI Applications",
-        "chg24h": 3.2,
-        "mcap_busd": 3.7,
-        "top": [
-          "Venice Token",
-          "Pieverse",
-          "Quack Ai"
-        ]
-      },
-      {
         "id": "prediction-markets",
         "name": "Prediction Markets",
-        "chg24h": 2.7,
-        "mcap_busd": 1.3,
+        "chg24h": 4.1,
+        "mcap_busd": 1.4,
         "top": [
           "Rain",
           "Predict Fun",
@@ -1518,40 +1441,9 @@
         ]
       },
       {
-        "id": "timefi",
-        "name": "TimeFi",
-        "chg24h": 2.7,
-        "mcap_busd": 1.2,
-        "top": [
-          "Pieverse"
-        ]
-      },
-      {
-        "id": "ai-agents",
-        "name": "AI Agents",
-        "chg24h": 2.4,
-        "mcap_busd": 3.1,
-        "top": [
-          "Venice Token",
-          "Kite 2",
-          "Virtual Protocol"
-        ]
-      },
-      {
-        "id": "decentralized-options",
-        "name": "Options",
-        "chg24h": 2.4,
-        "mcap_busd": 1.5,
-        "top": [
-          "Rain",
-          "Derive",
-          "Strike 2"
-        ]
-      },
-      {
         "id": "data-availability",
         "name": "Data Availability",
-        "chg24h": 2.2,
+        "chg24h": 3.4,
         "mcap_busd": 3.9,
         "top": [
           "Near",
@@ -1560,9 +1452,29 @@
         ]
       },
       {
+        "id": "timefi",
+        "name": "TimeFi",
+        "chg24h": 3.4,
+        "mcap_busd": 1.2,
+        "top": [
+          "Pieverse"
+        ]
+      },
+      {
+        "id": "decentralized-options",
+        "name": "Options",
+        "chg24h": 3.3,
+        "mcap_busd": 1.6,
+        "top": [
+          "Rain",
+          "Derive",
+          "Strike 2"
+        ]
+      },
+      {
         "id": "gambling",
         "name": "Gambling (GambleFi)",
-        "chg24h": 2.0,
+        "chg24h": 3.2,
         "mcap_busd": 1.6,
         "top": [
           "Rain",
@@ -1571,10 +1483,32 @@
         ]
       },
       {
+        "id": "ai-applications",
+        "name": "AI Applications",
+        "chg24h": 2.9,
+        "mcap_busd": 3.7,
+        "top": [
+          "Venice Token",
+          "Pieverse",
+          "Quack Ai"
+        ]
+      },
+      {
+        "id": "ai-agents",
+        "name": "AI Agents",
+        "chg24h": 2.0,
+        "mcap_busd": 3.0,
+        "top": [
+          "Venice Token",
+          "Kite 2",
+          "Virtual Protocol"
+        ]
+      },
+      {
         "id": "real-world-assets-rwa",
         "name": "Real World Assets (RWA)",
-        "chg24h": 1.2,
-        "mcap_busd": 70.9,
+        "chg24h": 1.0,
+        "mcap_busd": 70.8,
         "top": [
           "Figure Heloc",
           "Chainlink",
@@ -1583,11 +1517,6 @@
       }
     ],
     "global_history": [
-      {
-        "t": 1798261277,
-        "btc_dom": 54.3,
-        "total3": 636722023829.2334
-      },
       {
         "t": 1798264875,
         "btc_dom": 55.2,
@@ -2482,14 +2411,19 @@
         "t": 1798844473,
         "btc_dom": 53.8,
         "total3": 629191742246.9872
+      },
+      {
+        "t": 1798848073,
+        "btc_dom": 53.8,
+        "total3": 629923071770.3044
       }
     ],
     "rotation": {
       "state": "NEUTRAL",
       "text": "Altcoins and BTC are moving roughly together. No rotation either way.",
-      "btc_7d": 0.3,
-      "alt_median_7d": -4.3,
-      "btc_dom_7d_change": -0.5,
+      "btc_7d": -5.1,
+      "alt_median_7d": -6.3,
+      "btc_dom_7d_change": -1.4,
       "how": "Compares the median 7 day move of all scanned altcoins with BTC, plus the 7 day change in BTC dominance once a week of history is stored."
     },
     "sector_coins": [
@@ -2498,12 +2432,12 @@
         "name": "Predict.fun",
         "sector": "Prediction Markets",
         "mcap_musd": 113,
-        "rank": 206,
-        "price": 0.704071,
+        "rank": 205,
+        "price": 0.706507,
         "binance_days": null,
         "binance_days_min": null,
         "facts": [
-          "In Prediction Markets, a sector up 2.7% today."
+          "In Prediction Markets, a sector up 4.1% today."
         ],
         "risks": [
           "Only 16% of supply circulating, so unlocks can add selling."
@@ -2514,12 +2448,12 @@
         "name": "Alpha Arcade",
         "sector": "Prediction Markets",
         "mcap_musd": 5,
-        "rank": 1454,
+        "rank": 1453,
         "price": 0.00478828,
         "binance_days": null,
         "binance_days_min": null,
         "facts": [
-          "In Prediction Markets, a sector up 2.7% today.",
+          "In Prediction Markets, a sector up 4.1% today.",
           "-19% over 30 days, -14% over 7 days."
         ],
         "risks": [
@@ -2531,12 +2465,12 @@
         "name": "Opinion",
         "sector": "Prediction Markets",
         "mcap_musd": 4,
-        "rank": 1506,
-        "price": 0.02282995,
+        "rank": 1503,
+        "price": 0.02280487,
         "binance_days": null,
         "binance_days_min": null,
         "facts": [
-          "In Prediction Markets, a sector up 2.7% today.",
+          "In Prediction Markets, a sector up 4.1% today.",
           "-29% over 30 days, -2% over 7 days."
         ],
         "risks": [
@@ -2548,18 +2482,88 @@
         "symbol": "FUN",
         "name": "Sport.fun",
         "sector": "Prediction Markets",
-        "mcap_musd": 2,
+        "mcap_musd": 1,
         "rank": 2261,
-        "price": 0.00844521,
+        "price": 0.00839989,
         "binance_days": null,
         "binance_days_min": null,
         "facts": [
-          "In Prediction Markets, a sector up 2.7% today.",
-          "-28% over 30 days, -1% over 7 days."
+          "In Prediction Markets, a sector up 4.1% today.",
+          "-29% over 30 days, -2% over 7 days."
         ],
         "risks": [
           "Small cap: thin order books and large swings.",
           "Only 18% of supply circulating, so unlocks can add selling."
+        ]
+      },
+      {
+        "symbol": "NEAR",
+        "name": "NEAR Protocol",
+        "sector": "Data Availability",
+        "mcap_musd": 3407,
+        "rank": 24,
+        "price": 2.59,
+        "binance_days": null,
+        "binance_days_min": 220,
+        "facts": [
+          "In Data Availability, a sector up 3.4% today.",
+          "-20% over 30 days, +15% over 7 days.",
+          "Daily trend: downtrend."
+        ],
+        "risks": [
+          "Below its 50 day average: the trend is still down."
+        ]
+      },
+      {
+        "symbol": "TIA",
+        "name": "Celestia",
+        "sector": "Data Availability",
+        "mcap_musd": 243,
+        "rank": 131,
+        "price": 0.242146,
+        "binance_days": null,
+        "binance_days_min": null,
+        "facts": [
+          "In Data Availability, a sector up 3.4% today.",
+          "-27% over 30 days, -2% over 7 days."
+        ],
+        "risks": [
+          "No standout risk in this data, which is not the same as safe."
+        ]
+      },
+      {
+        "symbol": "EIGEN",
+        "name": "EigenCloud (prev. EigenLayer)",
+        "sector": "Data Availability",
+        "mcap_musd": 71,
+        "rank": 287,
+        "price": 0.063609,
+        "binance_days": null,
+        "binance_days_min": null,
+        "facts": [
+          "In Data Availability, a sector up 3.4% today.",
+          "-40% over 30 days, -10% over 7 days."
+        ],
+        "risks": [
+          "Small cap: thin order books and large swings.",
+          "Only 59% of supply circulating, so unlocks can add selling."
+        ]
+      },
+      {
+        "symbol": "SYS",
+        "name": "Syscoin",
+        "sector": "Data Availability",
+        "mcap_musd": 2,
+        "rank": 2106,
+        "price": 0.00191499,
+        "binance_days": null,
+        "binance_days_min": null,
+        "facts": [
+          "In Data Availability, a sector up 3.4% today.",
+          "+1% over 30 days, -4% over 7 days."
+        ],
+        "risks": [
+          "Small cap: thin order books and large swings."
         ]
       }
     ]
