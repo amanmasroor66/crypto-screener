@@ -1,14 +1,14 @@
 {
-  "generated_utc": "2027-01-02 13:00",
-  "scanned": 48,
+  "generated_utc": "2027-01-02 14:00",
+  "scanned": 47,
   "market": {
     "BTC": {
-      "price": 46990.22,
-      "chg24h": -4.852
+      "price": 46904.8,
+      "chg24h": -5.353
     },
     "ETH": {
-      "price": 1525.66,
-      "chg24h": -5.593
+      "price": 1524.06,
+      "chg24h": -6.066
     }
   },
   "signals": [
@@ -24,13 +24,13 @@
       "why": "Down 57% from the 90 day high, now above its 20 day average with a higher low and 2.5x volume. Experimental: reversals lost money in the backtest.",
       "symbol": "QNT",
       "pair": "QNTUSDT",
-      "qvol_musd": 12.0,
-      "chg24h": -0.5,
+      "qvol_musd": 11.9,
+      "chg24h": -2.6,
       "score": 4.5,
       "research": {
         "source": "CoinGecko + news RSS",
         "verified": true,
-        "mcap_musd": 1687.7,
+        "mcap_musd": 1682.4,
         "rank": 45,
         "ath_drop_pct": 73.0,
         "circulating_pct": 100.0,
@@ -73,13 +73,13 @@
       "why": "Down 57% from the 90 day high, now above its 20 day average with a higher low and 1.5x volume. Experimental: reversals lost money in the backtest.",
       "symbol": "NEAR",
       "pair": "NEARUSDT",
-      "qvol_musd": 56.2,
-      "chg24h": -9.0,
+      "qvol_musd": 55.0,
+      "chg24h": -9.5,
       "score": 3.5,
       "research": {
         "source": "CoinGecko + news RSS",
         "verified": true,
-        "mcap_musd": 3219.1,
+        "mcap_musd": 3207.7,
         "rank": 24,
         "ath_drop_pct": 88.0,
         "circulating_pct": 100.0,
@@ -120,12 +120,12 @@
       "why": "Needs a daily close above 72.21 on strong volume to trigger.",
       "symbol": "HYPE",
       "pair": "HYPEUSDT",
-      "qvol_musd": 46.1,
-      "chg24h": -5.5,
+      "qvol_musd": 44.9,
+      "chg24h": -6.8,
       "research": {
         "source": "CoinGecko + news RSS",
         "verified": true,
-        "mcap_musd": 15887.9,
+        "mcap_musd": 15883.3,
         "rank": 10,
         "ath_drop_pct": 31.0,
         "circulating_pct": 23.0,
@@ -802,26 +802,50 @@
     "new_listings": [],
     "trending": [
       {
+        "symbol": "TRUMP",
+        "name": "Official Trump",
+        "rank": 127,
+        "ch24": -7.6,
+        "on_binance": false,
+        "note": "Many people are searching for it on CoinGecko right now. That is attention, not quality, and attention often peaks near a top. Not in this screener's Binance list, so none of the checks here apply."
+      },
+      {
         "symbol": "HYPE",
         "name": "Hyperliquid",
         "rank": 10,
-        "ch24": -5.4,
+        "ch24": -6.4,
         "on_binance": true,
         "note": "Many people are searching for it on CoinGecko right now. That is attention, not quality, and attention often peaks near a top."
-      },
-      {
-        "symbol": "TRUMP",
-        "name": "Official Trump",
-        "rank": 126,
-        "ch24": -7.0,
-        "on_binance": false,
-        "note": "Many people are searching for it on CoinGecko right now. That is attention, not quality, and attention often peaks near a top. Not in this screener's Binance list, so none of the checks here apply."
       },
       {
         "symbol": "BTC",
         "name": "Bitcoin",
         "rank": 1,
-        "ch24": -4.7,
+        "ch24": -5.2,
+        "on_binance": true,
+        "note": "Many people are searching for it on CoinGecko right now. That is attention, not quality, and attention often peaks near a top."
+      },
+      {
+        "symbol": "MAGMA",
+        "name": "Magma Finance",
+        "rank": 77,
+        "ch24": 6.8,
+        "on_binance": false,
+        "note": "Many people are searching for it on CoinGecko right now. That is attention, not quality, and attention often peaks near a top. Not in this screener's Binance list, so none of the checks here apply."
+      },
+      {
+        "symbol": "ARB",
+        "name": "Arbitrum",
+        "rank": 80,
+        "ch24": -9.4,
+        "on_binance": true,
+        "note": "Many people are searching for it on CoinGecko right now. That is attention, not quality, and attention often peaks near a top."
+      },
+      {
+        "symbol": "STRK",
+        "name": "Starknet",
+        "rank": 84,
+        "ch24": -8.8,
         "on_binance": true,
         "note": "Many people are searching for it on CoinGecko right now. That is attention, not quality, and attention often peaks near a top."
       },
@@ -829,33 +853,9 @@
         "symbol": "VVV",
         "name": "Venice Token",
         "rank": 42,
-        "ch24": 1.5,
+        "ch24": -4.9,
         "on_binance": false,
         "note": "Many people are searching for it on CoinGecko right now. That is attention, not quality, and attention often peaks near a top. Not in this screener's Binance list, so none of the checks here apply."
-      },
-      {
-        "symbol": "MAGMA",
-        "name": "Magma Finance",
-        "rank": 79,
-        "ch24": 10.5,
-        "on_binance": false,
-        "note": "Many people are searching for it on CoinGecko right now. That is attention, not quality, and attention often peaks near a top. Not in this screener's Binance list, so none of the checks here apply."
-      },
-      {
-        "symbol": "NEAR",
-        "name": "NEAR Protocol",
-        "rank": 24,
-        "ch24": -9.1,
-        "on_binance": true,
-        "note": "Many people are searching for it on CoinGecko right now. That is attention, not quality, and attention often peaks near a top."
-      },
-      {
-        "symbol": "ZEC",
-        "name": "Zcash",
-        "rank": 11,
-        "ch24": -11.2,
-        "on_binance": true,
-        "note": "Many people are searching for it on CoinGecko right now. That is attention, not quality, and attention often peaks near a top."
       }
     ],
     "bottoms": [
@@ -1063,6 +1063,16 @@
     "news": [
       {
         "source": "Cointelegraph",
+        "title": "Here\u2019s what happened in crypto today",
+        "link": "https://cointelegraph.com/news/what-happened-in-crypto-today?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound"
+      },
+      {
+        "source": "Cointelegraph",
+        "title": "Washington judge holds Kalshi in contempt, levies fines for breaching betting injunction",
+        "link": "https://cointelegraph.com/news/washington-judge-holds-kalshi-in-contempt-levies-fines-for-breaching-betting-injunction?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound"
+      },
+      {
+        "source": "Cointelegraph",
         "title": "December crypto hack losses fall 25% to $206M, PeckShield says",
         "link": "https://cointelegraph.com/news/december-crypto-hack-losses-fall-25-to-206m-peckshield-says?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound"
       },
@@ -1080,30 +1090,20 @@
         "source": "Cointelegraph",
         "title": "Bitcoin mining difficulty posts first annual decline as AI reshapes the industry",
         "link": "https://cointelegraph.com/magazine/bitcoin-mining-difficulty-posts-first-annual-decline-ai-reshapes-industry?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound"
-      },
-      {
-        "source": "Cointelegraph",
-        "title": "US Bitcoin ETFs post first annual net outflows as investors pull $7.3B",
-        "link": "https://cointelegraph.com/news/bitcoin-etfs-2026-first-year-net-sales?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound"
-      },
-      {
-        "source": "Cointelegraph",
-        "title": "Here\u2019s what happened in crypto today",
-        "link": "https://cointelegraph.com/news/what-happened-in-crypto-today?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound"
       }
     ],
     "regime": {
       "mood": "Downtrend",
-      "breadth_pct": 29,
+      "breadth_pct": 28,
       "btc_above_50d": false,
       "btc_above_200d": false,
-      "summary": "The market is weak. BTC is below its 50 day average and below its 200 day average, and 29% of coins are above their 50 day average. Most breakouts fail even in good markets, so in a weak market protecting cash matters more than finding a winner. Today there are 2 signals. If you act, act only on those: read the caution flags, size so a stop out costs about 1% of your capital, and note the sell level. Should you invest at all? Only money you can afford to lose completely, and only after a few weeks of paper trading these signals."
+      "summary": "The market is weak. BTC is below its 50 day average and below its 200 day average, and 28% of coins are above their 50 day average. Most breakouts fail even in good markets, so in a weak market protecting cash matters more than finding a winner. Today there are 2 signals. If you act, act only on those: read the caution flags, size so a stop out costs about 1% of your capital, and note the sell level. Should you invest at all? Only money you can afford to lose completely, and only after a few weeks of paper trading these signals."
     },
     "global": {
-      "total_usd": 1723111674858.9524,
-      "btc_dom": 54.8,
+      "total_usd": 1718249380142.7073,
+      "btc_dom": 54.7,
       "eth_dom": 10.8,
-      "total3_usd": 592953595126.4434,
+      "total3_usd": 591892306646.7823,
       "chg24h": -8.3
     },
     "fng": {
@@ -1368,37 +1368,6 @@
         "note": "ALGO is 0.9% above support at 0.1058, a recent swing low where buyers stepped in. Trend: uptrend. A daily close below 0.1058 breaks it."
       },
       {
-        "symbol": "RED",
-        "price": 0.1021,
-        "support": 0.1012,
-        "gap_pct": 0.89,
-        "trend": "Sideways",
-        "ch30": 2.5,
-        "plan": {
-          "atr_pct": 14.9,
-          "resistance": [
-            0.1062,
-            0.1142,
-            0.1177
-          ],
-          "support": [
-            0.0971,
-            0.0922,
-            0.0848
-          ],
-          "trigger": 0.169,
-          "ma20": 0.08179650000000001,
-          "ma50": 0.09092460000000001,
-          "ma200": 0.11389165,
-          "status": "No buy",
-          "entry_lo": null,
-          "entry_hi": null,
-          "stop": null,
-          "why": "No clear trend. A daily close above 0.169 (the 42 day high) on strong volume would make it a breakout signal."
-        },
-        "note": "RED is 0.9% above support at 0.1012, a recent swing low where buyers stepped in. Trend: sideways. A daily close below 0.1012 breaks it."
-      },
-      {
         "symbol": "TRX",
         "price": 0.2852,
         "support": 0.2825,
@@ -1427,6 +1396,37 @@
           "why": "Downtrend. No buy zone until price closes back above the 50 day average (0.288244) or breaks the 42 day high (0.3125)."
         },
         "note": "TRX is 1.0% above support at 0.2825, a recent swing low where buyers stepped in. Trend: downtrend. A daily close below 0.2825 breaks it."
+      },
+      {
+        "symbol": "ASTER",
+        "price": 0.3888,
+        "support": 0.3851,
+        "gap_pct": 0.96,
+        "trend": "Downtrend",
+        "ch30": -17.3,
+        "plan": {
+          "atr_pct": 4.1,
+          "resistance": [
+            0.4063,
+            0.4243,
+            0.5121
+          ],
+          "support": [
+            0.3808,
+            0.3687,
+            0.32
+          ],
+          "trigger": 0.5338,
+          "ma20": 0.39622,
+          "ma50": 0.441596,
+          "ma200": 0.6135775,
+          "status": "No buy",
+          "entry_lo": null,
+          "entry_hi": null,
+          "stop": null,
+          "why": "Downtrend. No buy zone until price closes back above the 50 day average (0.441596) or breaks the 42 day high (0.5338)."
+        },
+        "note": "ASTER is 1.0% above support at 0.3851, a recent swing low where buyers stepped in. Trend: downtrend. A daily close below 0.3851 breaks it."
       }
     ],
     "near_support_note": "Not a buy signal. In our backtests, buying bounces at support did no better than random entries, so this list is for watching only. A daily close below the support means it broke.",
@@ -1434,21 +1434,10 @@
       {
         "id": "timefi",
         "name": "TimeFi",
-        "chg24h": 10.7,
+        "chg24h": 9.9,
         "mcap_busd": 1.2,
         "top": [
           "Pieverse"
-        ]
-      },
-      {
-        "id": "ai-applications",
-        "name": "AI Applications",
-        "chg24h": 3.5,
-        "mcap_busd": 3.7,
-        "top": [
-          "Venice Token",
-          "Pieverse",
-          "Quack Ai"
         ]
       },
       {
@@ -1463,9 +1452,20 @@
         ]
       },
       {
+        "id": "ai-applications",
+        "name": "AI Applications",
+        "chg24h": -0.3,
+        "mcap_busd": 3.7,
+        "top": [
+          "Venice Token",
+          "Pieverse",
+          "Quack Ai"
+        ]
+      },
+      {
         "id": "yield-bearing-tokens",
         "name": "Yield-Bearing Tokens",
-        "chg24h": 0.0,
+        "chg24h": -0.3,
         "mcap_busd": 2.8,
         "top": [
           "Ondo Us Dollar Yield",
@@ -1474,20 +1474,9 @@
         ]
       },
       {
-        "id": "real-world-assets-rwa",
-        "name": "Real World Assets (RWA)",
-        "chg24h": -0.1,
-        "mcap_busd": 70.3,
-        "top": [
-          "Figure Heloc",
-          "Chainlink",
-          "Stellar"
-        ]
-      },
-      {
         "id": "base-native",
         "name": "Base Native",
-        "chg24h": -1.0,
+        "chg24h": -1.2,
         "mcap_busd": 100.1,
         "top": [
           "Usd Coin",
@@ -1496,9 +1485,20 @@
         ]
       },
       {
+        "id": "trump-affiliated-tokens",
+        "name": "Trump-Affiliated",
+        "chg24h": -1.3,
+        "mcap_busd": 2.4,
+        "top": [
+          "Usd1 Wlfi",
+          "Official Trump",
+          "World Liberty Financial"
+        ]
+      },
+      {
         "id": "gambling",
         "name": "Gambling (GambleFi)",
-        "chg24h": -1.0,
+        "chg24h": -1.5,
         "mcap_busd": 1.6,
         "top": [
           "Rain",
@@ -1507,23 +1507,18 @@
         ]
       },
       {
-        "id": "trump-affiliated-tokens",
-        "name": "Trump-Affiliated",
-        "chg24h": -1.1,
-        "mcap_busd": 2.4,
+        "id": "prediction-markets",
+        "name": "Prediction Markets",
+        "chg24h": -1.9,
+        "mcap_busd": 1.3,
         "top": [
-          "Usd1 Wlfi",
-          "Official Trump",
-          "World Liberty Financial"
+          "Rain",
+          "Predict Fun",
+          "Overtime"
         ]
       }
     ],
     "global_history": [
-      {
-        "t": 1798311672,
-        "btc_dom": 55.4,
-        "total3": 608405884240.9126
-      },
       {
         "t": 1798315273,
         "btc_dom": 55.4,
@@ -2418,14 +2413,19 @@
         "t": 1798894869,
         "btc_dom": 54.8,
         "total3": 592953595126.4434
+      },
+      {
+        "t": 1798898466,
+        "btc_dom": 54.7,
+        "total3": 591892306646.7823
       }
     ],
     "rotation": {
       "state": "NEUTRAL",
       "text": "Altcoins and BTC are moving roughly together. No rotation either way.",
       "btc_7d": -5.1,
-      "alt_median_7d": -4.8,
-      "btc_dom_7d_change": -0.6,
+      "alt_median_7d": -6.3,
+      "btc_dom_7d_change": -0.7,
       "how": "Compares the median 7 day move of all scanned altcoins with BTC, plus the 7 day change in BTC dominance once a week of history is stored."
     },
     "sector_coins": []
@@ -2465,7 +2465,6 @@
     "POL",
     "PUMP",
     "QNT",
-    "RED",
     "RENDER",
     "SOL",
     "STRK",
@@ -2482,7 +2481,7 @@
   ],
   "universe": {
     "top100_on_binance": 40,
-    "total": 48,
+    "total": 47,
     "rule": "Top 100 coins by market cap with at least $2M daily volume on Binance, plus any pair over $5M"
   },
   "last_brief_date": "2027-01-02"
